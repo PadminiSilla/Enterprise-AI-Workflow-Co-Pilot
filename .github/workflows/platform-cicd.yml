@@ -1,0 +1,101 @@
+name: Platform CI/CD
+
+on:
+  push:
+    branches: [main, staging]
+  pull_request:
+    branches: [main, staging]
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "Target environment"
+        required: true
+        default: staging
+
+env:
+  IMAGE_TAG: ${{ github.sha }}
+  REGISTRY: ${{ secrets.ACR_LOGIN_SERVER }}
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run lint --if-present
+      - run: pnpm run typecheck --if-present
+      - run: pnpm test --if-present
+      - name: Helm lint
+        run: |
+          helm lint infra/helm/enterprise-copilot
+          helm lint infra/helm/observability
+
+  build-images:
+    needs: validate
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        service:
+          - frontend/apps/enterprise-console
+          - backend/orchestration-bff-service
+          - backend/workflow-runtime-engine
+          - backend/universal-event-bus-service
+          - backend/authorization-service
+          - backend/auth-service
+          - backend/realtime-collaboration-service
+          - backend/ai-memory-knowledge-graph-service
+          - backend/autonomous-planning-optimization-engine
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/login@v1
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+      - uses: azure/docker-login@v1
+        with:
+          login-server: ${{ env.REGISTRY }}
+      - name: Build and push image
+        run: |
+          NAME=$(basename "${{ matrix.service }}")
+          if [ "$NAME" = "enterprise-console" ]; then NAME=frontend; fi
+          docker build -t "$REGISTRY/enterprise-copilot/$NAME:$IMAGE_TAG" "${{ matrix.service }}"
+          docker push "$REGISTRY/enterprise-copilot/$NAME:$IMAGE_TAG"
+
+  deploy:
+    needs: build-images
+    runs-on: ubuntu-latest
+    environment: ${{ github.ref == 'refs/heads/main' && 'production' || 'staging' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/login@v1
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+      - uses: azure/aks-set-context@v3
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+          cluster-name: ${{ secrets.AKS_CLUSTER_NAME }}
+          resource-group: ${{ secrets.AKS_RESOURCE_GROUP }}
+      - uses: azure/setup-helm@v3
+      - name: Deploy observability
+        run: |
+          helm upgrade --install enterprise-observability infra/helm/observability \
+            --namespace enterprise-observability --create-namespace
+      - name: Deploy platform
+        run: |
+          ENVIRONMENT=$(if [ "${GITHUB_REF##*/}" = "main" ]; then echo production; else echo staging; fi)
+          helm upgrade --install enterprise-copilot infra/helm/enterprise-copilot \
+            --namespace enterprise-ai --create-namespace \
+            --values "infra/helm/enterprise-copilot/values-${ENVIRONMENT}.yaml" \
+            --set global.image.repository="$REGISTRY/enterprise-copilot" \
+            --set global.image.tag="$IMAGE_TAG" \
+            --atomic --timeout 10m
+      - name: Smoke test
+        run: |
+          kubectl rollout status deploy -n enterprise-ai --timeout=300s
+          kubectl get pods -n enterprise-ai

@@ -1,0 +1,160 @@
+global:
+  environment: production
+  image:
+    repository: "<ACR_LOGIN_SERVER>/enterprise-copilot"
+    pullPolicy: IfNotPresent
+    tag: "production"
+  otel:
+    collectorEndpoint: "http://otel-collector:4317"
+  keyVault:
+    enabled: true
+    existingSecretName: "enterprise-ai-secrets"
+services:
+  frontend:
+    enabled: true
+    port: 3000
+    containerPort: 3000
+    replicas: 3
+    env:
+      API_GATEWAY_URL: "https://api.enterprise-copilot.example.com"
+    ingress:
+      enabled: true
+      hostname: "enterprise-copilot.example.com"
+      tlsSecret: "enterprise-copilot-tls"
+  api-gateway:
+    enabled: true
+    port: 8080
+    containerPort: 8080
+    replicas: 3
+    env:
+      APP_NAME: "api-gateway"
+      AUTH_SERVICE_URL: "http://auth-service:8101"
+      USER_SERVICE_URL: "http://user-service:8111"
+      TENANT_SERVICE_URL: "http://tenant-service:8102"
+      WORKFLOW_SERVICE_URL: "http://workflow-service:8103"
+      ORCHESTRATION_ENGINE_URL: "http://orchestration-engine:8104"
+      RAG_SERVICE_URL: "http://rag-service:8105"
+      PROJECT_SERVICE_URL: "http://project-service:8106"
+      EMAIL_INTELLIGENCE_SERVICE_URL: "http://email-intelligence-service:8107"
+      MEETING_INTELLIGENCE_SERVICE_URL: "http://meeting-intelligence-service:8108"
+      ANALYTICS_SERVICE_URL: "http://analytics-service:8109"
+      INTEGRATION_SERVICE_URL: "http://integration-service:8110"
+    ingress:
+      enabled: true
+      hostname: "api.enterprise-copilot.example.com"
+      tlsSecret: "enterprise-api-tls"
+  auth-service:
+    enabled: true
+    port: 8101
+    containerPort: 8101
+    replicas: 2
+    env:
+      APP_NAME: "auth-service"
+  user-service:
+    enabled: true
+    port: 8111
+    containerPort: 8111
+    replicas: 2
+    env:
+      APP_NAME: "user-service"
+  tenant-service:
+    enabled: true
+    port: 8102
+    containerPort: 8102
+    replicas: 2
+    env:
+      APP_NAME: "tenant-service"
+  workflow-service:
+    enabled: true
+    port: 8103
+    containerPort: 8103
+    replicas: 2
+    env:
+      APP_NAME: "workflow-service"
+  orchestration-engine:
+    enabled: true
+    port: 8104
+    containerPort: 8104
+    replicas: 2
+    env:
+      APP_NAME: "orchestration-engine"
+  rag-service:
+    enabled: true
+    port: 8105
+    containerPort: 8105
+    replicas: 2
+    env:
+      APP_NAME: "rag-service"
+  project-service:
+    enabled: true
+    port: 8106
+    containerPort: 8106
+    replicas: 2
+    env:
+      APP_NAME: "project-service"
+  email-intelligence-service:
+    enabled: true
+    port: 8107
+    containerPort: 8107
+    replicas: 2
+    env:
+      APP_NAME: "email-intelligence-service"
+  meeting-intelligence-service:
+    enabled: true
+    port: 8108
+    containerPort: 8108
+    replicas: 2
+    env:
+      APP_NAME: "meeting-intelligence-service"
+  analytics-service:
+    enabled: true
+    port: 8109
+    containerPort: 8109
+    replicas: 2
+    env:
+      APP_NAME: "analytics-service"
+  integration-service:
+    enabled: true
+    port: 8110
+    containerPort: 8110
+    replicas: 2
+    env:
+      APP_NAME: "integration-service"
+  diagram-service:
+    enabled: true
+    port: 8112
+    containerPort: 8112
+    replicas: 2
+    env:
+      APP_NAME: "diagram-service"
+      CORS_ORIGINS: "http://localhost:3000"
+      LOG_LEVEL: "info"
+    secrets:
+      existingSecretName: "enterprise-ai-secrets"
+observability:
+  enabled: true
+  prometheus:
+    enabled: true
+  grafana:
+    enabled: true
+    ingress:
+      enabled: true
+      hostname: "grafana.enterprise-copilot.example.com"
+      tlsSecret: "grafana-tls"
+  otelCollector:
+    enabled: true
+    image: "otel/opentelemetry-collector:0.82.0"
+    config:
+      receivers:
+        otlp:
+          protocols:
+            grpc: {}
+            http: {}
+      exporters:
+        logging:
+          loglevel: info
+      service:
+        pipelines:
+          traces:
+            receivers: [otlp]
+            exporters: [logging]

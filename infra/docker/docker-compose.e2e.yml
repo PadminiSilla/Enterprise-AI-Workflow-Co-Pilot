@@ -1,0 +1,47 @@
+version: '3.9'
+
+services:
+  mock-platform:
+    image: node:20-alpine
+    working_dir: /workspace
+    command: node tests/e2e-platform/mock/mock-platform-server.cjs
+    environment:
+      PORT: 8090
+      NODE_ENV: test
+    ports:
+      - "8090:8090"
+      - "8080:8090"
+      - "8095:8090"
+      - "8096:8090"
+      - "8097:8090"
+      - "8099:8090"
+      - "4318:8090"
+    volumes:
+      - ../..:/workspace
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://127.0.0.1:8090/health || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  e2e-runner:
+    image: mcr.microsoft.com/playwright:v1.44.0-jammy
+    working_dir: /workspace
+    depends_on:
+      mock-platform:
+        condition: service_healthy
+    environment:
+      CI: "true"
+      E2E_USE_EXTERNAL_PLATFORM: "true"
+      E2E_API_GATEWAY_URL: http://mock-platform:8090
+      E2E_BFF_URL: http://mock-platform:8090
+      E2E_WORKFLOW_RUNTIME_URL: http://mock-platform:8090
+      E2E_EVENT_BUS_URL: http://mock-platform:8090
+      E2E_MEMORY_URL: http://mock-platform:8090
+      E2E_MARKETPLACE_URL: http://mock-platform:8090
+      E2E_AUTHORIZATION_URL: http://mock-platform:8090
+      E2E_OBSERVABILITY_URL: http://mock-platform:8090
+      E2E_CONSOLE_URL: http://mock-platform:8090
+    volumes:
+      - ../..:/workspace
+    command: sh -c "corepack enable && NODE_TLS_REJECT_UNAUTHORIZED=0 COREPACK_ENABLE_PROJECT_SPEC=0 corepack pnpm@10.14.0 install --frozen-lockfile && COREPACK_ENABLE_PROJECT_SPEC=0 corepack pnpm@10.14.0 run test:e2e:platform && COREPACK_ENABLE_PROJECT_SPEC=0 corepack pnpm@10.14.0 run test:chaos && COREPACK_ENABLE_PROJECT_SPEC=0 corepack pnpm@10.14.0 run test:deploy:smoke"

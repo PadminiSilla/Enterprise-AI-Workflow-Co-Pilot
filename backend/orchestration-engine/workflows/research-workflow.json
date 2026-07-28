@@ -1,0 +1,11 @@
+{
+  "id": "research-workflow",
+  "name": "Autonomous Research Workflow",
+  "description": "Research a topic, gather facts, summarize findings, and produce a plan.",
+  "entryAgent": "orchestrator-agent",
+  "steps": [
+    { "id": "s1", "agent": "research-agent", "instruction": "Gather authoritative sources and evidence.", "dependsOn": [] },
+    { "id": "s2", "agent": "summarizer-agent", "instruction": "Create an executive summary and action items.", "dependsOn": ["s1"] },
+    { "id": "s3", "agent": "planning-agent", "instruction": "Create project milestones from findings.", "dependsOn": ["s2"] }
+  ]
+}

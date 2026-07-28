@@ -1,0 +1,12 @@
+﻿=== /health ===
+STATUS 200
+{"status":"ok","service":"api-gateway","startedAt":"2026-06-09T10:18:51.988Z"}
+=== /ready ===
+STATUS 200
+{"status":"ok","service":"api-gateway","startedAt":"2026-06-09T10:18:51.988Z"}
+=== /metrics ===
+STATUS 200
+# HELP rc6a_service_ready RC6A proof service readiness
+# TYPE rc6a_service_ready gauge
+rc6a_service_ready{service="api-gateway"} 1
+

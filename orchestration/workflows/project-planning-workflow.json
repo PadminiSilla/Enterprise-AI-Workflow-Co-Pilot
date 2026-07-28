@@ -1,0 +1,37 @@
+{
+  "id": "project-planning-workflow",
+  "name": "Project Planning Workflow",
+  "description": "Research a goal, produce a plan, and prepare project/task execution actions.",
+  "entryAgent": "orchestrator-agent",
+  "steps": [
+    {
+      "id": "route_goal",
+      "agent": "orchestrator-agent",
+      "instruction": "Classify the business goal and determine planning scope."
+    },
+    {
+      "id": "research_constraints",
+      "agent": "research-agent",
+      "instruction": "Find constraints, risks, dependencies, and unknowns.",
+      "dependsOn": ["route_goal"]
+    },
+    {
+      "id": "create_project_plan",
+      "agent": "planning-agent",
+      "instruction": "Create milestones, tasks, dependencies, owners, and acceptance criteria.",
+      "dependsOn": ["research_constraints"]
+    },
+    {
+      "id": "summarize_plan",
+      "agent": "summarizer-agent",
+      "instruction": "Create an executive summary of the plan and open decisions.",
+      "dependsOn": ["create_project_plan"]
+    },
+    {
+      "id": "prepare_project_actions",
+      "agent": "execution-agent",
+      "instruction": "Prepare safe project and task creation payloads.",
+      "dependsOn": ["summarize_plan"]
+    }
+  ]
+}

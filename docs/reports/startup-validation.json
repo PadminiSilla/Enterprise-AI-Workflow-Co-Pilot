@@ -1,0 +1,118 @@
+{
+  "generatedAt": "2026-07-27T17:43:18.947Z",
+  "stabilityMs": 60000,
+  "runtime": {
+    "host": "padmimisilla",
+    "platform": "win32",
+    "release": "10.0.26200",
+    "cwd": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot",
+    "inferredRuntime": "Native Windows host",
+    "dockerAvailable": true,
+    "dockerVersion": "Docker version 29.4.3, build 055a478",
+    "dockerPs": "WARNING: Error loading config file: open C:\\Users\\silla\\.docker\\config.json: Access is denied.\nfailed to connect to the docker API at npipe:////./pipe/docker_engine; check if the path is correct and if the daemon is running: open //./pipe/docker_engine: The system cannot find the file specified.",
+    "wslStatus": "Access is denied. \r\nError code: Wsl/EnumerateDistros/Service/E_ACCESSDENIED",
+    "proxyEnvironment": {}
+  },
+  "initial": {
+    "checkedAt": "2026-07-27T17:42:11.140Z",
+    "localhostResolution": {
+      "addresses": [
+        {
+          "address": "::1",
+          "family": 6
+        },
+        {
+          "address": "127.0.0.1",
+          "family": 4
+        }
+      ]
+    },
+    "listeners": [],
+    "processOwners": [],
+    "checks": [
+      {
+        "name": "frontend-localhost",
+        "url": "http://localhost:3000",
+        "expectedStatus": 200,
+        "ok": true,
+        "statusCode": 200,
+        "elapsedMs": 334
+      },
+      {
+        "name": "frontend-ipv4",
+        "url": "http://127.0.0.1:3000",
+        "expectedStatus": 200,
+        "ok": true,
+        "statusCode": 200,
+        "elapsedMs": 328
+      },
+      {
+        "name": "api-localhost",
+        "url": "http://localhost:8080/health",
+        "expectedStatus": 200,
+        "ok": true,
+        "statusCode": 200,
+        "elapsedMs": 38
+      },
+      {
+        "name": "api-ipv4",
+        "url": "http://127.0.0.1:8080/health",
+        "expectedStatus": 200,
+        "ok": true,
+        "statusCode": 200,
+        "elapsedMs": 41
+      }
+    ]
+  },
+  "final": {
+    "checkedAt": "2026-07-27T17:43:18.301Z",
+    "localhostResolution": {
+      "addresses": [
+        {
+          "address": "::1",
+          "family": 6
+        },
+        {
+          "address": "127.0.0.1",
+          "family": 4
+        }
+      ]
+    },
+    "listeners": [],
+    "processOwners": [],
+    "checks": [
+      {
+        "name": "frontend-localhost",
+        "url": "http://localhost:3000",
+        "expectedStatus": 200,
+        "ok": true,
+        "statusCode": 200,
+        "elapsedMs": 645
+      },
+      {
+        "name": "frontend-ipv4",
+        "url": "http://127.0.0.1:3000",
+        "expectedStatus": 200,
+        "ok": true,
+        "statusCode": 200,
+        "elapsedMs": 613
+      },
+      {
+        "name": "api-localhost",
+        "url": "http://localhost:8080/health",
+        "expectedStatus": 200,
+        "ok": true,
+        "statusCode": 200,
+        "elapsedMs": 28
+      },
+      {
+        "name": "api-ipv4",
+        "url": "http://127.0.0.1:8080/health",
+        "expectedStatus": 200,
+        "ok": true,
+        "statusCode": 200,
+        "elapsedMs": 14
+      }
+    ]
+  }
+}

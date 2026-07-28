@@ -1,0 +1,39 @@
+{
+  "id": "wf-enterprise-orchestration",
+  "name": "Enterprise Orchestration Validation",
+  "version": "1.0.0",
+  "tenantId": "fixture-tenant",
+  "steps": [
+    {
+      "id": "ingest",
+      "type": "connector",
+      "name": "Ingest enterprise signal",
+      "inputs": { "source": "fixture.crm.account" }
+    },
+    {
+      "id": "retrieve-memory",
+      "type": "memory.lookup",
+      "name": "Retrieve customer memory",
+      "dependsOn": ["ingest"],
+      "inputs": { "query": "customer renewal risk" }
+    },
+    {
+      "id": "copilot-plan",
+      "type": "ai.generate",
+      "name": "Generate execution plan",
+      "dependsOn": ["retrieve-memory"],
+      "inputs": { "model": "mock-enterprise-model", "prompt": "Create next best action plan" }
+    },
+    {
+      "id": "publish-event",
+      "type": "event.publish",
+      "name": "Publish orchestration result",
+      "dependsOn": ["copilot-plan"],
+      "inputs": { "topic": "workflow.completed" }
+    }
+  ],
+  "expectedTrace": {
+    "serviceGraph": ["workflow-runtime", "event-bus", "memory", "copilot-runtime"],
+    "requiredAttributes": ["tenant.id", "workflow.id", "execution.id"]
+  }
+}

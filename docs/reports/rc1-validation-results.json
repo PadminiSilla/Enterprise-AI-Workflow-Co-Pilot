@@ -1,0 +1,267 @@
+{
+  "releaseCandidate": "RC-1",
+  "generatedAt": "2026-05-31T12:27:52.290Z",
+  "startedAt": "2026-05-31T12:26:26.138Z",
+  "completedAt": "2026-05-31T12:27:52.290Z",
+  "mode": {
+    "ci": false,
+    "skipInstall": false,
+    "skipTypecheck": false,
+    "skipBuild": false,
+    "skipTests": false,
+    "skipPlatform": true,
+    "skipE2e": false,
+    "skipPreview": true,
+    "failFast": false
+  },
+  "environment": {
+    "platform": "win32",
+    "arch": "x64",
+    "node": "v22.22.3",
+    "cwd": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot"
+  },
+  "checks": {
+    "environment": [
+      {
+        "name": "Node version",
+        "command": "node --version",
+        "ok": true,
+        "status": "passed",
+        "durationMs": 0,
+        "output": "v22.22.3; expected >=20.12.0 <23"
+      },
+      {
+        "name": "pnpm version",
+        "command": "corepack.cmd pnpm --version",
+        "ok": true,
+        "status": "passed",
+        "durationMs": 642,
+        "output": "11.5.0"
+      },
+      {
+        "name": "Docker",
+        "command": "docker.exe --version",
+        "ok": true,
+        "status": "passed",
+        "durationMs": 122,
+        "output": "Docker version 29.4.3, build 055a478"
+      },
+      {
+        "name": "Docker compose",
+        "command": "docker.exe compose version",
+        "ok": true,
+        "status": "passed",
+        "durationMs": 149,
+        "output": "Docker Compose version v5.1.3"
+      },
+      {
+        "name": "Helm",
+        "command": "helm.exe version --short",
+        "ok": true,
+        "status": "passed",
+        "durationMs": 122,
+        "output": "v4.2.0+g0646808"
+      },
+      {
+        "name": "Kubernetes context",
+        "command": "kubectl.exe config current-context",
+        "ok": false,
+        "status": "failed",
+        "durationMs": 259,
+        "output": "error: current-context is not set"
+      },
+      {
+        "name": "TLS registry trust",
+        "command": "GET https://registry.npmjs.org/-/ping",
+        "ok": true,
+        "status": "passed",
+        "durationMs": 405,
+        "output": "HTTP 200"
+      }
+    ],
+    "validations": [
+      {
+        "id": "install",
+        "name": "Frozen pnpm install",
+        "command": "corepack.cmd pnpm install --frozen-lockfile",
+        "weight": 15,
+        "required": true,
+        "ok": true,
+        "status": "passed",
+        "exitCode": 0,
+        "durationMs": 684,
+        "outputTail": "Scope: all 38 workspace projects\nAlready up to date\nDone in 532ms using pnpm v11.5.0"
+      },
+      {
+        "id": "workspace-validation",
+        "name": "Workspace validation",
+        "command": "node scripts/verify-monorepo.js",
+        "weight": 12,
+        "required": true,
+        "ok": true,
+        "status": "passed",
+        "exitCode": 0,
+        "durationMs": 429,
+        "outputTail": "monorepo verification complete: 0 issue(s)\nreport: docs/reports/monorepo-verification.json"
+      },
+      {
+        "id": "repository-validation",
+        "name": "Repository validation",
+        "command": "node scripts/validate-repository.js",
+        "weight": 8,
+        "required": true,
+        "ok": true,
+        "status": "passed",
+        "exitCode": 0,
+        "durationMs": 397,
+        "outputTail": "repository validation complete: 0 issue(s)\nreport: docs/reports/repository-validation.json"
+      },
+      {
+        "id": "typecheck",
+        "name": "TypeScript validation",
+        "command": "corepack.cmd pnpm run typecheck",
+        "weight": 13,
+        "required": true,
+        "ok": false,
+        "status": "failed",
+        "exitCode": 2,
+        "durationMs": 11748,
+        "outputTail": "copilot/shared/telemetry' or its corresponding type declarations.\r\nbackend/summarizer-agent/src/worker.ts(5,20): error TS2307: Cannot find module '@enterprise-copilot/shared/db/prismaClient' or its corresponding type declarations.\r\nbackend/summarizer-agent/src/worker.ts(6,28): error TS2307: Cannot find module '@enterprise-copilot/shared/auth/audit' or its corresponding type declarations.\r\nbackend/summarizer-agent/src/worker.ts(8,1): error TS1378: Top-level 'await' expressions are only allowed when the 'module' option is set to 'es2022', 'esnext', 'system', 'node16', 'node18', 'node20', 'nodenext', or 'preserve', and the 'target' option is set to 'es2017' or higher.\r\nbackend/user-service/src/index.ts(43,16): error TS2339: Property 'userAuditEvent' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.\r\nbackend/user-service/src/index.ts(52,34): error TS2339: Property 'userProfile' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.\r\nbackend/user-service/src/index.ts(61,32): error TS2339: Property 'userProfile' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.\r\nbackend/user-service/src/index.ts(69,34): error TS2339: Property 'userProfile' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.\r\nbackend/user-service/src/index.ts(80,35): error TS2339: Property 'userProfile' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.\r\nbackend/user-service/src/index.ts(82,34): error TS2339: Property 'userProfile' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.\r\nbackend/user-service/src/index.ts(91,35): error TS2339: Property 'userProfile' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.\r\nbackend/user-service/src/index.ts(93,18): error TS2339: Property 'userProfile' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.\r\nbackend/workflow-runtime-engine/src/__tests__/WorkflowExecutionEngine.test.ts(78,44): error TS2741: Property 'metadata' is missing in type '{ workflowId: string; name: string; version: string; steps: ({ id: string; name: string; type: \"trigger\"; dependencies: never[]; next: string[]; config: { mockOutput?: undefined; }; retryPolicy: { maxAttempts: number; backoffMs: number; strategy: \"fixed\"; retryableErrors: string[]; }; timeout: { ...; }; rollback: { ...' but required in type '{ name: string; metadata: Record<string, unknown>; workflowId: string; version: string; steps: { type: \"agent\" | \"condition\" | \"trigger\" | \"webhook\" | \"ai-task\" | \"human-review\" | \"approval\" | \"delay\" | \"loop\" | \"parallel\"; ... 9 more ...; branches?: Record<...> | undefined; }[]; execution: { ...; }; }'.\r\nfrontend/apps/enterprise-console/app/components/ExcalidrawEditor.tsx(120,13): error TS2769: No overload matches this call.\r\n  Overload 1 of 2, '(props: {}, context?: any): string | number | bigint | boolean | ReactElement<unknown, string | JSXElementConstructor<any>> | Iterable<ReactNode> | Promise<...> | Component<...> | null | undefined', gave the following error.\r\n    Type '{ initialData: ExcalidrawScene; excalidrawAPI: (api: any) => void; onChange: (elements: Record<string, unknown>[], appState: Record<string, unknown>) => void; }' is not assignable to type 'IntrinsicAttributes'.\r\n      Property 'initialData' does not exist on type 'IntrinsicAttributes'.\r\n  Overload 2 of 2, '(props: {}): string | number | bigint | boolean | ReactElement<unknown, string | JSXElementConstructor<any>> | Iterable<ReactNode> | Promise<...> | Component<...> | null | undefined', gave the following error.\r\n    Type '{ initialData: ExcalidrawScene; excalidrawAPI: (api: any) => void; onChange: (elements: Record<string, unknown>[], appState: Record<string, unknown>) => void; }' is not assignable to type 'IntrinsicAttributes'.\r\n      Property 'initialData' does not exist on type 'IntrinsicAttributes'.\r\n[ELIFECYCLE] Command failed with exit code 2.\n$ tsc -b"
+      },
+      {
+        "id": "build",
+        "name": "Workspace build validation",
+        "command": "corepack.cmd pnpm run build:workspaces",
+        "weight": 13,
+        "required": true,
+        "ok": false,
+        "status": "failed",
+        "exitCode": 2,
+        "durationMs": 5413,
+        "outputTail": "==> @eaiwc/api-gateway: build\nsrc/index.ts(1,18): error TS2307: Cannot find module 'cors' or its corresponding type declarations.\r\nsrc/index.ts(3,23): error TS2307: Cannot find module 'express-rate-limit' or its corresponding type declarations.\r\nsrc/index.ts(4,20): error TS2307: Cannot find module 'helmet' or its corresponding type declarations.\r\nsrc/index.ts(5,37): error TS6059: File 'C:/Users/silla/OneDrive/Documents/Enterprise AI Workflow Copilot/backend/shared/src/auth/internalAuth.ts' is not under 'rootDir' 'C:/Users/silla/OneDrive/Documents/Enterprise AI Workflow Copilot/backend/api-gateway/src'. 'rootDir' is expected to contain all source files.\r\nsrc/index.ts(5,37): error TS6307: File 'C:/Users/silla/OneDrive/Documents/Enterprise AI Workflow Copilot/backend/shared/src/auth/internalAuth.ts' is not listed within the file list of project 'C:/Users/silla/OneDrive/Documents/Enterprise AI Workflow Copilot/backend/api-gateway/tsconfig.json'. Projects must list all files or use an 'include' pattern.\r\nsrc/index.ts(22,10): error TS7006: Parameter 'origin' implicitly has an 'any' type.\r\nsrc/index.ts(22,18): error TS7006: Parameter 'callback' implicitly has an 'any' type.\r\nsrc/index.ts(147,17): error TS2304: Cannot find name 'auditEvent'.\r\nsrc/index.ts(162,13): error TS2304: Cannot find name 'auditEvent'.\r\nsrc/index.ts(171,15): error TS2304: Cannot find name 'auditEvent'.\r\nsrc/middleware/tenantContext.ts(9,32): error TS18046: 'request.params' is of type 'unknown'.\r\nsrc/middleware/tenantContext.ts(10,33): error TS18046: 'request.query' is of type 'unknown'.\r\nsrc/routes/index.ts(31,17): error TS2769: No overload matches this call.\r\n  Overload 1 of 3, '(plugin: FastifyPluginCallback<FastifyHttpProxyOptions & (FastifyHttpProxyWebsocketOptionsEnabled | FastifyHttpProxyWebsocketOptionsDisabled), RawServerDefault, FastifyTypeProviderDefault, FastifyBaseLogger>, opts?: FastifyRegisterOptions<...> | undefined): FastifyInstance<...> & PromiseLike<...>', gave the following error.\r\n    Object literal may only specify known properties, and 'rewritePrefix' does not exist in type 'FastifyReplyFromHooks'.\r\n  Overload 2 of 3, '(plugin: FastifyPluginAsync<FastifyHttpProxyOptions & (FastifyHttpProxyWebsocketOptionsEnabled | FastifyHttpProxyWebsocketOptionsDisabled), RawServerDefault, FastifyTypeProviderDefault, FastifyBaseLogger>, opts?: FastifyRegisterOptions<...> | undefined): FastifyInstance<...> & PromiseLike<...>', gave the following error.\r\n    Argument of type 'FastifyHttpProxy' is not assignable to parameter of type 'FastifyPluginAsync<FastifyHttpProxyOptions & (FastifyHttpProxyWebsocketOptionsEnabled | FastifyHttpProxyWebsocketOptionsDisabled), RawServerDefault, FastifyTypeProviderDefault, FastifyBaseLogger>'.\r\n      Target signature provides too few arguments. Expected 3 or more, but got 2.\r\n  Overload 3 of 3, '(plugin: FastifyPluginCallback<FastifyHttpProxyOptions & (FastifyHttpProxyWebsocketOptionsEnabled | FastifyHttpProxyWebsocketOptionsDisabled), RawServerDefault, FastifyTypeProviderDefault, FastifyBaseLogger> | FastifyPluginAsync<...> | Promise<...> | Promise<...>, opts?: FastifyRegisterOptions<...> | undefined): FastifyInstance<...> & PromiseLike<...>', gave the following error.\r\n    Object literal may only specify known properties, and 'rewritePrefix' does not exist in type 'FastifyReplyFromHooks'.\r\nC:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\backend\\api-gateway:\r\n[ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL] @eaiwc/api-gateway@0.1.0 build: `tsc`\nExit status 2\n[ELIFECYCLE] Command failed with exit code 2.\n$ node scripts/run-workspaces.js build\n$ tsc"
+      },
+      {
+        "id": "tests",
+        "name": "Workspace test validation",
+        "command": "corepack.cmd pnpm run test:workspaces",
+        "weight": 12,
+        "required": true,
+        "ok": false,
+        "status": "failed",
+        "exitCode": 1,
+        "durationMs": 55769,
+        "outputTail": "*.test.ts\u001b[39m\n\u001b[2mexclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[2m, \u001b[22m**/cypress/**\u001b[2m, \u001b[22m**/.{idea,git,cache,output,temp}/**\u001b[2m, \u001b[22m**/{karma,rollup,webpack,vite,vitest,jest,ava,babel,nyc,cypress,tsup,build,eslint,prettier}.config.*\u001b[39m\n\u001b[2mwatch exclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[39m\n\u001b[31m\nNo test files found, exiting with code 1\u001b[39m\n$ vitest run\n\u001b[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.\u001b[39m\n\u001b[2minclude: \u001b[22m\u001b[33mtests/**/*.test.ts\u001b[39m\n\u001b[2mexclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[2m, \u001b[22m**/cypress/**\u001b[2m, \u001b[22m**/.{idea,git,cache,output,temp}/**\u001b[2m, \u001b[22m**/{karma,rollup,webpack,vite,vitest,jest,ava,babel,nyc,cypress,tsup,build,eslint,prettier}.config.*\u001b[39m\n\u001b[2mwatch exclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[39m\n\u001b[31m\nNo test files found, exiting with code 1\u001b[39m\n$ vitest run\n\u001b[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.\u001b[39m\n\u001b[2minclude: \u001b[22m\u001b[33mtests/**/*.test.ts\u001b[39m\n\u001b[2mexclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[2m, \u001b[22m**/cypress/**\u001b[2m, \u001b[22m**/.{idea,git,cache,output,temp}/**\u001b[2m, \u001b[22m**/{karma,rollup,webpack,vite,vitest,jest,ava,babel,nyc,cypress,tsup,build,eslint,prettier}.config.*\u001b[39m\n\u001b[2mwatch exclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[39m\n\u001b[31m\nNo test files found, exiting with code 1\u001b[39m\n$ tsx --test \"src/__tests__/*.test.ts\"\n$ vitest run\n\u001b[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.\u001b[39m\n\u001b[2minclude: \u001b[22m\u001b[33mtests/**/*.test.ts\u001b[39m\n\u001b[2mexclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[2m, \u001b[22m**/cypress/**\u001b[2m, \u001b[22m**/.{idea,git,cache,output,temp}/**\u001b[2m, \u001b[22m**/{karma,rollup,webpack,vite,vitest,jest,ava,babel,nyc,cypress,tsup,build,eslint,prettier}.config.*\u001b[39m\n\u001b[2mwatch exclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[39m\n\u001b[31m\nNo test files found, exiting with code 1\u001b[39m\n$ vitest run\n\u001b[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.\u001b[39m\n\u001b[2minclude: \u001b[22m\u001b[33mtests/**/*.test.ts\u001b[39m\n\u001b[2mexclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[2m, \u001b[22m**/cypress/**\u001b[2m, \u001b[22m**/.{idea,git,cache,output,temp}/**\u001b[2m, \u001b[22m**/{karma,rollup,webpack,vite,vitest,jest,ava,babel,nyc,cypress,tsup,build,eslint,prettier}.config.*\u001b[39m\n\u001b[2mwatch exclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[39m\n\u001b[31m\nNo test files found, exiting with code 1\u001b[39m\n$ vitest run\n\u001b[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.\u001b[39m\n\u001b[2minclude: \u001b[22m\u001b[33mtests/**/*.test.ts\u001b[39m\n\u001b[2mexclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[2m, \u001b[22m**/cypress/**\u001b[2m, \u001b[22m**/.{idea,git,cache,output,temp}/**\u001b[2m, \u001b[22m**/{karma,rollup,webpack,vite,vitest,jest,ava,babel,nyc,cypress,tsup,build,eslint,prettier}.config.*\u001b[39m\n\u001b[2mwatch exclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[39m\n\u001b[31m\nNo test files found, exiting with code 1\u001b[39m\n$ vitest run\n\u001b[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.\u001b[39m\n\u001b[2minclude: \u001b[22m\u001b[33mtests/**/*.test.ts\u001b[39m\n\u001b[2mexclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[2m, \u001b[22m**/cypress/**\u001b[2m, \u001b[22m**/.{idea,git,cache,output,temp}/**\u001b[2m, \u001b[22m**/{karma,rollup,webpack,vite,vitest,jest,ava,babel,nyc,cypress,tsup,build,eslint,prettier}.config.*\u001b[39m\n\u001b[2mwatch exclude:  \u001b[22m\u001b[33m**/node_modules/**\u001b[2m, \u001b[22m**/dist/**\u001b[39m\n\u001b[31m\nNo test files found, exiting with code 1\u001b[39m\n14 workspace script(s) failed"
+      },
+      {
+        "id": "deployment-suite",
+        "name": "Deployment verification suite",
+        "command": "node scripts/deployment-verification-suite.js",
+        "weight": 10,
+        "required": true,
+        "ok": false,
+        "status": "failed",
+        "exitCode": 1,
+        "durationMs": 3385,
+        "outputTail": "==> Docker available\npassed: docker.exe --version\n\n==> Docker compose available\npassed: docker.exe compose version\n\n==> Helm available\npassed: helm.exe version --short\n\n==> Kubernetes context available\nfailed: kubectl.exe config current-context\n\n==> Compose config: infra/docker/docker-compose.yml\npassed: docker.exe compose -f infra/docker/docker-compose.yml config --quiet\n\n==> Compose config: infra/docker/docker-compose.frontend.yml\npassed: docker.exe compose -f infra/docker/docker-compose.frontend.yml config --quiet\n\n==> Compose config: infra/docker/docker-compose.e2e.yml\npassed: docker.exe compose -f infra/docker/docker-compose.e2e.yml config --quiet\n\n==> Helm dependency build: infra/helm/enterprise-copilot\npassed: helm.exe dependency build infra/helm/enterprise-copilot\n\n==> Helm lint: infra/helm/enterprise-copilot\npassed: helm.exe lint infra/helm/enterprise-copilot\n\n==> Helm template: infra/helm/enterprise-copilot\npassed: helm.exe template rc1-validation infra/helm/enterprise-copilot\n\n==> Helm dependency build: infra/helm/observability\npassed: helm.exe dependency build infra/helm/observability\n\n==> Helm lint: infra/helm/observability\npassed: helm.exe lint infra/helm/observability\n\n==> Helm template: infra/helm/observability\npassed: helm.exe template rc1-validation infra/helm/observability\n\ndeployment verification failed\nreport: docs\\reports\\deployment-verification-suite.json"
+      },
+      {
+        "id": "docker-stack",
+        "name": "Docker stack start validation",
+        "command": "not executed",
+        "weight": 7,
+        "required": true,
+        "ok": false,
+        "status": "skipped",
+        "exitCode": null,
+        "durationMs": 0,
+        "outputTail": "",
+        "error": "Skipped by --skip-platform"
+      },
+      {
+        "id": "golden-path",
+        "name": "Golden Path validation",
+        "command": "not executed",
+        "weight": 5,
+        "required": true,
+        "ok": false,
+        "status": "skipped",
+        "exitCode": null,
+        "durationMs": 0,
+        "outputTail": "",
+        "error": "Skipped by --skip-platform"
+      },
+      {
+        "id": "e2e",
+        "name": "E2E suite",
+        "command": "corepack.cmd pnpm run test:e2e:platform",
+        "weight": 4,
+        "required": true,
+        "ok": true,
+        "status": "passed",
+        "exitCode": 0,
+        "durationMs": 6616,
+        "outputTail": "\u001b[7m\u001b[1m\u001b[36m RUN \u001b[39m\u001b[22m\u001b[27m \u001b[36mv1.6.1\u001b[39m \u001b[90mC:/Users/silla/OneDrive/Documents/Enterprise AI Workflow Copilot\u001b[39m\n\n \u001b[32m✓\u001b[39m tests/e2e-platform/suites/realtime-collaboration.e2e.test.ts\u001b[2m > \u001b[22mcollaboration synchronization\u001b[2m > \u001b[22mbroadcasts workspace mutations across realtime websocket peers\n \u001b[32m✓\u001b[39m tests/e2e-platform/suites/event-bus-replay.e2e.test.ts\u001b[2m > \u001b[22mevent bus integration and runtime replay\u001b[2m > \u001b[22mpublishes correlated events and replays only tenant-scoped history\n \u001b[32m✓\u001b[39m tests/e2e-platform/suites/marketplace.e2e.test.ts\u001b[2m > \u001b[22mmarketplace publishing and import\u001b[2m > \u001b[22mpublishes and imports an enterprise agent package with traceability\n \u001b[32m✓\u001b[39m tests/e2e-platform/suites/security-tenancy.e2e.test.ts\u001b[2m > \u001b[22mRBAC authorization and tenant isolation\u001b[2m > \u001b[22mallows privileged workflow execution and rejects viewer mutation\n \u001b[32m✓\u001b[39m tests/e2e-platform/suites/observability.e2e.test.ts\u001b[2m > \u001b[22mobservability assertions and distributed traces\u001b[2m > \u001b[22mvalidates required trace spans and exposes Prometheus metrics\n \u001b[32m✓\u001b[39m tests/e2e-platform/suites/copilot-streaming.e2e.test.ts\u001b[2m > \u001b[22mcopilot interactions and streaming AI responses\u001b[2m > \u001b[22mstreams context, token chunks, and terminal trace metadata\n \u001b[32m✓\u001b[39m tests/e2e-platform/suites/workflow-execution.e2e.test.ts\u001b[2m > \u001b[22mworkflow execution\u001b[2m > \u001b[22mexecutes a distributed workflow and preserves tenant trace context\n \u001b[32m✓\u001b[39m tests/e2e-platform/suites/ai-memory.e2e.test.ts\u001b[2m > \u001b[22mAI memory retrieval\u001b[2m > \u001b[22mreturns ranked tenant-scoped memory hits for copilot grounding\n\n\u001b[2m Test Files \u001b[22m \u001b[1m\u001b[32m8 passed\u001b[39m\u001b[22m\u001b[90m (8)\u001b[39m\n\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m8 passed\u001b[39m\u001b[22m\u001b[90m (8)\u001b[39m\n\u001b[2m   Start at \u001b[22m 17:57:48\n\u001b[2m   Duration \u001b[22m 3.65s\u001b[2m (transform 485ms, setup 1ms, collect 1.13s, tests 901ms, environment 3ms, prepare 3.89s)\u001b[22m\n\n$ vitest run tests/e2e-platform/suites --config tests/e2e-platform/vitest.e2e.config.ts --reporter=verbose --outputFile tests/reports/e2e-platform-results.json\n\u001b[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.\u001b[39m"
+      },
+      {
+        "id": "preview-deploy",
+        "name": "Preview deployment validation",
+        "command": "not executed",
+        "weight": 1,
+        "required": true,
+        "ok": false,
+        "status": "skipped",
+        "exitCode": null,
+        "durationMs": 0,
+        "outputTail": "",
+        "error": "Skipped by --skip-preview"
+      }
+    ]
+  },
+  "score": 50,
+  "status": "failed",
+  "requiredFailures": [
+    {
+      "id": "env:Kubernetes context",
+      "name": "Kubernetes context",
+      "status": "failed"
+    },
+    {
+      "id": "typecheck",
+      "name": "TypeScript validation",
+      "status": "failed"
+    },
+    {
+      "id": "build",
+      "name": "Workspace build validation",
+      "status": "failed"
+    },
+    {
+      "id": "tests",
+      "name": "Workspace test validation",
+      "status": "failed"
+    },
+    {
+      "id": "deployment-suite",
+      "name": "Deployment verification suite",
+      "status": "failed"
+    },
+    {
+      "id": "docker-stack",
+      "name": "Docker stack start validation",
+      "status": "skipped",
+      "error": "Skipped by --skip-platform"
+    },
+    {
+      "id": "golden-path",
+      "name": "Golden Path validation",
+      "status": "skipped",
+      "error": "Skipped by --skip-platform"
+    },
+    {
+      "id": "preview-deploy",
+      "name": "Preview deployment validation",
+      "status": "skipped",
+      "error": "Skipped by --skip-preview"
+    }
+  ]
+}

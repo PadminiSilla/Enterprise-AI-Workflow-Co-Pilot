@@ -1,0 +1,7 @@
+﻿kubectl : error: unable to forward port because pod is not running. Current status=Pending
+At line:2 char:1
++ kubectl --insecure-skip-tls-verify=true port-forward -n enterprise-ai ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (error: unable t... status=Pending:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

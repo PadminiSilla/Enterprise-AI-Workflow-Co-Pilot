@@ -1,0 +1,110 @@
+{
+  "name": "@enterprise-copilot/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@opentelemetry/api": "catalog:",
+    "@opentelemetry/auto-instrumentations-node": "catalog:",
+    "@opentelemetry/exporter-trace-otlp-http": "catalog:",
+    "@opentelemetry/sdk-node": "catalog:",
+    "@prisma/client": "catalog:",
+    "bullmq": "catalog:",
+    "cors": "catalog:",
+    "express": "catalog:",
+    "express-rate-limit": "catalog:",
+    "helmet": "catalog:",
+    "ioredis": "catalog:",
+    "node-fetch": "catalog:",
+    "pino": "catalog:",
+    "prom-client": "catalog:",
+    "swagger-ui-express": "catalog:",
+    "zod": "catalog:"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./auth/*": {
+      "types": "./dist/auth/*.d.ts",
+      "require": "./dist/auth/*.js",
+      "import": "./dist/auth/*.js",
+      "default": "./dist/auth/*.js"
+    },
+    "./agents/*": {
+      "types": "./dist/agents/*.d.ts",
+      "require": "./dist/agents/*.js",
+      "import": "./dist/agents/*.js",
+      "default": "./dist/agents/*.js"
+    },
+    "./db/*": {
+      "types": "./dist/db/*.d.ts",
+      "require": "./dist/db/*.js",
+      "import": "./dist/db/*.js",
+      "default": "./dist/db/*.js"
+    },
+    "./memory/*": {
+      "types": "./dist/memory/*.d.ts",
+      "require": "./dist/memory/*.js",
+      "import": "./dist/memory/*.js",
+      "default": "./dist/memory/*.js"
+    },
+    "./openai/*": {
+      "types": "./dist/openai/*.d.ts",
+      "require": "./dist/openai/*.js",
+      "import": "./dist/openai/*.js",
+      "default": "./dist/openai/*.js"
+    },
+    "./telemetry": {
+      "types": "./dist/telemetry/index.d.ts",
+      "require": "./dist/telemetry/index.js",
+      "import": "./dist/telemetry/index.js",
+      "default": "./dist/telemetry/index.js"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      "auth/*": [
+        "dist/auth/*"
+      ],
+      "agents/*": [
+        "dist/agents/*"
+      ],
+      "db/*": [
+        "dist/db/*"
+      ],
+      "memory/*": [
+        "dist/memory/*"
+      ],
+      "openai/*": [
+        "dist/openai/*"
+      ],
+      "telemetry": [
+        "dist/telemetry/index.d.ts"
+      ]
+    }
+  },
+  "devDependencies": {
+    "@types/cors": "catalog:",
+    "@types/express": "catalog:",
+    "@types/node": "catalog:",
+    "@types/swagger-ui-express": "catalog:",
+    "@typescript-eslint/eslint-plugin": "catalog:",
+    "@typescript-eslint/parser": "catalog:",
+    "eslint": "catalog:",
+    "husky": "catalog:",
+    "lint-staged": "catalog:",
+    "prisma": "catalog:",
+    "prettier": "catalog:",
+    "typescript": "catalog:"
+  }
+}

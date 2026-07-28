@@ -1,0 +1,40 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Rollout
+metadata:
+  name: orchestration-bff-service
+  namespace: enterprise-ai
+spec:
+  replicas: 3
+  strategy:
+    canary:
+      canaryService: orchestration-bff-canary
+      stableService: orchestration-bff-stable
+      trafficRouting:
+        nginx:
+          stableIngress: enterprise-ai-platform
+      steps:
+        - setWeight: 10
+        - pause:
+            duration: 120s
+        - setWeight: 50
+        - pause:
+            duration: 300s
+        - setWeight: 100
+  revisionHistoryLimit: 5
+  selector:
+    matchLabels:
+      app: orchestration-bff-service
+  template:
+    metadata:
+      labels:
+        app: orchestration-bff-service
+    spec:
+      containers:
+        - name: orchestration-bff-service
+          image: enterprise-copilot/orchestration-bff-service:latest
+          ports:
+            - containerPort: 8098
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8098

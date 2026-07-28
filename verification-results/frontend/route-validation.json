@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-06-03T16:51:21.322Z",
+  "results": [
+    {
+      "route": "/",
+      "url": "http://localhost:3000/",
+      "status": 200,
+      "ok": true,
+      "title": "Enterprise AI Workflow Copilot",
+      "screenshot": "verification-results\\frontend\\root.png",
+      "consoleLogs": [],
+      "pageErrors": [],
+      "error": ""
+    },
+    {
+      "route": "/workspace",
+      "url": "http://localhost:3000/workspace",
+      "status": 200,
+      "ok": true,
+      "title": "Enterprise Console | Dashboard",
+      "screenshot": "verification-results\\frontend\\workspace.png",
+      "consoleLogs": [],
+      "pageErrors": [],
+      "error": ""
+    },
+    {
+      "route": "/copilot",
+      "url": "http://localhost:3000/copilot",
+      "status": 200,
+      "ok": true,
+      "title": "Enterprise Console | Dashboard",
+      "screenshot": "verification-results\\frontend\\copilot.png",
+      "consoleLogs": [],
+      "pageErrors": [],
+      "error": ""
+    },
+    {
+      "route": "/marketplace",
+      "url": "http://localhost:3000/marketplace",
+      "status": 200,
+      "ok": true,
+      "title": "Enterprise Console | Dashboard",
+      "screenshot": "verification-results\\frontend\\marketplace.png",
+      "consoleLogs": [],
+      "pageErrors": [],
+      "error": ""
+    },
+    {
+      "route": "/observability",
+      "url": "http://localhost:3000/observability",
+      "status": 200,
+      "ok": true,
+      "title": "Enterprise Console | Dashboard",
+      "screenshot": "verification-results\\frontend\\observability.png",
+      "consoleLogs": [],
+      "pageErrors": [],
+      "error": ""
+    },
+    {
+      "route": "/runtime",
+      "url": "http://localhost:3000/runtime",
+      "status": 200,
+      "ok": true,
+      "title": "Enterprise Console | Dashboard",
+      "screenshot": "verification-results\\frontend\\runtime.png",
+      "consoleLogs": [],
+      "pageErrors": [],
+      "error": ""
+    }
+  ]
+}

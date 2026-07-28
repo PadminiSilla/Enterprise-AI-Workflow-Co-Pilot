@@ -1,0 +1,53 @@
+{{- if .Values.platform.backups.enabled }}
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: {{ include "enterprise-copilot.fullname" . }}-postgres-backup
+spec:
+  schedule: {{ .Values.platform.backups.schedule | quote }}
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          restartPolicy: OnFailure
+          containers:
+            - name: postgres-backup
+              image: postgres:16-alpine
+              envFrom:
+                - secretRef:
+                    name: {{ .Values.secrets.existingSecretName }}
+              command: ["/bin/sh", "-c"]
+              args:
+                - pg_dump "$DATABASE_URL" | gzip > /backup/postgres-$(date +%Y%m%d%H%M%S).sql.gz
+              volumeMounts:
+                - name: backup
+                  mountPath: /backup
+          volumes:
+            - name: backup
+              emptyDir: {}
+---
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: {{ include "enterprise-copilot.fullname" . }}-neo4j-backup
+spec:
+  schedule: {{ .Values.platform.backups.schedule | quote }}
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          restartPolicy: OnFailure
+          containers:
+            - name: neo4j-backup
+              image: neo4j:5
+              envFrom:
+                - secretRef:
+                    name: {{ .Values.secrets.existingSecretName }}
+              command: ["/bin/sh", "-c"]
+              args:
+                - echo "Run neo4j-admin database dump to configured object storage target"
+{{- end }}

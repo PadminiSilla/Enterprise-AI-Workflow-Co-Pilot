@@ -1,0 +1,129 @@
+name: Deploy
+
+on:
+  push:
+    branches:
+      - main
+      - staging
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "Deployment environment (staging or production)"
+        required: true
+        default: staging
+
+env:
+  IMAGE_TAG: ${{ github.sha }}
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    outputs:
+      image-tag: ${{ env.IMAGE_TAG }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Enable pnpm
+        run: corepack enable
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build frontend
+        run: pnpm --filter enterprise-console run build
+
+      - name: Log in to Azure
+        uses: azure/login@v1
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+
+      - name: Login to ACR
+        uses: azure/docker-login@v1
+        with:
+          login-server: ${{ secrets.ACR_LOGIN_SERVER }}
+
+      - name: Build and push images
+        run: |
+          echo "Building images for ${IMAGE_TAG}"
+          docker build -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/frontend:${IMAGE_TAG} frontend/apps/enterprise-console
+          docker build -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/api-gateway:${IMAGE_TAG} backend/api-gateway
+          docker build -f backend/auth-service/Dockerfile -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/auth-service:${IMAGE_TAG} backend/auth-service
+          docker build -f backend/user-service/Dockerfile -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/user-service:${IMAGE_TAG} backend/user-service
+          docker build -f backend/tenant-service/Dockerfile -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/tenant-service:${IMAGE_TAG} backend/tenant-service
+          docker build -f backend/workflow-service/Dockerfile -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/workflow-service:${IMAGE_TAG} backend/workflow-service
+          docker build -f backend/orchestration-engine/Dockerfile -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/orchestration-engine:${IMAGE_TAG} backend/orchestration-engine
+          docker build -f backend/rag-service/Dockerfile -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/rag-service:${IMAGE_TAG} backend/rag-service
+          docker build -f backend/project-service/Dockerfile -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/project-service:${IMAGE_TAG} backend/project-service
+          docker build -f backend/email-intelligence-service/Dockerfile -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/email-intelligence-service:${IMAGE_TAG} backend/email-intelligence-service
+          docker build -f backend/meeting-intelligence-service/Dockerfile -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/meeting-intelligence-service:${IMAGE_TAG} backend/meeting-intelligence-service
+          docker build -f backend/analytics-service/Dockerfile -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/analytics-service:${IMAGE_TAG} backend/analytics-service
+          docker build -f backend/integration-service/Dockerfile -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/integration-service:${IMAGE_TAG} backend/integration-service
+          docker build -f backend/diagram-service/Dockerfile -t ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/diagram-service:${IMAGE_TAG} backend/diagram-service
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/frontend:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/api-gateway:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/auth-service:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/user-service:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/tenant-service:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/workflow-service:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/orchestration-engine:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/rag-service:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/project-service:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/email-intelligence-service:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/meeting-intelligence-service:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/analytics-service:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/integration-service:${IMAGE_TAG}
+          docker push ${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot/diagram-service:${IMAGE_TAG}
+
+  deploy:
+    needs: build-and-push
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/staging' || github.event_name == 'workflow_dispatch'
+    environment: ${{ github.ref == 'refs/heads/main' && 'production' || github.ref == 'refs/heads/staging' && 'staging' || github.event.inputs.environment }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Log in to Azure
+        uses: azure/login@v1
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+
+      - name: Set AKS context
+        uses: azure/aks-set-context@v3
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+          cluster-name: ${{ secrets.AKS_CLUSTER_NAME }}
+          resource-group: ${{ secrets.AKS_RESOURCE_GROUP }}
+
+      - name: Install Helm
+        uses: azure/setup-helm@v3
+
+      - name: Deploy application chart
+        id: helm_deploy
+        continue-on-error: true
+        run: |
+          ENVIRONMENT=$(if [ "${GITHUB_REF##*/}" = "main" ]; then echo production; elif [ "${GITHUB_REF##*/}" = "staging" ]; then echo staging; else echo "${{ github.event.inputs.environment }}"; fi)
+          VALUES_FILE="infra/helm/enterprise-copilot/values-${ENVIRONMENT}.yaml"
+          if [ ! -f "$VALUES_FILE" ]; then VALUES_FILE="infra/helm/enterprise-copilot/values-production.yaml"; fi
+          echo "Deploying using $VALUES_FILE"
+          helm upgrade --install enterprise-copilot infra/helm/enterprise-copilot \
+            --namespace enterprise-ai --create-namespace \
+            --values "$VALUES_FILE" \
+            --set global.image.repository=${{ secrets.ACR_LOGIN_SERVER }}/enterprise-copilot \
+            --set global.image.tag=${{ env.IMAGE_TAG }}
+
+      - name: Rollback failed deployment
+        if: steps.helm_deploy.outcome != 'success'
+        run: |
+          echo "Deployment failed; rolling back to previous revision."
+          helm rollback enterprise-copilot 1 --namespace enterprise-ai || true
+
+      - name: Fail on unsuccessful deploy
+        if: steps.helm_deploy.outcome != 'success'
+        run: exit 1

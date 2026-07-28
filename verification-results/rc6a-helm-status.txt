@@ -1,0 +1,144 @@
+﻿NAME: enterprise-copilot
+LAST DEPLOYED: Tue Jun  9 12:10:14 2026
+NAMESPACE: enterprise-ai
+STATUS: deployed
+REVISION: 6
+DESCRIPTION: Upgrade complete
+RESOURCES:
+==> v1/Ingress
+NAME                                                        CLASS    HOSTS                                ADDRESS   PORTS     AGE
+enterprise-copilot-enterprise-copilot-api-gateway-ingress   <none>   api.enterprise-copilot.example.com             80, 443   3h28m
+enterprise-copilot-enterprise-copilot-frontend-ingress   <none>   enterprise-copilot.example.com         80, 443   3h28m
+enterprise-copilot-enterprise-copilot-orchestration-bff-service   <none>   bff.enterprise-copilot.example.com         80, 443   3h28m
+
+==> v1/Namespace
+NAME            STATUS   AGE
+enterprise-ai   Active   3h28m
+
+==> v1/PodDisruptionBudget
+NAME                                                           MIN AVAILABLE   MAX UNAVAILABLE   ALLOWED DISRUPTIONS   AGE
+enterprise-copilot-enterprise-copilot-agent-registry-service   1               N/A               0                     3h28m
+enterprise-copilot-enterprise-copilot-ai-memory-knowledge-graph   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-analytics-service   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-api-gateway   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-auth-service   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-authorization-service   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-autonomous-planning-optim   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-diagram-service   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-email-intelligence-servic   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-frontend   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-integration-service   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-meeting-intelligence-serv   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-orchestration-bff-service   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-orchestration-engine   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-project-service   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-rag-service   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-realtime-collaboration-se   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-tenant-service   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-universal-event-bus-servi   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-user-service   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-workflow-runtime-engine   1     N/A   0     3h28m
+enterprise-copilot-enterprise-copilot-workflow-service   1     N/A   0     3h28m
+
+==> v1/Service
+NAME                                                           TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)    AGE
+enterprise-copilot-enterprise-copilot-agent-registry-service   ClusterIP   10.96.33.158   <none>        8092/TCP   3h28m
+enterprise-copilot-enterprise-copilot-ai-memory-knowledge-graph   ClusterIP   10.96.95.226   <none>   8095/TCP   3h28m
+enterprise-copilot-enterprise-copilot-analytics-service   ClusterIP   10.96.162.151   <none>   8109/TCP   3h28m
+enterprise-copilot-enterprise-copilot-api-gateway   ClusterIP   10.96.61.165   <none>   8080/TCP   3h28m
+enterprise-copilot-enterprise-copilot-auth-service   ClusterIP   10.96.236.79   <none>   8101/TCP   3h28m
+enterprise-copilot-enterprise-copilot-authorization-service   ClusterIP   10.96.30.55   <none>   8093/TCP   3h28m
+enterprise-copilot-enterprise-copilot-autonomous-planning-optim   ClusterIP   10.96.46.202   <none>   8096/TCP   3h28m
+enterprise-copilot-enterprise-copilot-diagram-service   ClusterIP   10.96.61.241   <none>   8112/TCP   3h28m
+enterprise-copilot-enterprise-copilot-email-intelligence-servic   ClusterIP   10.96.223.37   <none>   8107/TCP   3h28m
+enterprise-copilot-enterprise-copilot-frontend   ClusterIP   10.96.34.198   <none>   3000/TCP   3h28m
+enterprise-copilot-enterprise-copilot-integration-service   ClusterIP   10.96.209.165   <none>   8110/TCP   3h28m
+enterprise-copilot-enterprise-copilot-meeting-intelligence-serv   ClusterIP   10.96.255.128   <none>   8108/TCP   3h28m
+enterprise-copilot-enterprise-copilot-orchestration-bff-service   ClusterIP   10.96.46.28   <none>   8098/TCP   3h28m
+enterprise-copilot-enterprise-copilot-orchestration-engine   ClusterIP   10.96.51.150   <none>   8104/TCP   3h28m
+enterprise-copilot-enterprise-copilot-project-service   ClusterIP   10.96.70.112   <none>   8106/TCP   3h28m
+enterprise-copilot-enterprise-copilot-rag-service   ClusterIP   10.96.85.94   <none>   8105/TCP   3h28m
+enterprise-copilot-enterprise-copilot-realtime-collaboration-se   ClusterIP   10.96.126.220   <none>   8097/TCP   3h28m
+enterprise-copilot-enterprise-copilot-tenant-service   ClusterIP   10.96.33.143   <none>   8102/TCP   3h28m
+enterprise-copilot-enterprise-copilot-universal-event-bus-servi   ClusterIP   10.96.203.81   <none>   8091/TCP   3h28m
+enterprise-copilot-enterprise-copilot-user-service   ClusterIP   10.96.169.50   <none>   8111/TCP   3h28m
+enterprise-copilot-enterprise-copilot-workflow-runtime-engine   ClusterIP   10.96.172.125   <none>   8090/TCP   3h28m
+enterprise-copilot-enterprise-copilot-workflow-service   ClusterIP   10.96.108.76   <none>   8103/TCP   3h28m
+
+==> v1/Deployment
+NAME                                                           READY   UP-TO-DATE   AVAILABLE   AGE
+enterprise-copilot-enterprise-copilot-agent-registry-service   0/1     1            0           3h25m
+enterprise-copilot-enterprise-copilot-ai-memory-knowledge-graph   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-analytics-service   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-api-gateway   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-auth-service   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-authorization-service   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-autonomous-planning-optim   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-diagram-service   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-email-intelligence-servic   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-frontend   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-integration-service   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-meeting-intelligence-serv   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-orchestration-bff-service   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-orchestration-engine   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-project-service   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-rag-service   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-realtime-collaboration-se   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-tenant-service   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-universal-event-bus-servi   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-user-service   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-workflow-runtime-engine   0/1   1     0     3h25m
+enterprise-copilot-enterprise-copilot-workflow-service   0/1   1     0     3h25m
+
+==> v1/Pod(related)
+NAME                                                              READY   STATUS                       RESTARTS   AGE
+enterprise-copilot-enterprise-copilot-agent-registry-serviph5mq   0/1     CreateContainerConfigError   0          3h5m
+enterprise-copilot-enterprise-copilot-ai-memory-knowledge-6crz4   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-analytics-service-697mmnh   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-api-gateway-5bb57c956wcfx   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-auth-service-85f5bdf69j8c   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-authorization-servic9g7hc   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-autonomous-planning-zk26f   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-diagram-service-5c55txll4   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-email-intelligence-sbs5fp   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-frontend-7d455947d4-c6d8s   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-integration-service-qqkzt   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-meeting-intelligencejnvdj   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-orchestration-bff-sejhmcc   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-orchestration-enginem964l   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-project-service-77cdp774m   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-rag-service-6b575f4bqzp7x   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-realtime-collaboratijgxdc   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-tenant-service-687dbd7jbh   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-universal-event-bus-tghd6   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-user-service-6cb6f94474ck   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-workflow-runtime-engnb4f6   0/1   CreateContainerConfigError   0     3h5m
+enterprise-copilot-enterprise-copilot-workflow-service-65clt29j   0/1   CreateContainerConfigError   0     3h5m
+
+==> v2/HorizontalPodAutoscaler
+NAME                                                           REFERENCE                                                                 TARGETS                                     MINPODS   MAXPODS   REPLICAS   AGE
+enterprise-copilot-enterprise-copilot-agent-registry-service   Deployment/enterprise-copilot-enterprise-copilot-agent-registry-service   cpu: <unknown>/60%, memory: <unknown>/70%   1         2         1          3h28m
+enterprise-copilot-enterprise-copilot-ai-memory-knowledge-graph   Deployment/enterprise-copilot-enterprise-copilot-ai-memory-knowledge-graph   cpu: <unknown>/60%, memory: <unknown>/75%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-analytics-service   Deployment/enterprise-copilot-enterprise-copilot-analytics-service   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-api-gateway   Deployment/enterprise-copilot-enterprise-copilot-api-gateway   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-auth-service   Deployment/enterprise-copilot-enterprise-copilot-auth-service   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-authorization-service   Deployment/enterprise-copilot-enterprise-copilot-authorization-service   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-autonomous-planning-optim   Deployment/enterprise-copilot-enterprise-copilot-autonomous-planning-optim   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-diagram-service   Deployment/enterprise-copilot-enterprise-copilot-diagram-service   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-email-intelligence-servic   Deployment/enterprise-copilot-enterprise-copilot-email-intelligence-servic   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-frontend   Deployment/enterprise-copilot-enterprise-copilot-frontend   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-integration-service   Deployment/enterprise-copilot-enterprise-copilot-integration-service   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-meeting-intelligence-serv   Deployment/enterprise-copilot-enterprise-copilot-meeting-intelligence-serv   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-orchestration-bff-service   Deployment/enterprise-copilot-enterprise-copilot-orchestration-bff-service   cpu: <unknown>/60%, memory: <unknown>/70%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-orchestration-engine   Deployment/enterprise-copilot-enterprise-copilot-orchestration-engine   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-project-service   Deployment/enterprise-copilot-enterprise-copilot-project-service   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-rag-service   Deployment/enterprise-copilot-enterprise-copilot-rag-service   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-realtime-collaboration-se   Deployment/enterprise-copilot-enterprise-copilot-realtime-collaboration-se   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-tenant-service   Deployment/enterprise-copilot-enterprise-copilot-tenant-service   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-universal-event-bus-servi   Deployment/enterprise-copilot-enterprise-copilot-universal-event-bus-servi   cpu: <unknown>/60%, memory: <unknown>/75%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-user-service   Deployment/enterprise-copilot-enterprise-copilot-user-service   cpu: <unknown>/60%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-workflow-runtime-engine   Deployment/enterprise-copilot-enterprise-copilot-workflow-runtime-engine   cpu: <unknown>/60%, memory: <unknown>/75%   1     2     1     3h28m
+enterprise-copilot-enterprise-copilot-workflow-service   Deployment/enterprise-copilot-enterprise-copilot-workflow-service   cpu: <unknown>/60%   1     2     1     3h28m
+
+
+TEST SUITE: None

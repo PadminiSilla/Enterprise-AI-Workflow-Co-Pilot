@@ -1,0 +1,14 @@
+{
+  "id": "pkg-renewal-risk-copilot",
+  "name": "Renewal Risk Copilot",
+  "publisher": "enterprise-ai",
+  "version": "2.3.0",
+  "capabilities": ["memory_retrieval", "workflow_execution", "streaming_response"],
+  "permissions": ["workflow:read", "workflow:execute", "memory:query"],
+  "artifacts": [
+    {
+      "type": "workflow-template",
+      "path": "../workflows/enterprise-orchestration.workflow.json"
+    }
+  ]
+}

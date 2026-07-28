@@ -1,0 +1,38 @@
+global:
+  environment: production
+  storageClass: managed-csi
+prometheus:
+  enabled: true
+  image: prom/prometheus:v2.52.0
+  retention: 30d
+  scrapeInterval: 30s
+  storage: 50Gi
+grafana:
+  enabled: true
+  image: grafana/grafana:10.4.2
+  adminUser: admin
+  existingSecret: grafana-admin
+  ingress:
+    enabled: true
+    hostname: grafana.enterprise-copilot.example.com
+    tlsSecret: grafana-tls
+otelCollector:
+  enabled: true
+  image: otel/opentelemetry-collector-contrib:0.100.0
+  endpoint: 0.0.0.0:4317
+  replicas: 2
+loki:
+  enabled: true
+  image: grafana/loki:2.9.8
+  retention: 168h
+  storage: 50Gi
+tempo:
+  enabled: true
+  image: grafana/tempo:2.4.1
+  storage: 50Gi
+jaeger:
+  enabled: true
+  image: jaegertracing/all-in-one:1.57
+alerts:
+  enabled: true
+  slackWebhookSecret: observability-alertmanager

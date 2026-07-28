@@ -1,0 +1,869 @@
+{
+  "generatedAt": "2026-06-01T17:51:11.067Z",
+  "packageManager": "pnpm",
+  "workspaceCount": 39,
+  "workspaces": [
+    {
+      "name": "agent-registry-service",
+      "path": "backend/agent-registry-service",
+      "scripts": [
+        "build",
+        "dev",
+        "lint",
+        "start",
+        "test",
+        "type-check"
+      ]
+    },
+    {
+      "name": "@enterprise-copilot/agents",
+      "path": "backend/agents",
+      "scripts": [
+        "build",
+        "lint",
+        "test",
+        "test:watch",
+        "type-check"
+      ]
+    },
+    {
+      "name": "ai-memory-knowledge-graph-service",
+      "path": "backend/ai-memory-knowledge-graph-service",
+      "scripts": [
+        "build",
+        "db:migrate",
+        "dev",
+        "start",
+        "test",
+        "type-check"
+      ]
+    },
+    {
+      "name": "analytics-service",
+      "path": "backend/analytics-service",
+      "scripts": [
+        "build",
+        "dev",
+        "start",
+        "test",
+        "type-check"
+      ]
+    },
+    {
+      "name": "@eaiwc/api-gateway",
+      "path": "backend/api-gateway",
+      "scripts": [
+        "build",
+        "dev",
+        "format",
+        "lint",
+        "start",
+        "type-check"
+      ]
+    },
+    {
+      "name": "auth-service",
+      "path": "backend/auth-service",
+      "scripts": [
+        "build",
+        "db:generate",
+        "db:migrate",
+        "db:reset",
+        "db:seed",
+        "dev",
+        "format",
+        "lint",
+        "prisma:studio",
+        "start",
+        "test",
+        "type-check"
+      ]
+    },
+    {
+      "name": "authorization-service",
+      "path": "backend/authorization-service",
+      "scripts": [
+        "build",
+        "db:migrate",
+        "dev",
+        "start",
+        "test",
+        "type-check"
+      ]
+    },
+    {
+      "name": "autonomous-planning-optimization-engine",
+      "path": "backend/autonomous-planning-optimization-engine",
+      "scripts": [
+        "build",
+        "dev",
+        "lint",
+        "start",
+        "test",
+        "type-check"
+      ]
+    },
+    {
+      "name": "diagram-agent-service",
+      "path": "backend/diagram-agent-service",
+      "scripts": [
+        "build",
+        "dev",
+        "lint",
+        "prisma:generate",
+        "prisma:migrate",
+        "start",
+        "test"
+      ]
+    },
+    {
+      "name": "email-intelligence-service",
+      "path": "backend/email-intelligence-service",
+      "scripts": [
+        "build",
+        "dev",
+        "start",
+        "test"
+      ]
+    },
+    {
+      "name": "environment-service",
+      "path": "backend/environment-service",
+      "scripts": [
+        "build",
+        "dev",
+        "start",
+        "type-check"
+      ]
+    },
+    {
+      "name": "execution-agent",
+      "path": "backend/execution-agent",
+      "scripts": [
+        "build",
+        "dev",
+        "start"
+      ]
+    },
+    {
+      "name": "integration-service",
+      "path": "backend/integration-service",
+      "scripts": [
+        "build",
+        "dev",
+        "start",
+        "test"
+      ]
+    },
+    {
+      "name": "meeting-intelligence-service",
+      "path": "backend/meeting-intelligence-service",
+      "scripts": [
+        "build",
+        "dev",
+        "start",
+        "test"
+      ]
+    },
+    {
+      "name": "orchestration-bff-service",
+      "path": "backend/orchestration-bff-service",
+      "scripts": [
+        "build",
+        "dev",
+        "lint",
+        "start",
+        "test",
+        "type-check"
+      ]
+    },
+    {
+      "name": "orchestration-engine",
+      "path": "backend/orchestration-engine",
+      "scripts": [
+        "build",
+        "dev",
+        "start",
+        "test"
+      ]
+    },
+    {
+      "name": "orchestrator-agent",
+      "path": "backend/orchestrator-agent",
+      "scripts": [
+        "build",
+        "dev",
+        "start"
+      ]
+    },
+    {
+      "name": "planning-agent",
+      "path": "backend/planning-agent",
+      "scripts": [
+        "build",
+        "dev",
+        "start"
+      ]
+    },
+    {
+      "name": "project-service",
+      "path": "backend/project-service",
+      "scripts": [
+        "build",
+        "dev",
+        "prisma:generate",
+        "prisma:migrate",
+        "start",
+        "test"
+      ]
+    },
+    {
+      "name": "rag-service",
+      "path": "backend/rag-service",
+      "scripts": [
+        "dev",
+        "start"
+      ]
+    },
+    {
+      "name": "realtime-collaboration-service",
+      "path": "backend/realtime-collaboration-service",
+      "scripts": [
+        "build",
+        "db:migrate",
+        "dev",
+        "start",
+        "test",
+        "type-check"
+      ]
+    },
+    {
+      "name": "research-agent",
+      "path": "backend/research-agent",
+      "scripts": [
+        "build",
+        "dev",
+        "start"
+      ]
+    },
+    {
+      "name": "@enterprise-copilot/shared",
+      "path": "backend/shared",
+      "scripts": [
+        "build",
+        "lint"
+      ]
+    },
+    {
+      "name": "summarizer-agent",
+      "path": "backend/summarizer-agent",
+      "scripts": [
+        "build",
+        "dev",
+        "start"
+      ]
+    },
+    {
+      "name": "tenant-service",
+      "path": "backend/tenant-service",
+      "scripts": [
+        "dev",
+        "start"
+      ]
+    },
+    {
+      "name": "universal-event-bus-service",
+      "path": "backend/universal-event-bus-service",
+      "scripts": [
+        "build",
+        "dev",
+        "lint",
+        "start",
+        "test",
+        "type-check"
+      ]
+    },
+    {
+      "name": "user-service",
+      "path": "backend/user-service",
+      "scripts": [
+        "build",
+        "dev",
+        "prisma:generate",
+        "prisma:migrate",
+        "start",
+        "test"
+      ]
+    },
+    {
+      "name": "workflow-compiler-service",
+      "path": "backend/workflow-compiler-service",
+      "scripts": [
+        "build",
+        "dev",
+        "lint",
+        "start",
+        "test",
+        "type-check"
+      ]
+    },
+    {
+      "name": "workflow-runtime-engine",
+      "path": "backend/workflow-runtime-engine",
+      "scripts": [
+        "build",
+        "dev",
+        "lint",
+        "start",
+        "test",
+        "type-check"
+      ]
+    },
+    {
+      "name": "workflow-service",
+      "path": "backend/workflow-service",
+      "scripts": [
+        "dev",
+        "start"
+      ]
+    },
+    {
+      "name": "workspace-service",
+      "path": "backend/workspace-service",
+      "scripts": [
+        "build",
+        "dev",
+        "start",
+        "type-check"
+      ]
+    },
+    {
+      "name": "frontend/apps/enterprise-console/.next",
+      "path": "frontend/apps/enterprise-console/.next",
+      "scripts": []
+    },
+    {
+      "name": "frontend/apps/enterprise-console/.next/types",
+      "path": "frontend/apps/enterprise-console/.next/types",
+      "scripts": []
+    },
+    {
+      "name": "enterprise-console",
+      "path": "frontend/apps/enterprise-console",
+      "scripts": [
+        "build",
+        "dev",
+        "lint",
+        "start"
+      ]
+    },
+    {
+      "name": "@enterprise-copilot/analytics-widgets",
+      "path": "frontend/libs/analytics-widgets",
+      "scripts": []
+    },
+    {
+      "name": "@enterprise-copilot/auth",
+      "path": "frontend/libs/auth",
+      "scripts": []
+    },
+    {
+      "name": "@enterprise-copilot/services",
+      "path": "frontend/libs/services",
+      "scripts": []
+    },
+    {
+      "name": "@enterprise-copilot/ui",
+      "path": "frontend/libs/ui",
+      "scripts": []
+    },
+    {
+      "name": "@enterprise-copilot/workflow-designer",
+      "path": "frontend/libs/workflow-designer",
+      "scripts": []
+    }
+  ],
+  "dependencyGraph": {
+    "agent-registry-service": [],
+    "@enterprise-copilot/agents": [],
+    "ai-memory-knowledge-graph-service": [],
+    "analytics-service": [
+      "@enterprise-copilot/shared"
+    ],
+    "@eaiwc/api-gateway": [
+      "@enterprise-copilot/shared"
+    ],
+    "auth-service": [],
+    "authorization-service": [],
+    "autonomous-planning-optimization-engine": [],
+    "diagram-agent-service": [
+      "@enterprise-copilot/shared"
+    ],
+    "email-intelligence-service": [
+      "@enterprise-copilot/shared"
+    ],
+    "environment-service": [],
+    "execution-agent": [
+      "@enterprise-copilot/shared"
+    ],
+    "integration-service": [
+      "@enterprise-copilot/shared"
+    ],
+    "meeting-intelligence-service": [
+      "@enterprise-copilot/shared"
+    ],
+    "orchestration-bff-service": [],
+    "orchestration-engine": [
+      "@enterprise-copilot/agents",
+      "@enterprise-copilot/shared"
+    ],
+    "orchestrator-agent": [
+      "@enterprise-copilot/shared"
+    ],
+    "planning-agent": [
+      "@enterprise-copilot/shared"
+    ],
+    "project-service": [
+      "@enterprise-copilot/shared"
+    ],
+    "rag-service": [],
+    "realtime-collaboration-service": [],
+    "research-agent": [
+      "@enterprise-copilot/shared"
+    ],
+    "@enterprise-copilot/shared": [],
+    "summarizer-agent": [
+      "@enterprise-copilot/shared"
+    ],
+    "tenant-service": [],
+    "universal-event-bus-service": [],
+    "user-service": [
+      "@enterprise-copilot/shared"
+    ],
+    "workflow-compiler-service": [],
+    "workflow-runtime-engine": [],
+    "workflow-service": [],
+    "workspace-service": [],
+    "frontend/apps/enterprise-console/.next": [],
+    "frontend/apps/enterprise-console/.next/types": [],
+    "enterprise-console": [],
+    "@enterprise-copilot/analytics-widgets": [],
+    "@enterprise-copilot/auth": [],
+    "@enterprise-copilot/services": [],
+    "@enterprise-copilot/ui": [],
+    "@enterprise-copilot/workflow-designer": []
+  },
+  "buildOrder": [
+    "@enterprise-copilot/shared",
+    "@eaiwc/api-gateway",
+    "@enterprise-copilot/agents",
+    "@enterprise-copilot/analytics-widgets",
+    "@enterprise-copilot/auth",
+    "@enterprise-copilot/services",
+    "@enterprise-copilot/ui",
+    "@enterprise-copilot/workflow-designer",
+    "agent-registry-service",
+    "ai-memory-knowledge-graph-service",
+    "analytics-service",
+    "auth-service",
+    "authorization-service",
+    "autonomous-planning-optimization-engine",
+    "diagram-agent-service",
+    "email-intelligence-service",
+    "enterprise-console",
+    "environment-service",
+    "execution-agent",
+    "frontend/apps/enterprise-console/.next",
+    "frontend/apps/enterprise-console/.next/types",
+    "integration-service",
+    "meeting-intelligence-service",
+    "orchestration-bff-service",
+    "orchestration-engine",
+    "orchestrator-agent",
+    "planning-agent",
+    "project-service",
+    "rag-service",
+    "realtime-collaboration-service",
+    "research-agent",
+    "summarizer-agent",
+    "tenant-service",
+    "universal-event-bus-service",
+    "user-service",
+    "workflow-compiler-service",
+    "workflow-runtime-engine",
+    "workflow-service",
+    "workspace-service"
+  ],
+  "duplicateDependencyVersions": {},
+  "tsconfigs": [
+    {
+      "path": "backend/agent-registry-service/tsconfig.json",
+      "extends": null,
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/agents/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/ai-memory-knowledge-graph-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/analytics-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": [
+        "../shared"
+      ]
+    },
+    {
+      "path": "backend/api-gateway/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/auth-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/authorization-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/autonomous-planning-optimization-engine/tsconfig.json",
+      "extends": null,
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/diagram-agent-service/tsconfig.json",
+      "extends": null,
+      "composite": true,
+      "references": [
+        "../shared"
+      ]
+    },
+    {
+      "path": "backend/email-intelligence-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": [
+        "../shared"
+      ]
+    },
+    {
+      "path": "backend/environment-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/execution-agent/tsconfig.json",
+      "extends": "../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/integration-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": [
+        "../shared"
+      ]
+    },
+    {
+      "path": "backend/meeting-intelligence-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": [
+        "../shared"
+      ]
+    },
+    {
+      "path": "backend/orchestration-bff-service/tsconfig.json",
+      "extends": null,
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/orchestration-engine/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": [
+        "../agents",
+        "../shared"
+      ]
+    },
+    {
+      "path": "backend/orchestrator-agent/tsconfig.json",
+      "extends": "../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/planning-agent/tsconfig.json",
+      "extends": "../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/project-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": [
+        "../shared"
+      ]
+    },
+    {
+      "path": "backend/rag-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/realtime-collaboration-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/research-agent/tsconfig.json",
+      "extends": "../tsconfig.base.json",
+      "composite": true,
+      "references": [
+        "../shared"
+      ]
+    },
+    {
+      "path": "backend/shared/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/summarizer-agent/tsconfig.json",
+      "extends": "../tsconfig.base.json",
+      "composite": true,
+      "references": [
+        "../shared"
+      ]
+    },
+    {
+      "path": "backend/tenant-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/tsconfig.base.json",
+      "extends": "../tsconfig.base.json",
+      "composite": false,
+      "references": []
+    },
+    {
+      "path": "backend/universal-event-bus-service/tsconfig.json",
+      "extends": null,
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/user-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": [
+        "../shared"
+      ]
+    },
+    {
+      "path": "backend/workflow-compiler-service/tsconfig.json",
+      "extends": null,
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/workflow-runtime-engine/tsconfig.json",
+      "extends": null,
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/workflow-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "backend/workspace-service/tsconfig.json",
+      "extends": "../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "frontend/apps/enterprise-console/tsconfig.json",
+      "extends": "../../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "frontend/libs/analytics-widgets/tsconfig.json",
+      "extends": "../../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "frontend/libs/auth/tsconfig.json",
+      "extends": "../../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "frontend/libs/services/tsconfig.json",
+      "extends": "../../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "frontend/libs/ui/tsconfig.json",
+      "extends": "../../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "frontend/libs/workflow-designer/tsconfig.json",
+      "extends": "../../../tsconfig.base.json",
+      "composite": true,
+      "references": []
+    },
+    {
+      "path": "tsconfig.base.json",
+      "extends": null,
+      "composite": false,
+      "references": []
+    },
+    {
+      "path": "tsconfig.json",
+      "extends": null,
+      "composite": false,
+      "references": [
+        "./backend/agent-registry-service",
+        "./backend/agents",
+        "./backend/ai-memory-knowledge-graph-service",
+        "./backend/analytics-service",
+        "./backend/api-gateway",
+        "./backend/auth-service",
+        "./backend/authorization-service",
+        "./backend/autonomous-planning-optimization-engine",
+        "./backend/diagram-agent-service",
+        "./backend/email-intelligence-service",
+        "./backend/environment-service",
+        "./backend/execution-agent",
+        "./backend/integration-service",
+        "./backend/meeting-intelligence-service",
+        "./backend/orchestration-bff-service",
+        "./backend/orchestration-engine",
+        "./backend/orchestrator-agent",
+        "./backend/planning-agent",
+        "./backend/project-service",
+        "./backend/rag-service",
+        "./backend/realtime-collaboration-service",
+        "./backend/research-agent",
+        "./backend/shared",
+        "./backend/summarizer-agent",
+        "./backend/tenant-service",
+        "./backend/universal-event-bus-service",
+        "./backend/user-service",
+        "./backend/workflow-compiler-service",
+        "./backend/workflow-runtime-engine",
+        "./backend/workflow-service",
+        "./backend/workspace-service",
+        "./frontend/apps/enterprise-console",
+        "./frontend/libs/analytics-widgets",
+        "./frontend/libs/auth",
+        "./frontend/libs/services",
+        "./frontend/libs/ui",
+        "./frontend/libs/workflow-designer"
+      ]
+    }
+  ],
+  "validationSurfaces": {
+    "openApiFiles": [],
+    "dockerFiles": [
+      "backend/agent-registry-service/Dockerfile",
+      "backend/ai-memory-knowledge-graph-service/Dockerfile",
+      "backend/analytics-service/Dockerfile",
+      "backend/api-gateway/Dockerfile",
+      "backend/auth-service/Dockerfile",
+      "backend/authorization-service/Dockerfile",
+      "backend/autonomous-planning-optimization-engine/Dockerfile",
+      "backend/diagram-agent-service/Dockerfile",
+      "backend/email-intelligence-service/Dockerfile",
+      "backend/environment-service/Dockerfile",
+      "backend/execution-agent/Dockerfile",
+      "backend/integration-service/Dockerfile",
+      "backend/meeting-intelligence-service/Dockerfile",
+      "backend/orchestration-bff-service/Dockerfile",
+      "backend/orchestration-engine/Dockerfile",
+      "backend/orchestrator-agent/Dockerfile",
+      "backend/planning-agent/Dockerfile",
+      "backend/project-service/Dockerfile",
+      "backend/rag-service/Dockerfile",
+      "backend/realtime-collaboration-service/Dockerfile",
+      "backend/research-agent/Dockerfile",
+      "backend/summarizer-agent/Dockerfile",
+      "backend/tenant-service/Dockerfile",
+      "backend/universal-event-bus-service/Dockerfile",
+      "backend/user-service/Dockerfile",
+      "backend/workflow-compiler-service/Dockerfile",
+      "backend/workflow-runtime-engine/Dockerfile",
+      "backend/workflow-service/Dockerfile",
+      "backend/workspace-service/Dockerfile",
+      "frontend/apps/enterprise-console/Dockerfile",
+      "infra/docker/docker-compose.dev.yml",
+      "infra/docker/docker-compose.e2e.yml",
+      "infra/docker/docker-compose.frontend.yml",
+      "infra/docker/docker-compose.yml",
+      "tests/e2e-platform/Dockerfile"
+    ],
+    "helmCharts": [
+      "infra/helm/enterprise-copilot/Chart.yaml",
+      "infra/helm/observability/Chart.yaml"
+    ]
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "area": "workspace",
+      "message": "service package is publishable; set private=true unless intentionally public",
+      "file": "frontend/apps/enterprise-console/.next/package.json"
+    },
+    {
+      "severity": "medium",
+      "area": "workspace",
+      "message": "service package is publishable; set private=true unless intentionally public",
+      "file": "frontend/apps/enterprise-console/.next/types/package.json"
+    },
+    {
+      "severity": "medium",
+      "area": "typescript",
+      "message": "workspace has no tsconfig.json",
+      "file": "frontend/apps/enterprise-console/.next/package.json"
+    },
+    {
+      "severity": "medium",
+      "area": "typescript",
+      "message": "workspace has no tsconfig.json",
+      "file": "frontend/apps/enterprise-console/.next/types/package.json"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+npm error Cannot read properties of null (reading 'name')
+npm error A complete log of this run can be found in: C:\Users\silla\AppData\Local\npm-cache\_logs\2026-05-25T17_55_32_707Z-debug-0.log

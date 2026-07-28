@@ -1,0 +1,371 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\tests\\e2e-platform\\playwright.config.ts",
+    "rootDir": "C:/Users/silla/OneDrive/Documents/Enterprise AI Workflow Copilot/tests/e2e-platform/playwright",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/silla/OneDrive/Documents/Enterprise AI Workflow Copilot/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/silla/OneDrive/Documents/Enterprise AI Workflow Copilot/tests/e2e-platform/playwright",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      },
+      {
+        "outputDir": "C:/Users/silla/OneDrive/Documents/Enterprise AI Workflow Copilot/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "api-contracts",
+        "name": "api-contracts",
+        "testDir": "C:/Users/silla/OneDrive/Documents/Enterprise AI Workflow Copilot/tests/e2e-platform/playwright",
+        "testIgnore": [],
+        "testMatch": [
+          "/.*\\.api\\.spec\\.ts/"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "../../tests/reports/playwright-html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../../tests/reports/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.60.0",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "workspace-collaboration.spec.ts",
+      "file": "workspace-collaboration.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Phase 5 collaborative workspace",
+          "file": "workspace-collaboration.spec.ts",
+          "line": 30,
+          "column": 6,
+          "specs": [
+            {
+              "title": "workspace home shows projects, conversations, activity, notifications, and shared work",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1932,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-28T11:01:03.859Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e00f9a707f06b248de5d-ec5fb70ea2abee840841",
+              "file": "workspace-collaboration.spec.ts",
+              "line": 35,
+              "column": 7
+            },
+            {
+              "title": "projects can be created, edited, favorited, searched, filtered, and archived",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 2521,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('archived')\nExpected: visible\nError: strict mode violation: getByText('archived') resolved to 2 elements:\n    1) <option value=\"archived\">archived</option> aka getByLabel('Filterallactiveat-')\n    2) <span class=\"inline-flex items-center rounded-lg border px-2 py-1 text-xs font-medium border-white/10 bg-white/5 text-slate-300\">archived</span> aka getByTestId('project-card').getByText('archived')\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('archived')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('archived')\nExpected: visible\nError: strict mode violation: getByText('archived') resolved to 2 elements:\n    1) <option value=\"archived\">archived</option> aka getByLabel('Filterallactiveat-')\n    2) <span class=\"inline-flex items-center rounded-lg border px-2 py-1 text-xs font-medium border-white/10 bg-white/5 text-slate-300\">archived</span> aka getByTestId('project-card').getByText('archived')\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('archived')\u001b[22m\n\n    at C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\tests\\e2e-platform\\playwright\\workspace-collaboration.spec.ts:64:46",
+                        "location": {
+                          "file": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\tests\\e2e-platform\\playwright\\workspace-collaboration.spec.ts",
+                          "column": 46,
+                          "line": 64
+                        },
+                        "snippet": "  62 |     await expect(page.getByText(\"Updated shared AI workspace\")).toBeVisible();\n  63 |     await page.getByRole(\"button\", { name: /Archive Revenue Operations AI/ }).click();\n> 64 |     await expect(page.getByText(\"archived\")).toBeVisible();\n     |                                              ^\n  65 |   });\n  66 |\n  67 |   test(\"teams support invite, role change, removal, sessions, and activity\", async ({ page }) => {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\tests\\e2e-platform\\playwright\\workspace-collaboration.spec.ts",
+                            "column": 46,
+                            "line": 64
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('archived')\nExpected: visible\nError: strict mode violation: getByText('archived') resolved to 2 elements:\n    1) <option value=\"archived\">archived</option> aka getByLabel('Filterallactiveat-')\n    2) <span class=\"inline-flex items-center rounded-lg border px-2 py-1 text-xs font-medium border-white/10 bg-white/5 text-slate-300\">archived</span> aka getByTestId('project-card').getByText('archived')\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('archived')\u001b[22m\n\n\n  62 |     await expect(page.getByText(\"Updated shared AI workspace\")).toBeVisible();\n  63 |     await page.getByRole(\"button\", { name: /Archive Revenue Operations AI/ }).click();\n> 64 |     await expect(page.getByText(\"archived\")).toBeVisible();\n     |                                              ^\n  65 |   });\n  66 |\n  67 |   test(\"teams support invite, role change, removal, sessions, and activity\", async ({ page }) => {\n    at C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\tests\\e2e-platform\\playwright\\workspace-collaboration.spec.ts:64:46"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-28T11:01:06.381Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\test-results\\workspace-collaboration-Ph-3ea63-rched-filtered-and-archived-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\test-results\\workspace-collaboration-Ph-3ea63-rched-filtered-and-archived-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\test-results\\workspace-collaboration-Ph-3ea63-rched-filtered-and-archived-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\test-results\\workspace-collaboration-Ph-3ea63-rched-filtered-and-archived-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\tests\\e2e-platform\\playwright\\workspace-collaboration.spec.ts",
+                        "column": 46,
+                        "line": 64
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "e00f9a707f06b248de5d-17f1348bdea069e33fc4",
+              "file": "workspace-collaboration.spec.ts",
+              "line": 45,
+              "column": 7
+            },
+            {
+              "title": "teams support invite, role change, removal, sessions, and activity",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1280,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-28T11:01:10.830Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e00f9a707f06b248de5d-947801515546a9b11ec4",
+              "file": "workspace-collaboration.spec.ts",
+              "line": 67,
+              "column": 7
+            },
+            {
+              "title": "notifications, settings, and audit log expose enterprise controls",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 1911,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('AI recommendation')\nExpected: visible\nError: strict mode violation: getByText('AI recommendation') resolved to 4 elements:\n    1) <p class=\"mt-1 text-sm text-slate-400\">Filter enterprise alerts, AI recommendations, and…</p> aka getByText('Filter enterprise alerts, AI')\n    2) <h3 class=\"font-medium text-white\">AI recommendation</h3> aka getByRole('heading', { name: 'AI recommendation' })\n    3) <button type=\"button\" aria-pressed=\"false\" class=\"rounded-lg border px-2.5 py-1 text-xs font-medium capitalize transition border-white/10 text-slate-400 hover:bg-white/10 hover:text-white\">ai recommendation</button> aka getByRole('button', { name: 'ai recommendation' })\n    4) <p class=\"inline-flex items-center gap-2 text-sm font-medium text-white\">…</p> aka getByLabel('Enterprise notification center').getByText('AI recommendation', { exact: true })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('AI recommendation')\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('AI recommendation')\nExpected: visible\nError: strict mode violation: getByText('AI recommendation') resolved to 4 elements:\n    1) <p class=\"mt-1 text-sm text-slate-400\">Filter enterprise alerts, AI recommendations, and…</p> aka getByText('Filter enterprise alerts, AI')\n    2) <h3 class=\"font-medium text-white\">AI recommendation</h3> aka getByRole('heading', { name: 'AI recommendation' })\n    3) <button type=\"button\" aria-pressed=\"false\" class=\"rounded-lg border px-2.5 py-1 text-xs font-medium capitalize transition border-white/10 text-slate-400 hover:bg-white/10 hover:text-white\">ai recommendation</button> aka getByRole('button', { name: 'ai recommendation' })\n    4) <p class=\"inline-flex items-center gap-2 text-sm font-medium text-white\">…</p> aka getByLabel('Enterprise notification center').getByText('AI recommendation', { exact: true })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('AI recommendation')\u001b[22m\n\n    at C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\tests\\e2e-platform\\playwright\\workspace-collaboration.spec.ts:83:55",
+                        "location": {
+                          "file": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\tests\\e2e-platform\\playwright\\workspace-collaboration.spec.ts",
+                          "column": 55,
+                          "line": 83
+                        },
+                        "snippet": "  81 |     await expect(page.getByRole(\"heading\", { name: \"Notification Center\" })).toBeVisible();\n  82 |     await page.getByRole(\"button\", { name: \"Mark all read\" }).click();\n> 83 |     await expect(page.getByText(\"AI recommendation\")).toBeVisible();\n     |                                                       ^\n  84 |\n  85 |     await page.goto(\"/workspace/settings\");\n  86 |     await page.getByRole(\"button\", { name: \"Security\" }).click();"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\tests\\e2e-platform\\playwright\\workspace-collaboration.spec.ts",
+                            "column": 55,
+                            "line": 83
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('AI recommendation')\nExpected: visible\nError: strict mode violation: getByText('AI recommendation') resolved to 4 elements:\n    1) <p class=\"mt-1 text-sm text-slate-400\">Filter enterprise alerts, AI recommendations, and…</p> aka getByText('Filter enterprise alerts, AI')\n    2) <h3 class=\"font-medium text-white\">AI recommendation</h3> aka getByRole('heading', { name: 'AI recommendation' })\n    3) <button type=\"button\" aria-pressed=\"false\" class=\"rounded-lg border px-2.5 py-1 text-xs font-medium capitalize transition border-white/10 text-slate-400 hover:bg-white/10 hover:text-white\">ai recommendation</button> aka getByRole('button', { name: 'ai recommendation' })\n    4) <p class=\"inline-flex items-center gap-2 text-sm font-medium text-white\">…</p> aka getByLabel('Enterprise notification center').getByText('AI recommendation', { exact: true })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('AI recommendation')\u001b[22m\n\n\n  81 |     await expect(page.getByRole(\"heading\", { name: \"Notification Center\" })).toBeVisible();\n  82 |     await page.getByRole(\"button\", { name: \"Mark all read\" }).click();\n> 83 |     await expect(page.getByText(\"AI recommendation\")).toBeVisible();\n     |                                                       ^\n  84 |\n  85 |     await page.goto(\"/workspace/settings\");\n  86 |     await page.getByRole(\"button\", { name: \"Security\" }).click();\n    at C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\tests\\e2e-platform\\playwright\\workspace-collaboration.spec.ts:83:55"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-28T11:01:12.724Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\test-results\\workspace-collaboration-Ph-7b180--expose-enterprise-controls-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\test-results\\workspace-collaboration-Ph-7b180--expose-enterprise-controls-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\test-results\\workspace-collaboration-Ph-7b180--expose-enterprise-controls-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\test-results\\workspace-collaboration-Ph-7b180--expose-enterprise-controls-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\tests\\e2e-platform\\playwright\\workspace-collaboration.spec.ts",
+                        "column": 55,
+                        "line": 83
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "e00f9a707f06b248de5d-7c97b9d2590d372f9ad2",
+              "file": "workspace-collaboration.spec.ts",
+              "line": 79,
+              "column": 7
+            },
+            {
+              "title": "workspace pages avoid horizontal overflow on desktop, tablet, and mobile",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2021,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-28T11:01:16.782Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e00f9a707f06b248de5d-359fc7395658c41d20db",
+              "file": "workspace-collaboration.spec.ts",
+              "line": 97,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-07-28T11:01:02.712Z",
+    "duration": 18327.424,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

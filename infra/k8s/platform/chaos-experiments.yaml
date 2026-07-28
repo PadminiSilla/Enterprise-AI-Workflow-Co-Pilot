@@ -1,0 +1,33 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: PodChaos
+metadata:
+  name: bff-pod-failure
+  namespace: enterprise-ai
+spec:
+  action: pod-failure
+  mode: one
+  duration: 60s
+  selector:
+    namespaces:
+      - enterprise-ai
+    labelSelectors:
+      app.kubernetes.io/component: orchestration-bff-service
+---
+apiVersion: chaos-mesh.org/v1alpha1
+kind: NetworkChaos
+metadata:
+  name: memory-service-latency
+  namespace: enterprise-ai
+spec:
+  action: delay
+  mode: all
+  selector:
+    namespaces:
+      - enterprise-ai
+    labelSelectors:
+      app.kubernetes.io/component: ai-memory-knowledge-graph-service
+  delay:
+    latency: 500ms
+    correlation: "50"
+    jitter: 100ms
+  duration: 120s

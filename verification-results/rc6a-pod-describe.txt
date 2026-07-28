@@ -1,0 +1,1747 @@
+﻿Name:             enterprise-copilot-enterprise-copilot-agent-registry-serviph5mq
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:25 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-agent-registry-service
+                  app.kubernetes.io/component=agent-registry-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=75cbf56785
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8092
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.27
+IPs:
+  IP:           10.244.0.27
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-agent-registry-service-75cbf56785
+Containers:
+  agent-registry-service:
+    Container ID:   
+    Image:          enterprise-copilot/agent-registry-service:rc6a-local
+    Image ID:       
+    Port:           8092/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     agent-registry-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            agent-registry-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+      REDIS_URL:                    redis://redis:6379
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-l4jsn (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-l4jsn:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Normal   Scheduled  3h5m                 default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-agent-registry-serviph5mq to rc6a-control-plane
+  Normal   Pulled     5s (x187 over 3h5m)  kubelet            Container image "enterprise-copilot/agent-registry-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     5s (x187 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-agent-registry-serviph5mq_enterprise-ai(75cbdf38-c4dd-4da7-b924-1839ca264f65)", container: agent-registry-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-ai-memory-knowledge-6crz4
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:25 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-ai-memory-knowledge-graph
+                  app.kubernetes.io/component=ai-memory-knowledge-graph-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=6566bdb5f8
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8095
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.28
+IPs:
+  IP:           10.244.0.28
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-ai-memory-knowledge-graph-6566bdb5f8
+Containers:
+  ai-memory-knowledge-graph-service:
+    Container ID:   
+    Image:          enterprise-copilot/ai-memory-knowledge-graph-service:rc6a-local
+    Image ID:       
+    Port:           8095/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     ai-memory-knowledge-graph-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            ai-memory-knowledge-graph-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+      NEO4J_URI:                    bolt://neo4j:7687
+      REDIS_URL:                    redis://redis:6379
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-mv8zc (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-mv8zc:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-ai-memory-knowledge-6crz4 to rc6a-control-plane
+  Normal   Pulled     15s (x185 over 3h5m)  kubelet            Container image "enterprise-copilot/ai-memory-knowledge-graph-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     15s (x185 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-ai-memory-knowledge-6crz4_enterprise-ai(6539f10d-0b7a-4497-99b0-d6ddbdb75a2a)", container: ai-memory-knowledge-graph-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-analytics-service-697mmnh
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:25 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-analytics-service
+                  app.kubernetes.io/component=analytics-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=6949b6cf4
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8109
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.29
+IPs:
+  IP:           10.244.0.29
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-analytics-service-6949b6cf4
+Containers:
+  analytics-service:
+    Container ID:   
+    Image:          enterprise-copilot/analytics-service:rc6a-local
+    Image ID:       
+    Port:           8109/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     analytics-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            analytics-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-pfx2s (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-pfx2s:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-analytics-service-697mmnh to rc6a-control-plane
+  Normal   Pulled     12s (x184 over 3h5m)  kubelet            Container image "enterprise-copilot/analytics-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     12s (x184 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-analytics-service-697mmnh_enterprise-ai(2c13a87e-6ed6-4fb1-9d57-fc66a25e62e1)", container: analytics-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-api-gateway-5bb57c956wcfx
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:25 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-api-gateway
+                  app.kubernetes.io/component=api-gateway
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=5bb57c95b
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8080
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.30
+IPs:
+  IP:           10.244.0.30
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-api-gateway-5bb57c95b
+Containers:
+  api-gateway:
+    Container ID:   
+    Image:          enterprise-copilot/api-gateway:rc6a-local
+    Image ID:       
+    Port:           8080/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                       rc6a-kind
+      APP_NAME:                          api-gateway
+      OTEL_EXPORTER_OTLP_ENDPOINT:       http://otel-collector:4317
+      OTEL_SERVICE_NAME:                 api-gateway
+      OTEL_RESOURCE_ATTRIBUTES:          deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:               traceidratio
+      OTEL_TRACES_SAMPLER_ARG:           1.0
+      ANALYTICS_SERVICE_URL:             http://analytics-service:8109
+      AUTH_SERVICE_URL:                  http://auth-service:8101
+      EMAIL_INTELLIGENCE_SERVICE_URL:    http://email-intelligence-service:8107
+      INTEGRATION_SERVICE_URL:           http://integration-service:8110
+      MEETING_INTELLIGENCE_SERVICE_URL:  http://meeting-intelligence-service:8108
+      ORCHESTRATION_ENGINE_URL:          http://orchestration-engine:8104
+      PROJECT_SERVICE_URL:               http://project-service:8106
+      RAG_SERVICE_URL:                   http://rag-service:8105
+      TENANT_SERVICE_URL:                http://tenant-service:8102
+      USER_SERVICE_URL:                  http://user-service:8111
+      WORKFLOW_SERVICE_URL:              http://workflow-service:8103
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-lnqf6 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-lnqf6:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-api-gateway-5bb57c956wcfx to rc6a-control-plane
+  Normal   Pulled     15s (x185 over 3h5m)  kubelet            Container image "enterprise-copilot/api-gateway:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     15s (x185 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-api-gateway-5bb57c956wcfx_enterprise-ai(0718abd9-5bd9-4fad-9425-9f07d3d4d3d8)", container: api-gateway)
+
+
+Name:             enterprise-copilot-enterprise-copilot-auth-service-85f5bdf69j8c
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:25 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-auth-service
+                  app.kubernetes.io/component=auth-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=85f5bdfbf8
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8101
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.31
+IPs:
+  IP:           10.244.0.31
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-auth-service-85f5bdfbf8
+Containers:
+  auth-service:
+    Container ID:   
+    Image:          enterprise-copilot/auth-service:rc6a-local
+    Image ID:       
+    Port:           8101/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     auth-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            auth-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-cwzg5 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-cwzg5:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-auth-service-85f5bdf69j8c to rc6a-control-plane
+  Normal   Pulled     16s (x185 over 3h5m)  kubelet            Container image "enterprise-copilot/auth-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     16s (x185 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-auth-service-85f5bdf69j8c_enterprise-ai(b40b008b-37e1-4737-89aa-77afe58d48ca)", container: auth-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-authorization-servic9g7hc
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:26 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-authorization-service
+                  app.kubernetes.io/component=authorization-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=5766b56bb
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8093
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.32
+IPs:
+  IP:           10.244.0.32
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-authorization-service-5766b56bb
+Containers:
+  authorization-service:
+    Container ID:   
+    Image:          enterprise-copilot/authorization-service:rc6a-local
+    Image ID:       
+    Port:           8093/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     authorization-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            authorization-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-9gp94 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-9gp94:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Normal   Scheduled  3h5m                 default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-authorization-servic9g7hc to rc6a-control-plane
+  Normal   Pulled     4s (x187 over 3h5m)  kubelet            Container image "enterprise-copilot/authorization-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     4s (x187 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-authorization-servic9g7hc_enterprise-ai(cd9dc168-47a3-4362-bddb-55afc8da77e5)", container: authorization-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-autonomous-planning-zk26f
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:26 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-autonomous-planning-optim
+                  app.kubernetes.io/component=autonomous-planning-optimization-engine
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=6ddd965489
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8096
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.33
+IPs:
+  IP:           10.244.0.33
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-autonomous-planning-optim-6ddd965489
+Containers:
+  autonomous-planning-optimization-engine:
+    Container ID:   
+    Image:          enterprise-copilot/autonomous-planning-optimization-engine:rc6a-local
+    Image ID:       
+    Port:           8096/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     autonomous-planning-optimization-engine
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            autonomous-planning-optimization-engine
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-5gq4l (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-5gq4l:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-autonomous-planning-zk26f to rc6a-control-plane
+  Normal   Pulled     10s (x186 over 3h5m)  kubelet            Container image "enterprise-copilot/autonomous-planning-optimization-engine:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     10s (x186 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-autonomous-planning-zk26f_enterprise-ai(049b9c42-93a2-49ae-9843-0b6df2dbb784)", container: autonomous-planning-optimization-engine)
+
+
+Name:             enterprise-copilot-enterprise-copilot-diagram-service-5c55txll4
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:26 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-diagram-service
+                  app.kubernetes.io/component=diagram-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=5c5569fcc6
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8112
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.34
+IPs:
+  IP:           10.244.0.34
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-diagram-service-5c5569fcc6
+Containers:
+  diagram-service:
+    Container ID:   
+    Image:          enterprise-copilot/diagram-service:rc6a-local
+    Image ID:       
+    Port:           8112/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     diagram-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            diagram-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+      CORS_ORIGINS:                 http://localhost:3000
+      DATABASE_URL:                 postgresql://copilot:copilot@postgres:5432/copilot
+      INTERNAL_SERVICE_SECRET:      
+      LOG_LEVEL:                    info
+      REDIS_URL:                    redis://redis:6379
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-fg7z2 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-fg7z2:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Normal   Scheduled  3h5m                 default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-diagram-service-5c55txll4 to rc6a-control-plane
+  Normal   Pulled     8s (x186 over 3h5m)  kubelet            Container image "enterprise-copilot/diagram-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     8s (x186 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-diagram-service-5c55txll4_enterprise-ai(1f8ff404-013b-4643-aeb3-64c13ea223ef)", container: diagram-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-email-intelligence-sbs5fp
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:27 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-email-intelligence-servic
+                  app.kubernetes.io/component=email-intelligence-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=644b68b859
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8107
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.35
+IPs:
+  IP:           10.244.0.35
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-email-intelligence-servic-644b68b859
+Containers:
+  email-intelligence-service:
+    Container ID:   
+    Image:          enterprise-copilot/email-intelligence-service:rc6a-local
+    Image ID:       
+    Port:           8107/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     email-intelligence-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            email-intelligence-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-9d6sm (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-9d6sm:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-email-intelligence-sbs5fp to rc6a-control-plane
+  Normal   Pulled     16s (x188 over 3h5m)  kubelet            Container image "enterprise-copilot/email-intelligence-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     16s (x188 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-email-intelligence-sbs5fp_enterprise-ai(fe9f16c7-3959-4c31-922b-2e13030c04e1)", container: email-intelligence-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-frontend-7d455947d4-c6d8s
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:27 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-frontend
+                  app.kubernetes.io/component=frontend
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=7d455947d4
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 3000
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.36
+IPs:
+  IP:           10.244.0.36
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-frontend-7d455947d4
+Containers:
+  frontend:
+    Container ID:   
+    Image:          enterprise-copilot/frontend:rc6a-local
+    Image ID:       
+    Port:           3000/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     frontend
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            frontend
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+      API_GATEWAY_URL:              https://api.enterprise-copilot.example.com
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-dn8gf (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-dn8gf:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-frontend-7d455947d4-c6d8s to rc6a-control-plane
+  Normal   Pulled     14s (x183 over 3h5m)  kubelet            Container image "enterprise-copilot/frontend:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     14s (x183 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-frontend-7d455947d4-c6d8s_enterprise-ai(f8b90094-78d8-43fa-879f-3a959d4a1038)", container: frontend)
+
+
+Name:             enterprise-copilot-enterprise-copilot-integration-service-qqkzt
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:27 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-integration-service
+                  app.kubernetes.io/component=integration-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=7b56bdbc94
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8110
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.37
+IPs:
+  IP:           10.244.0.37
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-integration-service-7b56bdbc94
+Containers:
+  integration-service:
+    Container ID:   
+    Image:          enterprise-copilot/integration-service:rc6a-local
+    Image ID:       
+    Port:           8110/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     integration-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            integration-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-k8lmb (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-k8lmb:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-integration-service-qqkzt to rc6a-control-plane
+  Normal   Pulled     12s (x186 over 3h5m)  kubelet            Container image "enterprise-copilot/integration-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     12s (x186 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-integration-service-qqkzt_enterprise-ai(9d081fa8-3231-49c1-a656-c86dcd66d229)", container: integration-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-meeting-intelligencejnvdj
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:28 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-meeting-intelligence-serv
+                  app.kubernetes.io/component=meeting-intelligence-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=847f75cff
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8108
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.38
+IPs:
+  IP:           10.244.0.38
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-meeting-intelligence-serv-847f75cff
+Containers:
+  meeting-intelligence-service:
+    Container ID:   
+    Image:          enterprise-copilot/meeting-intelligence-service:rc6a-local
+    Image ID:       
+    Port:           8108/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     meeting-intelligence-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            meeting-intelligence-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-bflqq (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-bflqq:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-meeting-intelligencejnvdj to rc6a-control-plane
+  Normal   Pulled     14s (x183 over 3h5m)  kubelet            Container image "enterprise-copilot/meeting-intelligence-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     14s (x183 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-meeting-intelligencejnvdj_enterprise-ai(f9f7a7ef-3ec0-434d-b452-3895b7b78379)", container: meeting-intelligence-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-orchestration-bff-sejhmcc
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:28 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-orchestration-bff-service
+                  app.kubernetes.io/component=orchestration-bff-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=74c7dfdc84
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8098
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.39
+IPs:
+  IP:           10.244.0.39
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-orchestration-bff-service-74c7dfdc84
+Containers:
+  orchestration-bff-service:
+    Container ID:   
+    Image:          enterprise-copilot/orchestration-bff-service:rc6a-local
+    Image ID:       
+    Port:           8098/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     orchestration-bff-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            orchestration-bff-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+      AGENT_REGISTRY_URL:           http://enterprise-copilot-enterprise-copilot-agent-registry-service:8092
+      AUTHORIZATION_URL:            http://enterprise-copilot-enterprise-copilot-authorization-service:8093
+      COLLABORATION_URL:            http://enterprise-copilot-enterprise-copilot-realtime-collaboration-service:8097
+      EVENT_BUS_URL:                http://enterprise-copilot-enterprise-copilot-universal-event-bus-service:8091
+      MARKETPLACE_URL:              http://enterprise-copilot-enterprise-copilot-orchestration-bff-service:8098
+      MEMORY_GRAPH_URL:             http://enterprise-copilot-enterprise-copilot-ai-memory-knowledge-graph-service:8095
+      PLANNING_OPTIMIZATION_URL:    http://enterprise-copilot-enterprise-copilot-autonomous-planning-optimization-engine:8096
+      PORT:                         8098
+      REDIS_URL:                    redis://redis:6379
+      WORKFLOW_RUNTIME_URL:         http://enterprise-copilot-enterprise-copilot-workflow-runtime-engine:8090
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-9rpjh (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-9rpjh:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-orchestration-bff-sejhmcc to rc6a-control-plane
+  Normal   Pulled     14s (x185 over 3h5m)  kubelet            Container image "enterprise-copilot/orchestration-bff-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     14s (x185 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-orchestration-bff-sejhmcc_enterprise-ai(73b00a77-ce70-4aac-807a-6a1ae8341e93)", container: orchestration-bff-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-orchestration-enginem964l
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:29 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-orchestration-engine
+                  app.kubernetes.io/component=orchestration-engine
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=6d4f45b6f4
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8104
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.41
+IPs:
+  IP:           10.244.0.41
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-orchestration-engine-6d4f45b6f4
+Containers:
+  orchestration-engine:
+    Container ID:   
+    Image:          enterprise-copilot/orchestration-engine:rc6a-local
+    Image ID:       
+    Port:           8104/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     orchestration-engine
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            orchestration-engine
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-6bx8s (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-6bx8s:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-orchestration-enginem964l to rc6a-control-plane
+  Normal   Pulled     14s (x185 over 3h5m)  kubelet            Container image "enterprise-copilot/orchestration-engine:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     14s (x185 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-orchestration-enginem964l_enterprise-ai(7341127d-f103-4576-9f07-06d3a490bdb0)", container: orchestration-engine)
+
+
+Name:             enterprise-copilot-enterprise-copilot-project-service-77cdp774m
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:29 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-project-service
+                  app.kubernetes.io/component=project-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=77cdc94f8
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8106
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.40
+IPs:
+  IP:           10.244.0.40
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-project-service-77cdc94f8
+Containers:
+  project-service:
+    Container ID:   
+    Image:          enterprise-copilot/project-service:rc6a-local
+    Image ID:       
+    Port:           8106/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     project-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            project-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-kksqp (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-kksqp:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-project-service-77cdp774m to rc6a-control-plane
+  Normal   Pulled     12s (x188 over 3h5m)  kubelet            Container image "enterprise-copilot/project-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     12s (x188 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-project-service-77cdp774m_enterprise-ai(749f0f14-dcdb-4056-bdb3-f1cb97fd4bc8)", container: project-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-rag-service-6b575f4bqzp7x
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:30 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-rag-service
+                  app.kubernetes.io/component=rag-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=6b575f4bfd
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8105
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.42
+IPs:
+  IP:           10.244.0.42
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-rag-service-6b575f4bfd
+Containers:
+  rag-service:
+    Container ID:   
+    Image:          enterprise-copilot/rag-service:rc6a-local
+    Image ID:       
+    Port:           8105/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     rag-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            rag-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-pzrp7 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-pzrp7:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Normal   Scheduled  3h5m                 default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-rag-service-6b575f4bqzp7x to rc6a-control-plane
+  Normal   Pulled     8s (x186 over 3h5m)  kubelet            Container image "enterprise-copilot/rag-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     8s (x186 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-rag-service-6b575f4bqzp7x_enterprise-ai(99f836bb-42b1-4286-a851-e93672834c1b)", container: rag-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-realtime-collaboratijgxdc
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:30 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-realtime-collaboration-se
+                  app.kubernetes.io/component=realtime-collaboration-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=8dd8b6858
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8097
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.45
+IPs:
+  IP:           10.244.0.45
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-realtime-collaboration-se-8dd8b6858
+Containers:
+  realtime-collaboration-service:
+    Container ID:   
+    Image:          enterprise-copilot/realtime-collaboration-service:rc6a-local
+    Image ID:       
+    Port:           8097/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     realtime-collaboration-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            realtime-collaboration-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+      REDIS_URL:                    redis://redis:6379
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-zzds8 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-zzds8:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-realtime-collaboratijgxdc to rc6a-control-plane
+  Normal   Pulled     15s (x187 over 3h5m)  kubelet            Container image "enterprise-copilot/realtime-collaboration-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     15s (x187 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-realtime-collaboratijgxdc_enterprise-ai(8fd5b818-4538-4bea-b334-5fbdbfc40670)", container: realtime-collaboration-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-tenant-service-687dbd7jbh
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:30 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-tenant-service
+                  app.kubernetes.io/component=tenant-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=687db8dd6b
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8102
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.44
+IPs:
+  IP:           10.244.0.44
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-tenant-service-687db8dd6b
+Containers:
+  tenant-service:
+    Container ID:   
+    Image:          enterprise-copilot/tenant-service:rc6a-local
+    Image ID:       
+    Port:           8102/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     tenant-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            tenant-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-l7f76 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-l7f76:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Normal   Scheduled  3h5m                 default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-tenant-service-687dbd7jbh to rc6a-control-plane
+  Normal   Pulled     5s (x187 over 3h5m)  kubelet            Container image "enterprise-copilot/tenant-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     5s (x187 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-tenant-service-687dbd7jbh_enterprise-ai(d777e489-79dc-45b9-8e7e-2353d1db912d)", container: tenant-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-universal-event-bus-tghd6
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:31 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-universal-event-bus-servi
+                  app.kubernetes.io/component=universal-event-bus-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=5b6495d7
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8091
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.46
+IPs:
+  IP:           10.244.0.46
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-universal-event-bus-servi-5b6495d7
+Containers:
+  universal-event-bus-service:
+    Container ID:   
+    Image:          enterprise-copilot/universal-event-bus-service:rc6a-local
+    Image ID:       
+    Port:           8091/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     universal-event-bus-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            universal-event-bus-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+      REDIS_URL:                    redis://redis:6379
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-cvptb (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-cvptb:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Normal   Scheduled  3h5m                 default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-universal-event-bus-tghd6 to rc6a-control-plane
+  Normal   Pulled     7s (x187 over 3h5m)  kubelet            Container image "enterprise-copilot/universal-event-bus-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     7s (x187 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-universal-event-bus-tghd6_enterprise-ai(b635d84f-b146-4a5c-8046-5f84a1cd7eb1)", container: universal-event-bus-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-user-service-6cb6f94474ck
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:31 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-user-service
+                  app.kubernetes.io/component=user-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=6cb6f94f9b
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8111
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.47
+IPs:
+  IP:           10.244.0.47
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-user-service-6cb6f94f9b
+Containers:
+  user-service:
+    Container ID:   
+    Image:          enterprise-copilot/user-service:rc6a-local
+    Image ID:       
+    Port:           8111/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     user-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            user-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-tvtl7 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-tvtl7:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-user-service-6cb6f94474ck to rc6a-control-plane
+  Normal   Pulled     14s (x186 over 3h5m)  kubelet            Container image "enterprise-copilot/user-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     14s (x186 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-user-service-6cb6f94474ck_enterprise-ai(6885a256-1f18-462d-9634-fbbf60e66bc2)", container: user-service)
+
+
+Name:             enterprise-copilot-enterprise-copilot-workflow-runtime-engnb4f6
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:31 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-workflow-runtime-engine
+                  app.kubernetes.io/component=workflow-runtime-engine
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=57899f69f
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8090
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.43
+IPs:
+  IP:           10.244.0.43
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-workflow-runtime-engine-57899f69f
+Containers:
+  workflow-runtime-engine:
+    Container ID:   
+    Image:          enterprise-copilot/workflow-runtime-engine:rc6a-local
+    Image ID:       
+    Port:           8090/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     workflow-runtime-engine
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            workflow-runtime-engine
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+      REDIS_URL:                    redis://redis:6379
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-vfwj4 (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-vfwj4:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                  From               Message
+  ----     ------     ----                 ----               -------
+  Normal   Scheduled  3h5m                 default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-workflow-runtime-engnb4f6 to rc6a-control-plane
+  Normal   Pulled     7s (x183 over 3h5m)  kubelet            Container image "enterprise-copilot/workflow-runtime-engine:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     7s (x183 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-workflow-runtime-engnb4f6_enterprise-ai(639a24c7-1d85-4f4b-aedb-ec45c9dde8cd)", container: workflow-runtime-engine)
+
+
+Name:             enterprise-copilot-enterprise-copilot-workflow-service-65clt29j
+Namespace:        enterprise-ai
+Priority:         0
+Service Account:  default
+Node:             rc6a-control-plane/172.20.0.2
+Start Time:       Tue, 09 Jun 2026 12:14:32 +0530
+Labels:           app=enterprise-copilot-enterprise-copilot-workflow-service
+                  app.kubernetes.io/component=workflow-service
+                  app.kubernetes.io/instance=enterprise-copilot
+                  app.kubernetes.io/managed-by=Helm
+                  app.kubernetes.io/name=enterprise-copilot
+                  app.kubernetes.io/version=1.0.0
+                  pod-template-hash=65c79bf6c6
+Annotations:      prometheus.io/path: /metrics
+                  prometheus.io/port: 8103
+                  prometheus.io/scrape: true
+Status:           Pending
+SeccompProfile:   RuntimeDefault
+IP:               10.244.0.48
+IPs:
+  IP:           10.244.0.48
+Controlled By:  ReplicaSet/enterprise-copilot-enterprise-copilot-workflow-service-65c79bf6c6
+Containers:
+  workflow-service:
+    Container ID:   
+    Image:          enterprise-copilot/workflow-service:rc6a-local
+    Image ID:       
+    Port:           8103/TCP (http)
+    Host Port:      0/TCP (http)
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     250m
+      memory:  256Mi
+    Requests:
+      cpu:      25m
+      memory:   64Mi
+    Liveness:   http-get http://:http/health delay=30s timeout=1s period=15s #success=1 #failure=3
+    Readiness:  http-get http://:http/ready delay=15s timeout=1s period=10s #success=1 #failure=3
+    Startup:    http-get http://:http/health delay=0s timeout=1s period=5s #success=1 #failure=30
+    Environment:
+      ENVIRONMENT:                  rc6a-kind
+      APP_NAME:                     workflow-service
+      OTEL_EXPORTER_OTLP_ENDPOINT:  http://otel-collector:4317
+      OTEL_SERVICE_NAME:            workflow-service
+      OTEL_RESOURCE_ATTRIBUTES:     deployment.environment=rc6a-kind,service.namespace=enterprise-ai
+      OTEL_TRACES_SAMPLER:          traceidratio
+      OTEL_TRACES_SAMPLER_ARG:      1.0
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-ttvsz (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-ttvsz:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                   From               Message
+  ----     ------     ----                  ----               -------
+  Normal   Scheduled  3h5m                  default-scheduler  Successfully assigned enterprise-ai/enterprise-copilot-enterprise-copilot-workflow-service-65clt29j to rc6a-control-plane
+  Normal   Pulled     14s (x189 over 3h5m)  kubelet            Container image "enterprise-copilot/workflow-service:rc6a-local" already present on machine and can be accessed by the pod
+  Warning  Failed     14s (x189 over 3h5m)  kubelet            Error: container has runAsNonRoot and image has non-numeric user (node), cannot verify user is non-root (pod: "enterprise-copilot-enterprise-copilot-workflow-service-65clt29j_enterprise-ai(c727c8d3-cbb7-4fa7-99c7-a47a3aefc7ed)", container: workflow-service)

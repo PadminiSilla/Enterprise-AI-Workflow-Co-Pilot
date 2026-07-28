@@ -1,0 +1,101 @@
+{{- if .Values.platform.namespace.create }}
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: {{ .Values.platform.namespace.name | default .Release.Namespace }}
+  labels:
+    pod-security.kubernetes.io/enforce: {{ .Values.global.resilience.podSecurityStandard | default "restricted" }}
+    pod-security.kubernetes.io/audit: restricted
+    pod-security.kubernetes.io/warn: restricted
+---
+{{- end }}
+{{- if .Values.platform.resourceQuota.enabled }}
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: {{ include "enterprise-copilot.fullname" . }}-quota
+spec:
+  hard:
+    {{- range $key, $value := .Values.platform.resourceQuota.hard }}
+    {{ $key }}: {{ $value | quote }}
+    {{- end }}
+---
+{{- end }}
+{{- if .Values.platform.limitRange.enabled }}
+apiVersion: v1
+kind: LimitRange
+metadata:
+  name: {{ include "enterprise-copilot.fullname" . }}-limits
+spec:
+  limits:
+    - type: Container
+      default:
+        cpu: {{ .Values.platform.limitRange.default.cpu | quote }}
+        memory: {{ .Values.platform.limitRange.default.memory | quote }}
+      defaultRequest:
+        cpu: {{ .Values.platform.limitRange.defaultRequest.cpu | quote }}
+        memory: {{ .Values.platform.limitRange.defaultRequest.memory | quote }}
+---
+{{- end }}
+{{- if .Values.platform.networkPolicy.enabled }}
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ include "enterprise-copilot.fullname" . }}-default-deny
+spec:
+  podSelector: {}
+  policyTypes:
+    - Ingress
+    - Egress
+  ingress:
+    - from:
+        - namespaceSelector: {}
+  egress:
+    - to:
+        - namespaceSelector: {}
+    - to:
+        - ipBlock:
+            cidr: 0.0.0.0/0
+      ports:
+        - protocol: TCP
+          port: 443
+        - protocol: TCP
+          port: 5432
+        - protocol: TCP
+          port: 6379
+        - protocol: TCP
+          port: 7687
+---
+{{- end }}
+{{- range $name, $svc := .Values.services }}
+{{- $componentName := printf "%s-%s" (include "enterprise-copilot.fullname" $) $name | trunc 63 | trimSuffix "-" }}
+{{- if and $svc.enabled $.Values.platform.podDisruptionBudget.enabled }}
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: {{ $componentName }}
+spec:
+  minAvailable: {{ $.Values.platform.podDisruptionBudget.minAvailable }}
+  selector:
+    matchLabels:
+      app: {{ $componentName }}
+---
+{{- end }}
+{{- if and $svc.enabled $.Values.platform.serviceMonitor.enabled }}
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: {{ $componentName }}
+  labels:
+    release: prometheus
+spec:
+  selector:
+    matchLabels:
+      app.kubernetes.io/component: {{ $name }}
+  endpoints:
+    - port: http
+      path: /metrics
+      interval: {{ $.Values.platform.serviceMonitor.interval }}
+---
+{{- end }}
+{{- end }}

@@ -1,0 +1,78 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: e2e-platform-runner-config
+  namespace: enterprise-ai
+data:
+  E2E_RUNNER_COMMAND: "npm run test:e2e:platform && npm run test:chaos && npm run test:deploy:smoke"
+  E2E_USE_EXTERNAL_PLATFORM: "true"
+  E2E_API_GATEWAY_URL: "http://api-gateway.enterprise-ai.svc.cluster.local:8080"
+  E2E_BFF_URL: "http://orchestration-bff-service.enterprise-ai.svc.cluster.local:8090"
+  E2E_WORKFLOW_RUNTIME_URL: "http://workflow-runtime-engine.enterprise-ai.svc.cluster.local:8095"
+  E2E_EVENT_BUS_URL: "http://universal-event-bus-service.enterprise-ai.svc.cluster.local:8096"
+  E2E_MEMORY_URL: "http://ai-memory-knowledge-graph-service.enterprise-ai.svc.cluster.local:8097"
+  E2E_MARKETPLACE_URL: "http://orchestration-bff-service.enterprise-ai.svc.cluster.local:8090"
+  E2E_AUTHORIZATION_URL: "http://authorization-service.enterprise-ai.svc.cluster.local:8099"
+  E2E_OBSERVABILITY_URL: "http://otel-collector.enterprise-observability.svc.cluster.local:4318"
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: e2e-platform-runner
+  namespace: enterprise-ai
+  labels:
+    app.kubernetes.io/name: e2e-platform-runner
+spec:
+  backoffLimit: 0
+  ttlSecondsAfterFinished: 86400
+  template:
+    spec:
+      restartPolicy: Never
+      serviceAccountName: e2e-platform-runner
+      containers:
+        - name: runner
+          image: ghcr.io/enterprise-ai/workflow-copilot-e2e-runner:latest
+          imagePullPolicy: IfNotPresent
+          workingDir: /app
+          envFrom:
+            - configMapRef:
+                name: e2e-platform-runner-config
+          env:
+            - name: CI
+              value: "true"
+          command:
+            - /bin/sh
+            - -lc
+            - |
+              npm run test:e2e:platform
+              npm run test:chaos
+              npm run test:deploy:smoke
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: e2e-platform-runner
+  namespace: enterprise-ai
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: e2e-platform-runner
+  namespace: enterprise-ai
+rules:
+  - apiGroups: ["", "apps", "batch", "autoscaling"]
+    resources: ["pods", "pods/log", "services", "deployments", "deployments/scale", "jobs", "horizontalpodautoscalers"]
+    verbs: ["get", "list", "watch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: e2e-platform-runner
+  namespace: enterprise-ai
+subjects:
+  - kind: ServiceAccount
+    name: e2e-platform-runner
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: e2e-platform-runner

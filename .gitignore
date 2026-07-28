@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.vscode/
+.env
+.env.*
+!.env.example
+.DS_Store
+coverage/
+*.log
+*.local
+.pnpm-store/
+.next/
+*.tsbuildinfo
+test-results/
+tests/reports/playwright-html/
+verification-results/*kubeconfig*.yaml

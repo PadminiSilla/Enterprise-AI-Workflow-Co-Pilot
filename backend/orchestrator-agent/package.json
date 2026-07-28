@@ -1,0 +1,20 @@
+{
+  "name": "orchestrator-agent",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@enterprise-copilot/shared": "workspace:*",
+    "body-parser": "^1.20.3",
+    "bullmq": "catalog:",
+    "express": "catalog:",
+    "ioredis": "catalog:",
+    "node-fetch": "catalog:",
+    "uuid": "catalog:"
+  },
+  "private": true
+}

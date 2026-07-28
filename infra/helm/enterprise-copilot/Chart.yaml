@@ -1,0 +1,11 @@
+apiVersion: v2
+name: enterprise-copilot
+description: Kubernetes deployment chart for the Enterprise AI Workflow Copilot platform
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
+dependencies:
+  - name: observability
+    version: 0.1.0
+    repository: "file://../observability"
+    condition: observability.enabled

@@ -1,0 +1,44 @@
+{{- if .Values.platform.serviceMesh.enabled }}
+{{- range $name, $svc := .Values.services }}
+{{- if $svc.enabled }}
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: {{ include "enterprise-copilot.fullname" $ }}-{{ $name }}
+spec:
+  host: {{ include "enterprise-copilot.fullname" $ }}-{{ $name }}
+  trafficPolicy:
+    connectionPool:
+      tcp:
+        maxConnections: 256
+      http:
+        http1MaxPendingRequests: 512
+        maxRequestsPerConnection: 100
+    outlierDetection:
+      consecutive5xxErrors: 5
+      interval: 30s
+      baseEjectionTime: 60s
+      maxEjectionPercent: 50
+---
+apiVersion: networking.istio.io/v1beta1
+kind: VirtualService
+metadata:
+  name: {{ include "enterprise-copilot.fullname" $ }}-{{ $name }}
+spec:
+  hosts:
+    - {{ include "enterprise-copilot.fullname" $ }}-{{ $name }}
+  http:
+    - retries:
+        attempts: 3
+        perTryTimeout: 2s
+        retryOn: connect-failure,refused-stream,5xx
+      timeout: 15s
+      route:
+        - destination:
+            host: {{ include "enterprise-copilot.fullname" $ }}-{{ $name }}
+            port:
+              number: {{ $svc.port }}
+---
+{{- end }}
+{{- end }}
+{{- end }}

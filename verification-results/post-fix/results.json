@@ -1,0 +1,2168 @@
+{
+  "baseUrl": "http://localhost:3001",
+  "generatedAt": "2026-06-09T16:46:31.594Z",
+  "navigation": [
+    {
+      "label": "Home -> Dashboard",
+      "start": "/",
+      "href": "/dashboard",
+      "linkCount": 1,
+      "clicked": true,
+      "expected": "Mission Control Dashboard",
+      "url": "http://localhost:3001/dashboard",
+      "textVisible": true,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\nav-home-dashboard.png"
+    },
+    {
+      "label": "Dashboard -> Workflow Studio",
+      "start": "/dashboard",
+      "href": "/workflows/studio",
+      "linkCount": 1,
+      "clicked": true,
+      "expected": "Workflow Studio",
+      "url": "http://localhost:3001/dashboard",
+      "textVisible": true,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\nav-dashboard-workflow-studio.png"
+    },
+    {
+      "label": "Workflow Studio -> Dashboard",
+      "start": "/workflows/studio",
+      "href": "/dashboard",
+      "linkCount": 1,
+      "clicked": true,
+      "expected": "Mission Control Dashboard",
+      "url": "http://localhost:3001/workflows/studio",
+      "textVisible": false,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 0,
+        "workflowHeadings": 1,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/workflows/studio",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\nav-workflow-studio-dashboard.png"
+    },
+    {
+      "label": "Dashboard -> Runtime",
+      "start": "/dashboard",
+      "href": "/runtime",
+      "linkCount": 1,
+      "clicked": true,
+      "expected": "Runtime Operations Center",
+      "url": "http://localhost:3001/dashboard",
+      "textVisible": false,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\nav-dashboard-runtime.png"
+    },
+    {
+      "label": "Dashboard -> Observability",
+      "start": "/dashboard",
+      "href": "/observability",
+      "linkCount": 1,
+      "clicked": true,
+      "expected": "Observability",
+      "url": "http://localhost:3001/dashboard",
+      "textVisible": true,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\nav-dashboard-observability.png"
+    },
+    {
+      "label": "Dashboard -> Copilot",
+      "start": "/dashboard",
+      "href": "/copilot",
+      "linkCount": 1,
+      "clicked": true,
+      "expected": "Copilot Workspace",
+      "url": "http://localhost:3001/dashboard",
+      "textVisible": false,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\nav-dashboard-copilot.png"
+    }
+  ],
+  "directUrlAccess": [
+    {
+      "label": "Direct /",
+      "path": "/",
+      "expected": "Mission Control Dashboard",
+      "url": "http://localhost:3001/dashboard",
+      "expectedPath": "/dashboard",
+      "textVisible": true,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\direct-root.png"
+    },
+    {
+      "label": "Direct /dashboard",
+      "path": "/dashboard",
+      "expected": "Mission Control Dashboard",
+      "url": "http://localhost:3001/dashboard",
+      "expectedPath": "/dashboard",
+      "textVisible": true,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\direct-dashboard.png"
+    },
+    {
+      "label": "Direct /workflows/studio",
+      "path": "/workflows/studio",
+      "expected": "Workflow Studio",
+      "url": "http://localhost:3001/workflows/studio",
+      "expectedPath": "/workflows/studio",
+      "textVisible": false,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 0,
+        "workflowHeadings": 1,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/workflows/studio",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\direct-workflows-studio.png"
+    },
+    {
+      "label": "Direct /runtime",
+      "path": "/runtime",
+      "expected": "Runtime Operations Center",
+      "url": "http://localhost:3001/runtime",
+      "expectedPath": "/runtime",
+      "textVisible": true,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 0,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/runtime",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\direct-runtime.png"
+    },
+    {
+      "label": "Direct /analytics",
+      "path": "/analytics",
+      "expected": "Analytics",
+      "url": "http://localhost:3001/analytics",
+      "expectedPath": "/analytics",
+      "textVisible": false,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 0,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/analytics",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\direct-analytics.png"
+    }
+  ],
+  "refresh": [
+    {
+      "label": "Refresh /dashboard",
+      "path": "/dashboard",
+      "expected": "Mission Control Dashboard",
+      "url": "http://localhost:3001/dashboard",
+      "textVisible": true,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\refresh-dashboard.png"
+    },
+    {
+      "label": "Refresh /workflows/studio",
+      "path": "/workflows/studio",
+      "expected": "Workflow Studio",
+      "url": "http://localhost:3001/workflows/studio",
+      "textVisible": false,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 0,
+        "workflowHeadings": 1,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/workflows/studio",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\refresh-workflows-studio.png"
+    },
+    {
+      "label": "Refresh /runtime",
+      "path": "/runtime",
+      "expected": "Runtime Operations Center",
+      "url": "http://localhost:3001/runtime",
+      "textVisible": true,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 0,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/runtime",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\refresh-runtime.png"
+    }
+  ],
+  "shellValidation": [
+    {
+      "route": "/dashboard",
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      }
+    },
+    {
+      "route": "/workflows/studio",
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 0,
+        "workflowHeadings": 1,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/workflows/studio",
+        "bodyHasNextError": false
+      }
+    },
+    {
+      "route": "/runtime",
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 0,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/runtime",
+        "bodyHasNextError": false
+      }
+    }
+  ],
+  "accessibility": {
+    "sidebarLinks": 42,
+    "sidebarAriaCurrentOnDashboard": 1,
+    "workspaceSelectAria": 1,
+    "keyboardFocusBeforeRouteChange": {
+      "tag": "A",
+      "text": "Observability",
+      "href": "/observability",
+      "ariaLabel": null
+    },
+    "keyboardFocusAfterRouteChange": {
+      "tag": "A",
+      "text": "Workflow Studio",
+      "href": "/workflows/studio",
+      "ariaLabel": null
+    },
+    "workflowStudioVisibleAfterKeyboardEnter": true,
+    "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\accessibility-keyboard-route-change.png"
+  },
+  "responsive": [
+    {
+      "name": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/dashboard",
+      "visible": true,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\responsive-mobile.png"
+    },
+    {
+      "name": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "route": "/dashboard",
+      "visible": true,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\responsive-tablet.png"
+    },
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/dashboard",
+      "visible": true,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\responsive-desktop.png"
+    },
+    {
+      "name": "ultrawide",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "route": "/dashboard",
+      "visible": true,
+      "shell": {
+        "appShells": 1,
+        "mainExists": true,
+        "pageChildren": 1,
+        "missionHeadings": 1,
+        "workflowHeadings": 0,
+        "activePageLinks": 1,
+        "title": "Enterprise Console | Dashboard",
+        "url": "http://localhost:3001/dashboard",
+        "bodyHasNextError": false
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\verification-results\\post-fix\\screenshots\\responsive-ultrawide.png"
+    }
+  ],
+  "console": {
+    "errors": [
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/analytics"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/analytics"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/dashboard?_rsc=UTuV7cMLuQWjcH3_ net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/workflows/studio?_rsc=UTuV7cMLuQWjcH3_ net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/workflows/studio/page.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/dashboard?_rsc=KzZ7RFaT162LDhs8 net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/runtime?_rsc=UTuV7cMLuQWjcH3_ net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/runtime/page.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/observability?_rsc=UTuV7cMLuQWjcH3_ net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/observability/page.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/copilot/page.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/copilot?_rsc=UTuV7cMLuQWjcH3_ net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/_app-pages-browser_node_modules_pnpm_next_15_5_18__opentelemetry_cd33d24a932b8d8f5d2095389a31-66d379.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/_app-pages-browser_node_modules_pnpm_next_15_5_18__opentelemetry_cd33d24a932b8d8f5d2095389a31-66d379.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/_app-pages-browser_node_modules_pnpm_next_15_5_18__opentelemetry_cd33d24a932b8d8f5d2095389a31-66d379.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/_app-pages-browser_node_modules_pnpm_next_15_5_18__opentelemetry_cd33d24a932b8d8f5d2095389a31-66d379.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/workflows/studio?_rsc=UTuV7cMLuQWjcH3_ net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/workflows/studio/page.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      }
+    ],
+    "warnings": [],
+    "hydration": [],
+    "route": [
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/analytics"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/analytics"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/workflows/studio/page.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/runtime/page.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/observability/page.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/copilot/page.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/_app-pages-browser_node_modules_pnpm_next_15_5_18__opentelemetry_cd33d24a932b8d8f5d2095389a31-66d379.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/_app-pages-browser_node_modules_pnpm_next_15_5_18__opentelemetry_cd33d24a932b8d8f5d2095389a31-66d379.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/_app-pages-browser_node_modules_pnpm_next_15_5_18__opentelemetry_cd33d24a932b8d8f5d2095389a31-66d379.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/_app-pages-browser_node_modules_pnpm_next_15_5_18__opentelemetry_cd33d24a932b8d8f5d2095389a31-66d379.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/workflows/studio/page.js net::ERR_ABORTED",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      }
+    ]
+  },
+  "rawConsoleLogs": [
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/analytics"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/analytics"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/analytics"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/dashboard?_rsc=UTuV7cMLuQWjcH3_ net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/workflows/studio?_rsc=UTuV7cMLuQWjcH3_ net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/workflows/studio/page.js net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/dashboard?_rsc=KzZ7RFaT162LDhs8 net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/runtime?_rsc=UTuV7cMLuQWjcH3_ net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/runtime/page.js net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/observability?_rsc=UTuV7cMLuQWjcH3_ net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/observability/page.js net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/copilot/page.js net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/copilot?_rsc=UTuV7cMLuQWjcH3_ net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/_app-pages-browser_node_modules_pnpm_next_15_5_18__opentelemetry_cd33d24a932b8d8f5d2095389a31-66d379.js net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/_app-pages-browser_node_modules_pnpm_next_15_5_18__opentelemetry_cd33d24a932b8d8f5d2095389a31-66d379.js net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/_app-pages-browser_node_modules_pnpm_next_15_5_18__opentelemetry_cd33d24a932b8d8f5d2095389a31-66d379.js net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/workflows/studio"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/users/me net::ERR_ABORTED",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/_app-pages-browser_node_modules_pnpm_next_15_5_18__opentelemetry_cd33d24a932b8d8f5d2095389a31-66d379.js net::ERR_ABORTED",
+      "url": "http://localhost:3001/runtime"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/workflows/studio?_rsc=UTuV7cMLuQWjcH3_ net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/_next/static/chunks/app/(dashboard)/workflows/studio/page.js net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/runtime net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "error",
+      "message": "requestfailed: GET http://localhost:3001/api/v1/platform/snapshot net::ERR_ABORTED",
+      "url": "http://localhost:3001/dashboard"
+    },
+    {
+      "level": "info",
+      "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+      "url": "http://localhost:3001/dashboard"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "scenario": "verifier classifies one localhost socket hang up with active listener and alternate loopback success",
+  "port": 3000,
+  "resetInjected": true,
+  "verifierClassification": {
+    "passed": true,
+    "degraded": true,
+    "serviceResults": [
+      {
+        "service": "frontend",
+        "port": 3000,
+        "classification": "monitor_error",
+        "platformFailure": false,
+        "listenerActive": true,
+        "listenerOwners": [
+          16200
+        ],
+        "consecutiveFailureCount": 0,
+        "successes": [
+          "frontend-ipv4"
+        ],
+        "failures": [
+          {
+            "name": "frontend-localhost",
+            "error": "socket hang up",
+            "code": "ECONNRESET"
+          },
+          {
+            "name": "frontend-ipv6",
+            "error": "connect ECONNREFUSED ::1:3000",
+            "code": "ECONNREFUSED"
+          }
+        ],
+        "alternateLoopbackSucceeded": true,
+        "browserFunctional": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "service": "frontend",
+      "addressKind": "localhost",
+      "name": "frontend-localhost",
+      "url": "http://localhost:3000",
+      "ok": false,
+      "error": "socket hang up",
+      "code": "ECONNRESET",
+      "remoteAddress": "127.0.0.1",
+      "remoteFamily": "IPv4",
+      "remotePort": 3000,
+      "localAddress": "127.0.0.1",
+      "localPort": 65348,
+      "elapsedMs": 19,
+      "expected": 200,
+      "port": 3000,
+      "passed": false
+    },
+    {
+      "service": "frontend",
+      "addressKind": "ipv4",
+      "name": "frontend-ipv4",
+      "url": "http://127.0.0.1:3000",
+      "ok": true,
+      "status": 200,
+      "remoteAddress": "127.0.0.1",
+      "remoteFamily": "IPv4",
+      "remotePort": 3000,
+      "localAddress": "127.0.0.1",
+      "localPort": 65349,
+      "elapsedMs": 6,
+      "expected": 200,
+      "port": 3000,
+      "passed": true
+    },
+    {
+      "service": "frontend",
+      "addressKind": "ipv6",
+      "name": "frontend-ipv6",
+      "url": "http://[::1]:3000",
+      "ok": false,
+      "error": "connect ECONNREFUSED ::1:3000",
+      "code": "ECONNREFUSED",
+      "elapsedMs": 1,
+      "expected": 200,
+      "port": 3000,
+      "passed": false
+    }
+  ],
+  "dnsResolution": {
+    "hostname": "localhost",
+    "checkedAt": "2026-06-03T08:58:02.402Z",
+    "ok": true,
+    "error": null,
+    "addresses": [
+      {
+        "address": "::1",
+        "family": 6
+      },
+      {
+        "address": "127.0.0.1",
+        "family": 4
+      }
+    ]
+  },
+  "listenerEvidence": [
+    {
+      "LocalAddress": "0.0.0.0",
+      "LocalPort": 3000,
+      "State": 2,
+      "OwningProcess": 16200,
+      "CreationTime": "/Date(1780477080000)/"
+    }
+  ],
+  "processOwners": [
+    {
+      "ProcessId": 16200,
+      "Name": "node.exe",
+      "CommandLine": "\"C:\\Users\\silla\\AppData\\Local\\fnm_multishells\\10888_1780477079867\\node.exe\" scripts/verifier-hardening-harness.js",
+      "CreationDate": "/Date(1780477080005)/"
+    }
+  ],
+  "expectedClassification": "monitor_error",
+  "expectedPlatformFailure": false,
+  "passed": true
+}

@@ -1,0 +1,998 @@
+{
+  "generatedAt": "2026-06-03T05:20:19.002Z",
+  "initialNodeKill": {
+    "startedAt": "2026-06-03T05:20:19.004Z",
+    "result": {
+      "status": 0,
+      "signal": null,
+      "output": [
+        null,
+        "",
+        ""
+      ],
+      "pid": 18472,
+      "stdout": "",
+      "stderr": ""
+    },
+    "finishedAt": "2026-06-03T05:20:19.540Z"
+  },
+  "portsFreeAfterInitialKill": true,
+  "restarts": [
+    {
+      "index": 1,
+      "startedAt": "2026-06-03T05:20:23.913Z",
+      "finishedAt": "2026-06-03T05:22:14.738Z",
+      "passed": true,
+      "ready": {
+        "ready": true,
+        "stdout": "\n> enterprise-ai-workflow-copilot@0.1.0 platform:start:ui\n> node scripts/platform-start.js --skip-infra --no-open\n\nValidating local platform environment...\nRunning bootstrap preflight...\nEnterprise platform bootstrap\nroot: C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\npackage manager: pnpm\nv24.16.0\r\n11.5.0\nhttps://registry.npmjs.org/\nundefined\nundefined\nbootstrap check complete\nStarting api-gateway...\n  logs: test-results\\runtime\\api-gateway.stdout.log, test-results\\runtime\\api-gateway.stderr.log\n[api-gateway] Local API gateway ready on http://0.0.0.0:8080 (browser URL: http://localhost:8080)\nRemoving stale frontend runtime cache: frontend\\apps\\enterprise-console\\.next\nStarting frontend...\n  logs: test-results\\runtime\\frontend.stdout.log, test-results\\runtime\\frontend.stderr.log\n[frontend] .                                        | [WARN] Unsupported engine: wanted: {\"node\":\">=20.12.0 <23\"} (current: {\"node\":\"v24.16.0\",\"pnpm\":\"11.5.0\"})\n[frontend]    ▲ Next.js 15.5.18\n[frontend]    - Local:        http://localhost:3000\n[frontend]    - Network:      http://0.0.0.0:3000\n\n[frontend]  ✓ Starting...\n[frontend]  ✓ Ready in 6.5s\n[frontend]  ○ Compiling / ...\n[frontend]  ✓ Compiled / in 10.8s (832 modules)\nStartup validation report: docs\\reports\\startup-validation.json\nPASS frontend-localhost http://localhost:3000 200\nPASS frontend-ipv4 http://127.0.0.1:3000 200\nPASS api-localhost http://localhost:8080/health 200\nPASS api-ipv4 http://127.0.0.1:8080/health 200\n\nPlatform Ready\n\nFrontend:\n  http://localhost:3000\n  http://platform.local\n\nServices:\n  Grafana:    http://localhost:3001\n  Prometheus: http://localhost:9090\n  MinIO:      http://localhost:9001\n\nAPI Gateway:\n  http://localhost:8080\n\nLocal hostnames:\n  powershell -ExecutionPolicy Bypass -File infra/local/hosts.ps1\n  elevated: powershell -ExecutionPolicy Bypass -File infra/local/hosts.ps1 -Apply\n\nPress Ctrl+C to stop frontend and local API gateway.\nRuntime logs: test-results\\runtime\n[frontend]  GET / 200 in 504ms\n GET / 200 in 272ms\n GET / 200 in 277ms\n GET / 200 in 171ms\n GET / 200 in 278ms\n",
+        "stderr": "npm warn Unknown project config \"package-manager-strict\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"auto-install-peers\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"shared-workspace-lockfile\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"save-workspace-protocol\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"verify-store-integrity\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"confirm-modules-purge\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n(node:18244) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n[frontend] $ next dev --hostname 0.0.0.0\n",
+        "elapsedMs": 100477
+      },
+      "logs": {
+        "stdout": "test-results\\zero-trust-localhost\\restart-1.stdout.log",
+        "stderr": "test-results\\zero-trust-localhost\\restart-1.stderr.log"
+      },
+      "portStateBefore": [],
+      "listenersAfterReady": [
+        {
+          "LocalAddress": "0.0.0.0",
+          "LocalPort": 8080,
+          "State": 2,
+          "OwningProcess": 18392,
+          "CreationTime": "/Date(1780464030000)/"
+        },
+        {
+          "LocalAddress": "0.0.0.0",
+          "LocalPort": 3000,
+          "State": 2,
+          "OwningProcess": 12836,
+          "CreationTime": "/Date(1780464036000)/"
+        }
+      ],
+      "connectivity": [
+        {
+          "name": "frontend-localhost",
+          "url": "http://localhost:3000",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 196,
+          "expected": 200,
+          "passed": true
+        },
+        {
+          "name": "frontend-ipv4",
+          "url": "http://127.0.0.1:3000",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 140,
+          "expected": 200,
+          "passed": true
+        },
+        {
+          "name": "api-localhost",
+          "url": "http://localhost:8080/health",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 7,
+          "expected": 200,
+          "passed": true
+        },
+        {
+          "name": "api-ipv4",
+          "url": "http://127.0.0.1:8080/health",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 5,
+          "expected": 200,
+          "passed": true
+        }
+      ],
+      "browser": {
+        "passed": true,
+        "status": 200,
+        "url": "http://localhost:3000/",
+        "title": "Enterprise AI Workflow Copilot",
+        "enterpriseTextVisible": true
+      },
+      "startupRace": {
+        "passed": true,
+        "details": "Readiness was accepted only after HTTP checks and listeners were available."
+      },
+      "staleCache": {
+        "injected": true,
+        "cleared": true
+      },
+      "childPid": 24176
+    },
+    {
+      "index": 2,
+      "startedAt": "2026-06-03T05:33:58.802Z",
+      "finishedAt": "2026-06-03T05:36:03.510Z",
+      "passed": true,
+      "ready": {
+        "ready": true,
+        "stdout": "\n> enterprise-ai-workflow-copilot@0.1.0 platform:start:ui\n> node scripts/platform-start.js --skip-infra --no-open\n\nValidating local platform environment...\nRunning bootstrap preflight...\nEnterprise platform bootstrap\nroot: C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\npackage manager: pnpm\nv24.16.0\r\n11.5.0\nhttps://registry.npmjs.org/\nundefined\nundefined\nbootstrap check complete\nStarting api-gateway...\n  logs: test-results\\runtime\\api-gateway.stdout.log, test-results\\runtime\\api-gateway.stderr.log\n[api-gateway] Local API gateway ready on http://0.0.0.0:8080 (browser URL: http://localhost:8080)\nRemoving stale frontend runtime cache: frontend\\apps\\enterprise-console\\.next\nStarting frontend...\n  logs: test-results\\runtime\\frontend.stdout.log, test-results\\runtime\\frontend.stderr.log\n[frontend] .                                        | [WARN] Unsupported engine: wanted: {\"node\":\">=20.12.0 <23\"} (current: {\"node\":\"v24.16.0\",\"pnpm\":\"11.5.0\"})\n[frontend]    ▲ Next.js 15.5.18\n[frontend]    - Local:        http://localhost:3000\n[frontend]    - Network:      http://0.0.0.0:3000\n[frontend] \n[frontend]  ✓ Starting...\n[frontend]  ✓ Ready in 7.7s\n[frontend]  ○ Compiling / ...\n[frontend]  ✓ Compiled / in 18.6s (832 modules)\nStartup validation report: docs\\reports\\startup-validation.json\nPASS frontend-localhost http://localhost:3000 200\nPASS frontend-ipv4 http://127.0.0.1:3000 200\nPASS api-localhost http://localhost:8080/health 200\nPASS api-ipv4 http://127.0.0.1:8080/health 200\n\nPlatform Ready\n\nFrontend:\n  http://localhost:3000\n  http://platform.local\n\nServices:\n  Grafana:    http://localhost:3001\n  Prometheus: http://localhost:9090\n  MinIO:      http://localhost:9001\n\nAPI Gateway:\n  http://localhost:8080\n\nLocal hostnames:\n  powershell -ExecutionPolicy Bypass -File infra/local/hosts.ps1\n  elevated: powershell -ExecutionPolicy Bypass -File infra/local/hosts.ps1 -Apply\n\nPress Ctrl+C to stop frontend and local API gateway.\nRuntime logs: test-results\\runtime\n[frontend]  GET / 200 in 837ms\n GET / 200 in 462ms\n GET / 200 in 465ms\n GET / 200 in 208ms\n GET / 200 in 213ms\n",
+        "stderr": "npm warn Unknown project config \"package-manager-strict\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"auto-install-peers\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"shared-workspace-lockfile\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"save-workspace-protocol\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"verify-store-integrity\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"confirm-modules-purge\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n(node:22820) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n[frontend] $ next dev --hostname 0.0.0.0\n",
+        "elapsedMs": 114797
+      },
+      "logs": {
+        "stdout": "test-results\\zero-trust-localhost\\restart-2.stdout.log",
+        "stderr": "test-results\\zero-trust-localhost\\restart-2.stderr.log"
+      },
+      "portStateBefore": [
+        {
+          "LocalAddress": "127.0.0.1",
+          "LocalPort": 8080,
+          "State": 11,
+          "OwningProcess": 0,
+          "CreationTime": "/Date(-11644473600000)/"
+        },
+        {
+          "LocalAddress": "127.0.0.1",
+          "LocalPort": 8080,
+          "State": 11,
+          "OwningProcess": 0,
+          "CreationTime": "/Date(-11644473600000)/"
+        },
+        {
+          "LocalAddress": "127.0.0.1",
+          "LocalPort": 3000,
+          "State": 11,
+          "OwningProcess": 0,
+          "CreationTime": "/Date(-11644473600000)/"
+        }
+      ],
+      "listenersAfterReady": [
+        {
+          "LocalAddress": "0.0.0.0",
+          "LocalPort": 8080,
+          "State": 2,
+          "OwningProcess": 23828,
+          "CreationTime": "/Date(1780464847000)/"
+        },
+        {
+          "LocalAddress": "0.0.0.0",
+          "LocalPort": 3000,
+          "State": 2,
+          "OwningProcess": 22252,
+          "CreationTime": "/Date(1780464854000)/"
+        }
+      ],
+      "connectivity": [
+        {
+          "name": "frontend-localhost",
+          "url": "http://localhost:3000",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 171,
+          "expected": 200,
+          "passed": true
+        },
+        {
+          "name": "frontend-ipv4",
+          "url": "http://127.0.0.1:3000",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 130,
+          "expected": 200,
+          "passed": true
+        },
+        {
+          "name": "api-localhost",
+          "url": "http://localhost:8080/health",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 7,
+          "expected": 200,
+          "passed": true
+        },
+        {
+          "name": "api-ipv4",
+          "url": "http://127.0.0.1:8080/health",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 5,
+          "expected": 200,
+          "passed": true
+        }
+      ],
+      "browser": {
+        "passed": true,
+        "status": 200,
+        "url": "http://localhost:3000/",
+        "title": "Enterprise AI Workflow Copilot",
+        "enterpriseTextVisible": true
+      },
+      "startupRace": {
+        "passed": true,
+        "details": "Readiness was accepted only after HTTP checks and listeners were available."
+      },
+      "staleCache": {
+        "injected": false,
+        "cleared": true
+      },
+      "childPid": 8156
+    },
+    {
+      "index": 3,
+      "startedAt": "2026-06-03T05:36:11.316Z",
+      "finishedAt": "2026-06-03T05:38:13.075Z",
+      "passed": true,
+      "ready": {
+        "ready": true,
+        "stdout": "\n> enterprise-ai-workflow-copilot@0.1.0 platform:start:ui\n> node scripts/platform-start.js --skip-infra --no-open\n\nValidating local platform environment...\nRunning bootstrap preflight...\nEnterprise platform bootstrap\nroot: C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\npackage manager: pnpm\nv24.16.0\r\n11.5.0\nhttps://registry.npmjs.org/\nundefined\nundefined\nbootstrap check complete\nStarting api-gateway...\n  logs: test-results\\runtime\\api-gateway.stdout.log, test-results\\runtime\\api-gateway.stderr.log\n[api-gateway] Local API gateway ready on http://0.0.0.0:8080 (browser URL: http://localhost:8080)\nRemoving stale frontend runtime cache: frontend\\apps\\enterprise-console\\.next\nStarting frontend...\n  logs: test-results\\runtime\\frontend.stdout.log, test-results\\runtime\\frontend.stderr.log\n[frontend] .                                        | [WARN] Unsupported engine: wanted: {\"node\":\">=20.12.0 <23\"} (current: {\"node\":\"v24.16.0\",\"pnpm\":\"11.5.0\"})\n[frontend]    ▲ Next.js 15.5.18\n[frontend]    - Local:        http://localhost:3000\n   - Network:      http://0.0.0.0:3000\n\n ✓ Starting...\n[frontend]  ✓ Ready in 5.6s\n[frontend]  ○ Compiling / ...\n[frontend]  ✓ Compiled / in 13.6s (832 modules)\nStartup validation report: docs\\reports\\startup-validation.json\nPASS frontend-localhost http://localhost:3000 200\nPASS frontend-ipv4 http://127.0.0.1:3000 200\nPASS api-localhost http://localhost:8080/health 200\nPASS api-ipv4 http://127.0.0.1:8080/health 200\n\nPlatform Ready\n\nFrontend:\n  http://localhost:3000\n  http://platform.local\n\nServices:\n  Grafana:    http://localhost:3001\n  Prometheus: http://localhost:9090\n  MinIO:      http://localhost:9001\n\nAPI Gateway:\n  http://localhost:8080\n\nLocal hostnames:\n  powershell -ExecutionPolicy Bypass -File infra/local/hosts.ps1\n  elevated: powershell -ExecutionPolicy Bypass -File infra/local/hosts.ps1 -Apply\n\nPress Ctrl+C to stop frontend and local API gateway.\nRuntime logs: test-results\\runtime\n[frontend]  GET / 200 in 1507ms\n GET / 200 in 319ms\n GET / 200 in 329ms\n GET / 200 in 200ms\n GET / 200 in 205ms\n",
+        "stderr": "npm warn Unknown project config \"package-manager-strict\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"auto-install-peers\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"shared-workspace-lockfile\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"save-workspace-protocol\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"verify-store-integrity\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"confirm-modules-purge\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n(node:22004) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n[frontend] $ next dev --hostname 0.0.0.0\n",
+        "elapsedMs": 105317
+      },
+      "logs": {
+        "stdout": "test-results\\zero-trust-localhost\\restart-3.stdout.log",
+        "stderr": "test-results\\zero-trust-localhost\\restart-3.stderr.log"
+      },
+      "portStateBefore": [
+        {
+          "LocalAddress": "127.0.0.1",
+          "LocalPort": 3000,
+          "State": 11,
+          "OwningProcess": 0,
+          "CreationTime": "/Date(-11644473600000)/"
+        }
+      ],
+      "listenersAfterReady": [
+        {
+          "LocalAddress": "0.0.0.0",
+          "LocalPort": 8080,
+          "State": 2,
+          "OwningProcess": 19952,
+          "CreationTime": "/Date(1780464978000)/"
+        },
+        {
+          "LocalAddress": "127.0.0.1",
+          "LocalPort": 3000,
+          "State": 11,
+          "OwningProcess": 0,
+          "CreationTime": "/Date(-11644473600000)/"
+        },
+        {
+          "LocalAddress": "0.0.0.0",
+          "LocalPort": 3000,
+          "State": 2,
+          "OwningProcess": 18648,
+          "CreationTime": "/Date(1780464983000)/"
+        }
+      ],
+      "connectivity": [
+        {
+          "name": "frontend-localhost",
+          "url": "http://localhost:3000",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 121,
+          "expected": 200,
+          "passed": true
+        },
+        {
+          "name": "frontend-ipv4",
+          "url": "http://127.0.0.1:3000",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 116,
+          "expected": 200,
+          "passed": true
+        },
+        {
+          "name": "api-localhost",
+          "url": "http://localhost:8080/health",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 6,
+          "expected": 200,
+          "passed": true
+        },
+        {
+          "name": "api-ipv4",
+          "url": "http://127.0.0.1:8080/health",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 5,
+          "expected": 200,
+          "passed": true
+        }
+      ],
+      "browser": {
+        "passed": true,
+        "status": 200,
+        "url": "http://localhost:3000/",
+        "title": "Enterprise AI Workflow Copilot",
+        "enterpriseTextVisible": true
+      },
+      "startupRace": {
+        "passed": true,
+        "details": "Readiness was accepted only after HTTP checks and listeners were available."
+      },
+      "staleCache": {
+        "injected": false,
+        "cleared": true
+      },
+      "childPid": 4752
+    }
+  ],
+  "uptimeStability": {
+    "durationMs": 696243,
+    "sampleCount": 6,
+    "passed": false,
+    "samples": [
+      {
+        "checkedAt": "2026-06-03T05:22:16.603Z",
+        "elapsedMs": 1864,
+        "checks": [
+          {
+            "name": "frontend-localhost",
+            "url": "http://localhost:3000",
+            "ok": false,
+            "error": "socket hang up",
+            "elapsedMs": 2,
+            "expected": 200,
+            "passed": false
+          },
+          {
+            "name": "frontend-ipv4",
+            "url": "http://127.0.0.1:3000",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 117,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "api-localhost",
+            "url": "http://localhost:8080/health",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 6,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "api-ipv4",
+            "url": "http://127.0.0.1:8080/health",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 4,
+            "expected": 200,
+            "passed": true
+          }
+        ],
+        "listeners": [
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 5,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464134000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 5,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464134000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 11,
+            "OwningProcess": 0,
+            "CreationTime": "/Date(-11644473600000)/"
+          },
+          {
+            "LocalAddress": "0.0.0.0",
+            "LocalPort": 8080,
+            "State": 2,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464030000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 5,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464134000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 11,
+            "OwningProcess": 0,
+            "CreationTime": "/Date(-11644473600000)/"
+          },
+          {
+            "LocalAddress": "0.0.0.0",
+            "LocalPort": 3000,
+            "State": 2,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464036000)/"
+          }
+        ],
+        "passed": false
+      },
+      {
+        "checkedAt": "2026-06-03T05:22:48.065Z",
+        "elapsedMs": 33326,
+        "checks": [
+          {
+            "name": "frontend-localhost",
+            "url": "http://localhost:3000",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 85,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "frontend-ipv4",
+            "url": "http://127.0.0.1:3000",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 79,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "api-localhost",
+            "url": "http://localhost:8080/health",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 5,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "api-ipv4",
+            "url": "http://127.0.0.1:8080/health",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 3,
+            "expected": 200,
+            "passed": true
+          }
+        ],
+        "listeners": [
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 5,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464166000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 11,
+            "OwningProcess": 0,
+            "CreationTime": "/Date(-11644473600000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 5,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464166000)/"
+          },
+          {
+            "LocalAddress": "0.0.0.0",
+            "LocalPort": 8080,
+            "State": 2,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464030000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 5,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464166000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 5,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464166000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 11,
+            "OwningProcess": 0,
+            "CreationTime": "/Date(-11644473600000)/"
+          },
+          {
+            "LocalAddress": "0.0.0.0",
+            "LocalPort": 3000,
+            "State": 2,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464036000)/"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "checkedAt": "2026-06-03T05:23:19.494Z",
+        "elapsedMs": 64755,
+        "checks": [
+          {
+            "name": "frontend-localhost",
+            "url": "http://localhost:3000",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 87,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "frontend-ipv4",
+            "url": "http://127.0.0.1:3000",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 77,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "api-localhost",
+            "url": "http://localhost:8080/health",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 4,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "api-ipv4",
+            "url": "http://127.0.0.1:8080/health",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 3,
+            "expected": 200,
+            "passed": true
+          }
+        ],
+        "listeners": [
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 11,
+            "OwningProcess": 0,
+            "CreationTime": "/Date(-11644473600000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 5,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464198000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 5,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464198000)/"
+          },
+          {
+            "LocalAddress": "0.0.0.0",
+            "LocalPort": 8080,
+            "State": 2,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464030000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 11,
+            "OwningProcess": 0,
+            "CreationTime": "/Date(-11644473600000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 5,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464198000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 5,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464198000)/"
+          },
+          {
+            "LocalAddress": "0.0.0.0",
+            "LocalPort": 3000,
+            "State": 2,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464036000)/"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "checkedAt": "2026-06-03T05:23:51.194Z",
+        "elapsedMs": 96455,
+        "checks": [
+          {
+            "name": "frontend-localhost",
+            "url": "http://localhost:3000",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 94,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "frontend-ipv4",
+            "url": "http://127.0.0.1:3000",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 81,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "api-localhost",
+            "url": "http://localhost:8080/health",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 4,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "api-ipv4",
+            "url": "http://127.0.0.1:8080/health",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 3,
+            "expected": 200,
+            "passed": true
+          }
+        ],
+        "listeners": [
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 5,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464229000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 5,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464229000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 11,
+            "OwningProcess": 0,
+            "CreationTime": "/Date(-11644473600000)/"
+          },
+          {
+            "LocalAddress": "0.0.0.0",
+            "LocalPort": 8080,
+            "State": 2,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464030000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 5,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464229000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 5,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464229000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 11,
+            "OwningProcess": 0,
+            "CreationTime": "/Date(-11644473600000)/"
+          },
+          {
+            "LocalAddress": "0.0.0.0",
+            "LocalPort": 3000,
+            "State": 2,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464036000)/"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "checkedAt": "2026-06-03T05:24:22.952Z",
+        "elapsedMs": 128213,
+        "checks": [
+          {
+            "name": "frontend-localhost",
+            "url": "http://localhost:3000",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 154,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "frontend-ipv4",
+            "url": "http://127.0.0.1:3000",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 128,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "api-localhost",
+            "url": "http://localhost:8080/health",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 4,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "api-ipv4",
+            "url": "http://127.0.0.1:8080/health",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 3,
+            "expected": 200,
+            "passed": true
+          }
+        ],
+        "listeners": [
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 5,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464261000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 5,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464261000)/"
+          },
+          {
+            "LocalAddress": "0.0.0.0",
+            "LocalPort": 8080,
+            "State": 2,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464030000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 5,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464261000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 5,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464261000)/"
+          },
+          {
+            "LocalAddress": "0.0.0.0",
+            "LocalPort": 3000,
+            "State": 2,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464036000)/"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "checkedAt": "2026-06-03T05:33:41.016Z",
+        "elapsedMs": 686277,
+        "checks": [
+          {
+            "name": "frontend-localhost",
+            "url": "http://localhost:3000",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 886,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "frontend-ipv4",
+            "url": "http://127.0.0.1:3000",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 447,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "api-localhost",
+            "url": "http://localhost:8080/health",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 8,
+            "expected": 200,
+            "passed": true
+          },
+          {
+            "name": "api-ipv4",
+            "url": "http://127.0.0.1:8080/health",
+            "ok": true,
+            "status": 200,
+            "elapsedMs": 4,
+            "expected": 200,
+            "passed": true
+          }
+        ],
+        "listeners": [
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 7,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464821000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 8080,
+            "State": 7,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464821000)/"
+          },
+          {
+            "LocalAddress": "0.0.0.0",
+            "LocalPort": 8080,
+            "State": 2,
+            "OwningProcess": 18392,
+            "CreationTime": "/Date(1780464030000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 7,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464819000)/"
+          },
+          {
+            "LocalAddress": "127.0.0.1",
+            "LocalPort": 3000,
+            "State": 7,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464820000)/"
+          },
+          {
+            "LocalAddress": "0.0.0.0",
+            "LocalPort": 3000,
+            "State": 2,
+            "OwningProcess": 12836,
+            "CreationTime": "/Date(1780464036000)/"
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "rebootSimulation": {
+    "passed": true,
+    "freeBefore": true,
+    "restart": {
+      "index": "reboot-simulation",
+      "startedAt": "2026-06-03T05:38:27.160Z",
+      "finishedAt": "2026-06-03T05:40:24.622Z",
+      "passed": true,
+      "ready": {
+        "ready": true,
+        "stdout": "\n> enterprise-ai-workflow-copilot@0.1.0 platform:start:ui\n> node scripts/platform-start.js --skip-infra --no-open\n\nValidating local platform environment...\nRunning bootstrap preflight...\nEnterprise platform bootstrap\nroot: C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\npackage manager: pnpm\nv24.16.0\r\n11.5.0\nhttps://registry.npmjs.org/\nundefined\nundefined\nbootstrap check complete\nStarting api-gateway...\n  logs: test-results\\runtime\\api-gateway.stdout.log, test-results\\runtime\\api-gateway.stderr.log\n[api-gateway] Local API gateway ready on http://0.0.0.0:8080 (browser URL: http://localhost:8080)\nRemoving stale frontend runtime cache: frontend\\apps\\enterprise-console\\.next\nStarting frontend...\n  logs: test-results\\runtime\\frontend.stdout.log, test-results\\runtime\\frontend.stderr.log\n[frontend] .                                        | [WARN] Unsupported engine: wanted: {\"node\":\">=20.12.0 <23\"} (current: {\"node\":\"v24.16.0\",\"pnpm\":\"11.5.0\"})\n[frontend]    ▲ Next.js 15.5.18\n[frontend]    - Local:        http://localhost:3000\n   - Network:      http://0.0.0.0:3000\n[frontend] \n[frontend]  ✓ Starting...\n[frontend]  ✓ Ready in 7.2s\n[frontend]  ○ Compiling / ...\n[frontend]  ✓ Compiled / in 14.7s (832 modules)\nStartup validation report: docs\\reports\\startup-validation.json\nPASS frontend-localhost http://localhost:3000 200\nPASS frontend-ipv4 http://127.0.0.1:3000 200\nPASS api-localhost http://localhost:8080/health 200\nPASS api-ipv4 http://127.0.0.1:8080/health 200\n\nPlatform Ready\n\nFrontend:\n  http://localhost:3000\n  http://platform.local\n\nServices:\n  Grafana:    http://localhost:3001\n  Prometheus: http://localhost:9090\n  MinIO:      http://localhost:9001\n\nAPI Gateway:\n  http://localhost:8080\n\nLocal hostnames:\n  powershell -ExecutionPolicy Bypass -File infra/local/hosts.ps1\n  elevated: powershell -ExecutionPolicy Bypass -File infra/local/hosts.ps1 -Apply\n\nPress Ctrl+C to stop frontend and local API gateway.\nRuntime logs: test-results\\runtime\n[frontend]  GET / 200 in 824ms\n GET / 200 in 229ms\n GET / 200 in 233ms\n GET / 200 in 235ms\n GET / 200 in 245ms\n",
+        "stderr": "npm warn Unknown project config \"package-manager-strict\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"auto-install-peers\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"shared-workspace-lockfile\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"save-workspace-protocol\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"verify-store-integrity\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"confirm-modules-purge\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n(node:16732) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n[frontend] $ next dev --hostname 0.0.0.0\n",
+        "elapsedMs": 106642
+      },
+      "logs": {
+        "stdout": "test-results\\zero-trust-localhost\\restart-reboot-simulation.stdout.log",
+        "stderr": "test-results\\zero-trust-localhost\\restart-reboot-simulation.stderr.log"
+      },
+      "portStateBefore": [],
+      "listenersAfterReady": [
+        {
+          "LocalAddress": "0.0.0.0",
+          "LocalPort": 8080,
+          "State": 2,
+          "OwningProcess": 10844,
+          "CreationTime": "/Date(1780465115000)/"
+        },
+        {
+          "LocalAddress": "0.0.0.0",
+          "LocalPort": 3000,
+          "State": 2,
+          "OwningProcess": 23400,
+          "CreationTime": "/Date(1780465120000)/"
+        }
+      ],
+      "connectivity": [
+        {
+          "name": "frontend-localhost",
+          "url": "http://localhost:3000",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 173,
+          "expected": 200,
+          "passed": true
+        },
+        {
+          "name": "frontend-ipv4",
+          "url": "http://127.0.0.1:3000",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 154,
+          "expected": 200,
+          "passed": true
+        },
+        {
+          "name": "api-localhost",
+          "url": "http://localhost:8080/health",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 7,
+          "expected": 200,
+          "passed": true
+        },
+        {
+          "name": "api-ipv4",
+          "url": "http://127.0.0.1:8080/health",
+          "ok": true,
+          "status": 200,
+          "elapsedMs": 5,
+          "expected": 200,
+          "passed": true
+        }
+      ],
+      "browser": {
+        "passed": true,
+        "status": 200,
+        "url": "http://localhost:3000/",
+        "title": "Enterprise AI Workflow Copilot",
+        "enterpriseTextVisible": true
+      },
+      "startupRace": {
+        "passed": true,
+        "details": "Readiness was accepted only after HTTP checks and listeners were available."
+      },
+      "staleCache": {
+        "injected": true,
+        "cleared": true
+      },
+      "childPid": 23532
+    }
+  },
+  "remainingRisks": [
+    "Docker Desktop engine is installed but not reachable; Docker-backed infrastructure was not part of this native UI/API startup proof.",
+    "Node v24.16.0 is outside the package engine range >=20.12.0 <23; startup currently works but dependency behavior may differ from the declared support window.",
+    "The reboot check is a process-level simulation: all Node processes are killed, ports are verified free, stale cache is injected, and startup is rerun. It does not restart Windows itself."
+  ],
+  "unresolvedIssues": [
+    "One or more required zero-trust checks failed."
+  ],
+  "confidenceLevel": 60
+}

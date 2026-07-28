@@ -1,0 +1,12 @@
+{
+  "id": "meeting-intelligence-workflow",
+  "name": "Meeting Intelligence Workflow",
+  "description": "Ingest meeting transcript, extract decisions, action items, and owners; summarize and plan next steps.",
+  "entryAgent": "orchestrator-agent",
+  "steps": [
+    { "id": "m1", "agent": "summarizer-agent", "instruction": "Compress transcript into summary and decisions.", "dependsOn": [] },
+    { "id": "m2", "agent": "research-agent", "instruction": "Enrich decisions with context and past actions.", "dependsOn": ["m1"] },
+    { "id": "m3", "agent": "planning-agent", "instruction": "Create tasks and owners from decisions.", "dependsOn": ["m1", "m2"] },
+    { "id": "m4", "agent": "execution-agent", "instruction": "Queue follow-up reminders and create calendar events.", "dependsOn": ["m3"] }
+  ]
+}

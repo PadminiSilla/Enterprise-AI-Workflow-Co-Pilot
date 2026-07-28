@@ -1,0 +1,599 @@
+global:
+  environment: production
+  image:
+    repository: "<ACR_LOGIN_SERVER>/enterprise-copilot"
+    pullPolicy: IfNotPresent
+    tag: "latest"
+  otel:
+    collectorEndpoint: "http://otel-collector:4317"
+  keyVault:
+    enabled: true
+    existingSecretName: "enterprise-ai-secrets"
+  logging:
+    level: info
+  resilience:
+    terminationGracePeriodSeconds: 45
+    topologySpread: true
+    podSecurityStandard: restricted
+  tracing:
+    enabled: true
+    samplerRatio: "0.15"
+  resourceGroup: "enterprise-ai-rg"
+  location: "eastus"
+services:
+  frontend:
+    enabled: true
+    description: "Enterprise console frontend"
+    port: 3000
+    containerPort: 3000
+    replicas: 2
+    resources:
+      requests:
+        cpu: "250m"
+        memory: "512Mi"
+      limits:
+        cpu: "1000m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 2
+      maxReplicas: 4
+      targetCPUUtilizationPercentage: 50
+    ingress:
+      enabled: true
+      hostname: "enterprise-copilot.example.com"
+      path: /
+      tlsSecret: "enterprise-copilot-tls"
+    env:
+      APP_NAME: "frontend"
+      API_GATEWAY_URL: "https://api.enterprise-copilot.example.com"
+  api-gateway:
+    enabled: true
+    description: "API gateway for backend services"
+    port: 8080
+    containerPort: 8080
+    replicas: 2
+    resources:
+      requests:
+        cpu: "300m"
+        memory: "512Mi"
+      limits:
+        cpu: "1200m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 2
+      maxReplicas: 6
+      targetCPUUtilizationPercentage: 60
+    ingress:
+      enabled: true
+      hostname: "api.enterprise-copilot.example.com"
+      path: /
+      tlsSecret: "enterprise-api-tls"
+    env:
+      APP_NAME: "api-gateway"
+      AUTH_SERVICE_URL: "http://auth-service:8101"
+      USER_SERVICE_URL: "http://user-service:8111"
+      TENANT_SERVICE_URL: "http://tenant-service:8102"
+      WORKFLOW_SERVICE_URL: "http://workflow-service:8103"
+      ORCHESTRATION_ENGINE_URL: "http://orchestration-engine:8104"
+      RAG_SERVICE_URL: "http://rag-service:8105"
+      PROJECT_SERVICE_URL: "http://project-service:8106"
+      EMAIL_INTELLIGENCE_SERVICE_URL: "http://email-intelligence-service:8107"
+      MEETING_INTELLIGENCE_SERVICE_URL: "http://meeting-intelligence-service:8108"
+      ANALYTICS_SERVICE_URL: "http://analytics-service:8109"
+      INTEGRATION_SERVICE_URL: "http://integration-service:8110"
+  auth-service:
+    enabled: true
+    description: "Authentication service"
+    port: 8101
+    containerPort: 8101
+    replicas: 2
+    resources:
+      requests:
+        cpu: "200m"
+        memory: "384Mi"
+      limits:
+        cpu: "800m"
+        memory: "768Mi"
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 3
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "auth-service"
+  user-service:
+    enabled: true
+    description: "User profile and tenant service"
+    port: 8111
+    containerPort: 8111
+    replicas: 2
+    resources:
+      requests:
+        cpu: "200m"
+        memory: "384Mi"
+      limits:
+        cpu: "800m"
+        memory: "768Mi"
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 3
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "user-service"
+  tenant-service:
+    enabled: true
+    description: "Tenant management service"
+    port: 8102
+    containerPort: 8102
+    replicas: 2
+    resources:
+      requests:
+        cpu: "200m"
+        memory: "384Mi"
+      limits:
+        cpu: "800m"
+        memory: "768Mi"
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 3
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "tenant-service"
+  workflow-service:
+    enabled: true
+    description: "Workflow orchestration service"
+    port: 8103
+    containerPort: 8103
+    replicas: 2
+    resources:
+      requests:
+        cpu: "300m"
+        memory: "512Mi"
+      limits:
+        cpu: "1000m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 4
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "workflow-service"
+  orchestration-engine:
+    enabled: true
+    description: "Multi-agent orchestration engine"
+    port: 8104
+    containerPort: 8104
+    replicas: 2
+    resources:
+      requests:
+        cpu: "350m"
+        memory: "512Mi"
+      limits:
+        cpu: "1200m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 4
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "orchestration-engine"
+  rag-service:
+    enabled: true
+    description: "RAG service"
+    port: 8105
+    containerPort: 8105
+    replicas: 2
+    resources:
+      requests:
+        cpu: "300m"
+        memory: "512Mi"
+      limits:
+        cpu: "1000m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 3
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "rag-service"
+  project-service:
+    enabled: true
+    description: "Project service"
+    port: 8106
+    containerPort: 8106
+    replicas: 2
+    resources:
+      requests:
+        cpu: "250m"
+        memory: "512Mi"
+      limits:
+        cpu: "1000m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 3
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "project-service"
+  email-intelligence-service:
+    enabled: true
+    description: "Email intelligence service"
+    port: 8107
+    containerPort: 8107
+    replicas: 2
+    resources:
+      requests:
+        cpu: "250m"
+        memory: "512Mi"
+      limits:
+        cpu: "1000m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 3
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "email-intelligence-service"
+  meeting-intelligence-service:
+    enabled: true
+    description: "Meeting intelligence service"
+    port: 8108
+    containerPort: 8108
+    replicas: 2
+    resources:
+      requests:
+        cpu: "250m"
+        memory: "512Mi"
+      limits:
+        cpu: "1000m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 3
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "meeting-intelligence-service"
+  analytics-service:
+    enabled: true
+    description: "Analytics dashboards service"
+    port: 8109
+    containerPort: 8109
+    replicas: 2
+    resources:
+      requests:
+        cpu: "250m"
+        memory: "512Mi"
+      limits:
+        cpu: "1000m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 3
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "analytics-service"
+  integration-service:
+    enabled: true
+    description: "Integration connectors service"
+    port: 8110
+    containerPort: 8110
+    replicas: 2
+    resources:
+      requests:
+        cpu: "250m"
+        memory: "512Mi"
+      limits:
+        cpu: "1000m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 3
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "integration-service"
+  diagram-service:
+    enabled: true
+    description: "Diagram generation service"
+    port: 8112
+    containerPort: 8112
+    replicas: 2
+    resources:
+      requests:
+        cpu: "250m"
+        memory: "512Mi"
+      limits:
+        cpu: "1000m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 3
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "diagram-service"
+      DATABASE_URL: "postgresql://copilot:copilot@postgres:5432/copilot"
+      REDIS_URL: "redis://redis:6379"
+      INTERNAL_SERVICE_SECRET: ""
+      CORS_ORIGINS: "http://localhost:3000"
+      LOG_LEVEL: "info"
+  orchestration-bff-service:
+    enabled: true
+    description: "Frontend orchestration BFF"
+    port: 8098
+    containerPort: 8098
+    replicas: 3
+    resources:
+      requests:
+        cpu: "350m"
+        memory: "512Mi"
+      limits:
+        cpu: "1500m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 3
+      maxReplicas: 10
+      targetCPUUtilizationPercentage: 60
+      targetMemoryUtilizationPercentage: 70
+    ingress:
+      enabled: true
+      hostname: "bff.enterprise-copilot.example.com"
+      path: /
+      tlsSecret: "enterprise-bff-tls"
+    env:
+      APP_NAME: "orchestration-bff-service"
+      PORT: "8098"
+      REDIS_URL: "redis://redis:6379"
+      WORKFLOW_RUNTIME_URL: "http://enterprise-copilot-enterprise-copilot-workflow-runtime-engine:8090"
+      EVENT_BUS_URL: "http://enterprise-copilot-enterprise-copilot-universal-event-bus-service:8091"
+      AGENT_REGISTRY_URL: "http://enterprise-copilot-enterprise-copilot-agent-registry-service:8092"
+      AUTHORIZATION_URL: "http://enterprise-copilot-enterprise-copilot-authorization-service:8093"
+      MEMORY_GRAPH_URL: "http://enterprise-copilot-enterprise-copilot-ai-memory-knowledge-graph-service:8095"
+      PLANNING_OPTIMIZATION_URL: "http://enterprise-copilot-enterprise-copilot-autonomous-planning-optimization-engine:8096"
+      COLLABORATION_URL: "http://enterprise-copilot-enterprise-copilot-realtime-collaboration-service:8097"
+      MARKETPLACE_URL: "http://enterprise-copilot-enterprise-copilot-orchestration-bff-service:8098"
+  workflow-runtime-engine:
+    enabled: true
+    description: "Workflow runtime engine"
+    port: 8090
+    containerPort: 8090
+    replicas: 3
+    resources:
+      requests:
+        cpu: "500m"
+        memory: "768Mi"
+      limits:
+        cpu: "2000m"
+        memory: "2Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 3
+      maxReplicas: 12
+      targetCPUUtilizationPercentage: 60
+      targetMemoryUtilizationPercentage: 75
+    env:
+      APP_NAME: "workflow-runtime-engine"
+      REDIS_URL: "redis://redis:6379"
+  universal-event-bus-service:
+    enabled: true
+    description: "Universal event bus"
+    port: 8091
+    containerPort: 8091
+    replicas: 3
+    resources:
+      requests:
+        cpu: "400m"
+        memory: "512Mi"
+      limits:
+        cpu: "1500m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 3
+      maxReplicas: 10
+      targetCPUUtilizationPercentage: 65
+      targetMemoryUtilizationPercentage: 75
+    env:
+      APP_NAME: "universal-event-bus-service"
+      REDIS_URL: "redis://redis:6379"
+  agent-registry-service:
+    enabled: true
+    description: "Agent registry and routing service"
+    port: 8092
+    containerPort: 8092
+    replicas: 3
+    resources:
+      requests:
+        cpu: "300m"
+        memory: "512Mi"
+      limits:
+        cpu: "1200m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 2
+      maxReplicas: 8
+      targetCPUUtilizationPercentage: 60
+      targetMemoryUtilizationPercentage: 70
+    env:
+      APP_NAME: "agent-registry-service"
+      REDIS_URL: "redis://redis:6379"
+  authorization-service:
+    enabled: true
+    description: "RBAC and policy authorization"
+    port: 8093
+    containerPort: 8093
+    replicas: 3
+    resources:
+      requests:
+        cpu: "300m"
+        memory: "512Mi"
+      limits:
+        cpu: "1200m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 2
+      maxReplicas: 8
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "authorization-service"
+  ai-memory-knowledge-graph-service:
+    enabled: true
+    description: "AI memory and knowledge graph"
+    port: 8095
+    containerPort: 8095
+    replicas: 3
+    resources:
+      requests:
+        cpu: "500m"
+        memory: "1Gi"
+      limits:
+        cpu: "2000m"
+        memory: "3Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 2
+      maxReplicas: 8
+      targetCPUUtilizationPercentage: 65
+      targetMemoryUtilizationPercentage: 75
+    env:
+      APP_NAME: "ai-memory-knowledge-graph-service"
+      NEO4J_URI: "bolt://neo4j:7687"
+      REDIS_URL: "redis://redis:6379"
+  autonomous-planning-optimization-engine:
+    enabled: true
+    description: "Autonomous planning optimization"
+    port: 8096
+    containerPort: 8096
+    replicas: 2
+    resources:
+      requests:
+        cpu: "500m"
+        memory: "768Mi"
+      limits:
+        cpu: "2000m"
+        memory: "2Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 2
+      maxReplicas: 8
+      targetCPUUtilizationPercentage: 65
+    env:
+      APP_NAME: "autonomous-planning-optimization-engine"
+  realtime-collaboration-service:
+    enabled: true
+    description: "Realtime collaboration service"
+    port: 8097
+    containerPort: 8097
+    replicas: 3
+    resources:
+      requests:
+        cpu: "350m"
+        memory: "512Mi"
+      limits:
+        cpu: "1500m"
+        memory: "1Gi"
+    autoscaling:
+      enabled: true
+      minReplicas: 3
+      maxReplicas: 10
+      targetCPUUtilizationPercentage: 60
+    env:
+      APP_NAME: "realtime-collaboration-service"
+      REDIS_URL: "redis://redis:6379"
+observability:
+  enabled: true
+  prometheus:
+    enabled: true
+  grafana:
+    enabled: true
+  otelCollector:
+    enabled: true
+    image: "otel/opentelemetry-collector:0.82.0"
+    config:
+      receivers:
+        otlp:
+          protocols:
+            grpc: {}
+            http: {}
+      exporters:
+        logging:
+          loglevel: info
+      service:
+        pipelines:
+          traces:
+            receivers: [otlp]
+            exporters: [logging]
+ingress:
+  annotations:
+    kubernetes.io/ingress.class: nginx
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+    nginx.ingress.kubernetes.io/proxy-body-size: "50m"
+    nginx.ingress.kubernetes.io/force-ssl-redirect: "true"
+  tls:
+    enabled: true
+    issuer: "letsencrypt-prod"
+secrets:
+  existingSecretName: "enterprise-ai-secrets"
+platform:
+  namespace:
+    create: true
+    name: enterprise-ai
+  resourceQuota:
+    enabled: true
+    hard:
+      requests.cpu: "24"
+      requests.memory: "64Gi"
+      limits.cpu: "64"
+      limits.memory: "160Gi"
+      pods: "160"
+  limitRange:
+    enabled: true
+    default:
+      cpu: "1000m"
+      memory: "1Gi"
+    defaultRequest:
+      cpu: "200m"
+      memory: "256Mi"
+  networkPolicy:
+    enabled: true
+  serviceMesh:
+    enabled: false
+  serviceMonitor:
+    enabled: true
+    interval: 30s
+  podDisruptionBudget:
+    enabled: true
+    minAvailable: 1
+  canary:
+    enabled: true
+    steps:
+      - setWeight: 10
+      - pause: { duration: 120s }
+      - setWeight: 50
+      - pause: { duration: 300s }
+  backups:
+    enabled: true
+    schedule: "0 2 * * *"
+    retentionDays: 30
+  chaos:
+    enabled: false
+    schedule: "0 4 * * 1"
+previewIngress:
+  enabled: false
+  className: nginx
+  clusterIssuer: letsencrypt-prod
+  host: pr-142.platform.company.ai

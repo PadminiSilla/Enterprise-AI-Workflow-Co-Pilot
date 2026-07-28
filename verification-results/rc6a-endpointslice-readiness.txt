@@ -1,0 +1,267 @@
+﻿
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-agent-registry-serviph5mq
+    generateName: enterprise-copilot-enterprise-copilot-agent-registry-service-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-agent-registry-service
+    name: enterprise-copilot-enterprise-copilot-agent-registry-servil5nmz
+      name: enterprise-copilot-enterprise-copilot-agent-registry-service
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-ai-memory-knowledge-6crz4
+    generateName: enterprise-copilot-enterprise-copilot-ai-memory-knowledge-graph-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-ai-memory-knowledge-graph
+    name: enterprise-copilot-enterprise-copilot-ai-memory-knowledge-rlfwg
+      name: enterprise-copilot-enterprise-copilot-ai-memory-knowledge-graph
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-analytics-service-697mmnh
+    generateName: enterprise-copilot-enterprise-copilot-analytics-service-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-analytics-service
+    name: enterprise-copilot-enterprise-copilot-analytics-service-67rbl
+      name: enterprise-copilot-enterprise-copilot-analytics-service
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-api-gateway-5bb57c956wcfx
+    generateName: enterprise-copilot-enterprise-copilot-api-gateway-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-api-gateway
+    name: enterprise-copilot-enterprise-copilot-api-gateway-zcgvk
+      name: enterprise-copilot-enterprise-copilot-api-gateway
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-auth-service-85f5bdf69j8c
+    generateName: enterprise-copilot-enterprise-copilot-auth-service-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-auth-service
+    name: enterprise-copilot-enterprise-copilot-auth-service-vnfdf
+      name: enterprise-copilot-enterprise-copilot-auth-service
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-authorization-servic9g7hc
+    generateName: enterprise-copilot-enterprise-copilot-authorization-service-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-authorization-service
+    name: enterprise-copilot-enterprise-copilot-authorization-serviclc79p
+      name: enterprise-copilot-enterprise-copilot-authorization-service
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-autonomous-planning-zk26f
+    generateName: enterprise-copilot-enterprise-copilot-autonomous-planning-optim-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-autonomous-planning-optim
+    name: enterprise-copilot-enterprise-copilot-autonomous-planning-sj5w5
+      name: enterprise-copilot-enterprise-copilot-autonomous-planning-optim
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-diagram-service-5c55txll4
+    generateName: enterprise-copilot-enterprise-copilot-diagram-service-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-diagram-service
+    name: enterprise-copilot-enterprise-copilot-diagram-service-dpp69
+      name: enterprise-copilot-enterprise-copilot-diagram-service
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-email-intelligence-sbs5fp
+    generateName: enterprise-copilot-enterprise-copilot-email-intelligence-servic-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-email-intelligence-servic
+    name: enterprise-copilot-enterprise-copilot-email-intelligence-s7dlhs
+      name: enterprise-copilot-enterprise-copilot-email-intelligence-servic
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-frontend-7d455947d4-c6d8s
+    generateName: enterprise-copilot-enterprise-copilot-frontend-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-frontend
+    name: enterprise-copilot-enterprise-copilot-frontend-v94kc
+      name: enterprise-copilot-enterprise-copilot-frontend
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-integration-service-qqkzt
+    generateName: enterprise-copilot-enterprise-copilot-integration-service-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-integration-service
+    name: enterprise-copilot-enterprise-copilot-integration-service-v5brn
+      name: enterprise-copilot-enterprise-copilot-integration-service
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-meeting-intelligencejnvdj
+    generateName: enterprise-copilot-enterprise-copilot-meeting-intelligence-serv-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-meeting-intelligence-serv
+    name: enterprise-copilot-enterprise-copilot-meeting-intelligencer4gxc
+      name: enterprise-copilot-enterprise-copilot-meeting-intelligence-serv
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-orchestration-bff-sejhmcc
+    generateName: enterprise-copilot-enterprise-copilot-orchestration-bff-service-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-orchestration-bff-service
+    name: enterprise-copilot-enterprise-copilot-orchestration-bff-seqmnf7
+      name: enterprise-copilot-enterprise-copilot-orchestration-bff-service
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-orchestration-enginem964l
+    generateName: enterprise-copilot-enterprise-copilot-orchestration-engine-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-orchestration-engine
+    name: enterprise-copilot-enterprise-copilot-orchestration-enginel59z9
+      name: enterprise-copilot-enterprise-copilot-orchestration-engine
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-project-service-77cdp774m
+    generateName: enterprise-copilot-enterprise-copilot-project-service-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-project-service
+    name: enterprise-copilot-enterprise-copilot-project-service-xxmq2
+      name: enterprise-copilot-enterprise-copilot-project-service
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-rag-service-6b575f4bqzp7x
+    generateName: enterprise-copilot-enterprise-copilot-rag-service-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-rag-service
+    name: enterprise-copilot-enterprise-copilot-rag-service-j2qj6
+      name: enterprise-copilot-enterprise-copilot-rag-service
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-realtime-collaboratijgxdc
+    generateName: enterprise-copilot-enterprise-copilot-realtime-collaboration-se-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-realtime-collaboration-se
+    name: enterprise-copilot-enterprise-copilot-realtime-collaboratir8bhg
+      name: enterprise-copilot-enterprise-copilot-realtime-collaboration-se
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-tenant-service-687dbd7jbh
+    generateName: enterprise-copilot-enterprise-copilot-tenant-service-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-tenant-service
+    name: enterprise-copilot-enterprise-copilot-tenant-service-sw2bg
+      name: enterprise-copilot-enterprise-copilot-tenant-service
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-universal-event-bus-tghd6
+    generateName: enterprise-copilot-enterprise-copilot-universal-event-bus-servi-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-universal-event-bus-servi
+    name: enterprise-copilot-enterprise-copilot-universal-event-bus-5r24b
+      name: enterprise-copilot-enterprise-copilot-universal-event-bus-servi
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-user-service-6cb6f94474ck
+    generateName: enterprise-copilot-enterprise-copilot-user-service-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-user-service
+    name: enterprise-copilot-enterprise-copilot-user-service-8wcmf
+      name: enterprise-copilot-enterprise-copilot-user-service
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-workflow-runtime-engnb4f6
+    generateName: enterprise-copilot-enterprise-copilot-workflow-runtime-engine-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-workflow-runtime-engine
+    name: enterprise-copilot-enterprise-copilot-workflow-runtime-engndjkg
+      name: enterprise-copilot-enterprise-copilot-workflow-runtime-engine
+  - name: http
+  - addresses:
+      ready: false
+      serving: false
+      terminating: false
+    nodeName: rc6a-control-plane
+      name: enterprise-copilot-enterprise-copilot-workflow-service-65clt29j
+    generateName: enterprise-copilot-enterprise-copilot-workflow-service-
+      app.kubernetes.io/name: enterprise-copilot
+      kubernetes.io/service-name: enterprise-copilot-enterprise-copilot-workflow-service
+    name: enterprise-copilot-enterprise-copilot-workflow-service-4wlzm
+      name: enterprise-copilot-enterprise-copilot-workflow-service
+  - name: http
+
+

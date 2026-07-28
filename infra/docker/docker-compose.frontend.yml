@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  enterprise-console:
+    build:
+      context: ../..
+      dockerfile: frontend/apps/enterprise-console/Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_GATEWAY_URL=http://host.docker.internal:8080
+    restart: unless-stopped

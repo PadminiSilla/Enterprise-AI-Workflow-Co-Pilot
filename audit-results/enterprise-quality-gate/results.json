@@ -1,0 +1,2805 @@
+{
+  "generatedAt": "2026-06-30T17:14:57.147Z",
+  "baseUrl": "http://localhost:3001",
+  "routes": [
+    {
+      "module": "Dashboard",
+      "path": "/dashboard",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/dashboard",
+      "expectedVisible": true,
+      "elapsedMs": 2279,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\dashboard.png",
+      "inspect": {
+        "url": "http://localhost:3001/dashboard",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Mission Control Dashboard"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "AI Orchestration Insights",
+          "AI Executive Summary",
+          "Recommendations",
+          "Team Activity",
+          "Deployment Status",
+          "Platform Health"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K AETHER AI Mission Control Dashboard Executive command center for AI orchestration, workflow performance, cost posture, and platform readiness. PLATFORM STATUS 0/0 systems operational ACTIVE AGENTS 0/0 0% average success RUNNING WORKFLOWS 0 Across orchestration queues EXECUTION METRICS 0% P95 0.0s COST ANALYTICS $0 Estimated spend today LIVE INTELLIGENCE AI Orchestration I"
+      }
+    },
+    {
+      "module": "Workflow Studio",
+      "path": "/workflows/studio",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/workflows/studio",
+      "expectedVisible": true,
+      "elapsedMs": 3767,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\workflow-studio.png",
+      "inspect": {
+        "url": "http://localhost:3001/workflows/studio",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Workflow Studio"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "Workflow Execution Graph"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K RUNTIME DESIGN Workflow Studio Tenant: Acme Enterprise · Role: Platform Administrator Services 0/0 Grafana Previews ACTIVE WORKFLOW RUNS 0 Across runtime queues SUCCESS RATE 0% Last 24 hours AGENTS ONLINE 0/0 Registry availability COST TODAY $0 Workflow execution LIVE ORCHESTRATION Workflow Execution Graph"
+      }
+    },
+    {
+      "module": "Runtime",
+      "path": "/runtime",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/runtime",
+      "expectedVisible": true,
+      "elapsedMs": 3028,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\runtime.png",
+      "inspect": {
+        "url": "http://localhost:3001/runtime",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Runtime Operations Center"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "Runtime Health",
+          "Service Dependency Map",
+          "Workflow Execution Graph",
+          "Universal Event Bus",
+          "Agent Registry",
+          "Agent Activity"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K LIVE RUNTIME COMMAND Runtime Operations Center Tenant: Acme Enterprise · Role: Platform Administrator Services 0/0 Grafana Previews ACTIVE WORKFLOW RUNS 0 Across runtime queues SUCCESS RATE 0% Last 24 hours AGENTS ONLINE 0/0 Registry availability COST TODAY $0 Workflow execution OPERATIONAL POSTURE Runtime Health HEALTHY SERVICES 0/0 Dependency checks passing DEGRADED SER"
+      }
+    },
+    {
+      "module": "Observability",
+      "path": "/observability",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/observability",
+      "expectedVisible": true,
+      "elapsedMs": 4710,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\observability.png",
+      "inspect": {
+        "url": "http://localhost:3001/observability",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Observability"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "Grafana and Prometheus"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K METRICS, TRACES, LOGS Observability Tenant: Acme Enterprise · Role: Platform Administrator Services 0/0 Grafana Previews ACTIVE WORKFLOW RUNS 0 Across runtime queues SUCCESS RATE 0% Last 24 hours AGENTS ONLINE 0/0 Registry availability COST TODAY $0 Workflow execution EMBEDDED LOCAL OBSERVABILITY Grafana and Prometheus Grafana embed unavailable Set NEXT_PUBLIC_GRAFANA_URL"
+      }
+    },
+    {
+      "module": "Copilot",
+      "path": "/copilot",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/copilot",
+      "expectedVisible": true,
+      "elapsedMs": 6901,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\copilot.png",
+      "inspect": {
+        "url": "http://localhost:3001/copilot",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "AI Workflow Operations Workspace"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "Copilot Chat",
+          "Context Sidebar",
+          "Execution Assistant",
+          "Reasoning Trace Viewer"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 1,
+        "buttonCount": 13,
+        "inputCount": 2,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K",
+          "Workflow operations room Shared / 3 participants",
+          "Generate workflow",
+          "Diagnose failure",
+          "Search memory",
+          "Coordinate agents",
+          "Summarize the current workflow risk and recommend next actions.",
+          "Create a tenant-safe operating plan for customer resolution automation.",
+          "Explain which backend services are involved in this orchestration.",
+          "Send"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": null,
+            "placeholder": "Ask for workflow generation, debugging, memory retrieval, or recommendations",
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K ENTERPRISE AI COPILOT AI Workflow Operations Workspace Conversational workflow generation, replay-aware debugging, semantic memory retrieval, multi-agent coordination, and optimization recommendations. Tenant-aware / RBAC-aware Workspace Workflows Debug Memory Agents Recommendations AI Sessions Workflow operations room Shared / 3 participants AI Command Palette Generate w"
+      }
+    },
+    {
+      "module": "Analytics",
+      "path": "/analytics",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/analytics",
+      "expectedVisible": true,
+      "elapsedMs": 45298,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\analytics.png",
+      "inspect": {
+        "url": "http://localhost:3001/analytics",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform"
+        ],
+        "h2": [
+          "Tenant Admin"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K ANALYTICS Analyze tenant adoption, engagement and funnel conversion. PERFORMANCE DISTRIBUTION Revenue Retention Engagement 0 25 50 75 100 FUNNEL PROGRESSION Discovery 240 Evaluation 132 Activation 98 Expansion 62 100"
+      }
+    },
+    {
+      "module": "Marketplace",
+      "path": "/marketplace",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/marketplace",
+      "expectedVisible": true,
+      "elapsedMs": 10929,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\marketplace.png",
+      "inspect": {
+        "url": "http://localhost:3001/marketplace",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform"
+        ],
+        "h2": [
+          "Tenant Admin"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": true,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K Loading marketplace Preparing workflow templates, agent packages, recommendations, and enterprise governance metadata."
+      }
+    },
+    {
+      "module": "Billing",
+      "path": "/billing",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/billing",
+      "expectedVisible": true,
+      "elapsedMs": 5150,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\billing.png",
+      "inspect": {
+        "url": "http://localhost:3001/billing",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Enterprise Usage and Cost Controls"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "Cost Allocation",
+          "Billing Guardrails",
+          "Plan and Invoice Readiness"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K BILLING Enterprise Usage and Cost Controls Cost posture, workflow spend, usage guardrails, and governance-ready billing signals from the platform context. SPEND TODAY $0 Workflow execution PROJECTED MONTHLY $0 Current run rate ACTIVE RUNS 0 Billable workflow activity SUCCESS RATE 0% Waste prevention signal WORKSPACE BILLING Cost Allocation ENTERPRISE CONTROLS Billing Guar"
+      }
+    },
+    {
+      "module": "Settings",
+      "path": "/settings",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/settings",
+      "expectedVisible": true,
+      "elapsedMs": 5412,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\settings.png",
+      "inspect": {
+        "url": "http://localhost:3001/settings",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform"
+        ],
+        "h2": [
+          "Tenant Admin"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 4,
+        "buttonCount": 4,
+        "inputCount": 5,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K",
+          "Save settings"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": "checkbox",
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": "checkbox",
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K SETTINGS Update tenant configuration and notifications. Tenant name Region Enable realtime notifications Keep dashboard synced automatically Save settings"
+      }
+    },
+    {
+      "module": "Marketplace Agents",
+      "path": "/marketplace/agents",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/marketplace/agents",
+      "expectedVisible": true,
+      "elapsedMs": 7323,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\marketplace-agents.png",
+      "inspect": {
+        "url": "http://localhost:3001/marketplace/agents",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform"
+        ],
+        "h2": [
+          "Tenant Admin"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": true,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K Loading agents Preparing AI agent packages."
+      }
+    },
+    {
+      "module": "Marketplace Workflows",
+      "path": "/marketplace/workflows",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/marketplace/workflows",
+      "expectedVisible": true,
+      "elapsedMs": 7639,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\marketplace-workflows.png",
+      "inspect": {
+        "url": "http://localhost:3001/marketplace/workflows",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "Workflow Template Marketplace"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 4,
+        "buttonCount": 9,
+        "inputCount": 5,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K",
+          "Import",
+          "Deploy",
+          "Import",
+          "Deploy",
+          "Import",
+          "Deploy"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": null,
+            "placeholder": "Search templates, agents, blueprints, dependencies, governance controls",
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K All IT Ops GRC Strategy Operations All asset types Workflows Agents Blueprints Strategies All visibility Public Enterprise Team Private GOVERNED REUSABLE AUTOMATIONS Workflow Template Marketplace IT OPS / TEAM Incident Response Automation Medium Triage, enrich, approve, and resolve production incidents. incident runtime event-bus 4.8 1,284 installs 1.8.2 version Import De"
+      }
+    },
+    {
+      "module": "Executions",
+      "path": "/executions",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/executions",
+      "expectedVisible": true,
+      "elapsedMs": 11514,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\executions.png",
+      "inspect": {
+        "url": "http://localhost:3001/executions",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Execution observability"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "Runtime throughput",
+          "Step latency bands",
+          "Workflow executions",
+          "Realtime event stream"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 2,
+        "buttonCount": 3,
+        "inputCount": 3,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": null,
+            "placeholder": "Search executions, events, correlation IDs",
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K CLOSED Execution observability Live workflow execution control plane with status, retries, failure diagnostics and correlation tracing. Finance tenant Retail tenant Health tenant LIVE EXECUTIONS 128 +12.4% P95 STEP LATENCY 28.4s -6.1% RETRY RATE 4.8% +1.2% FAILURE RATE 1.6% -0.4% RUNTIME THROUGHPUT 08:00 08:10 08:20 08:30 08:40 0 35 70 105 140 STEP LATENCY BANDS <5s 5-15s"
+      }
+    },
+    {
+      "module": "Events",
+      "path": "/events",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/events",
+      "expectedVisible": true,
+      "elapsedMs": 5585,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\events.png",
+      "inspect": {
+        "url": "http://localhost:3001/events",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Event stream and replay"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "Event search",
+          "Realtime event stream",
+          "Event replay"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 5,
+        "buttonCount": 8,
+        "inputCount": 6,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K",
+          "Trace correlation"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": null,
+            "placeholder": "Search executions, events, correlation IDs",
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": null,
+            "placeholder": "Type, source, execution, correlation ID",
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": "range",
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K CLOSED Event stream and replay Search, inspect and replay workflow events emitted by the universal event bus and runtime services. Finance tenant Retail tenant Health tenant EVENT SEARCH Trace correlation REALTIME EVENT STREAM EVENT REPLAY 0.5x 1x 2x 4x 0 / 0"
+      }
+    },
+    {
+      "module": "Traces",
+      "path": "/traces",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/traces",
+      "expectedVisible": true,
+      "elapsedMs": 10928,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\traces.png",
+      "inspect": {
+        "url": "http://localhost:3001/traces",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Distributed traces"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "Distributed trace tree"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 2,
+        "buttonCount": 3,
+        "inputCount": 3,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": null,
+            "placeholder": "Search executions, events, correlation IDs",
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K CLOSED Distributed traces Trace cross-service execution paths across the event bus, runtime engine, agent registry and analytics services. Finance tenant Retail tenant Health tenant DISTRIBUTED TRACE TREE Traces collector / 0ms"
+      }
+    },
+    {
+      "module": "Memory",
+      "path": "/memory",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/memory",
+      "expectedVisible": true,
+      "elapsedMs": 6994,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\memory.png",
+      "inspect": {
+        "url": "http://localhost:3001/memory",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "Memory Search"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 1,
+        "buttonCount": 3,
+        "inputCount": 2,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": null,
+            "placeholder": "Search policies, prior executions, decisions, entities",
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K SEMANTIC KNOWLEDGE GRAPH Memory Search SOC2 data handling policy Use regional processors and approval gates for sensitive customer records. 94% match SOC2 PII retention Q2 escalation playbook Priority-one escalations require manager approval before external actions. 89% match support priority sla Agent cost benchmarks Classifier models are cheapest when batched across bra"
+      }
+    },
+    {
+      "module": "Approvals",
+      "path": "/approvals",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/approvals",
+      "expectedVisible": true,
+      "elapsedMs": 5156,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\approvals.png",
+      "inspect": {
+        "url": "http://localhost:3001/approvals",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "Approval Center"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 7,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K",
+          "Approve",
+          "Reject",
+          "Approve",
+          "Reject"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K HUMAN-IN-THE-LOOP CONTROLS Approval Center Execute customer credit adjustment Resolution Workflow / Financial action threshold High 28/5/2026, 9:30:00 pm Approve Reject Export evidence packet Vendor Risk Review / Sensitive document egress Medium 29/5/2026, 3:30:00 pm Approve Reject"
+      }
+    },
+    {
+      "module": "Login",
+      "path": "/login",
+      "status": 200,
+      "finalUrl": "http://localhost:3001/login",
+      "expectedVisible": true,
+      "elapsedMs": 8990,
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\login.png",
+      "inspect": {
+        "url": "http://localhost:3001/login",
+        "title": "Enterprise AI Workflow Copilot",
+        "h1": [
+          "Sign in to your console"
+        ],
+        "h2": [],
+        "appShells": 0,
+        "mainExists": false,
+        "mainChildren": 0,
+        "activePageLinks": 0,
+        "sidebarLinks": 0,
+        "skipLinks": 0,
+        "unlabeledInputs": 2,
+        "buttonCount": 1,
+        "inputCount": 2,
+        "buttons": [
+          "Continue to dashboard"
+        ],
+        "inputs": [
+          {
+            "tag": "input",
+            "type": "email",
+            "placeholder": "you@tenant.com",
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": "password",
+            "placeholder": "Enter password",
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI WORKFLOW Sign in to your console Access projects, meetings, email intelligence, analytics, integrations and agent monitoring. Email address Password Continue to dashboard Want a fast demo? Use your tenant credentials or continue as a guest. Continue as guest"
+      }
+    }
+  ],
+  "navigation": [
+    {
+      "href": "/workflows/studio",
+      "linkCount": 1,
+      "finalUrl": "http://localhost:3001/dashboard",
+      "reachedExpectedPath": false,
+      "clickError": "",
+      "inspect": {
+        "url": "http://localhost:3001/dashboard",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Mission Control Dashboard"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "AI Orchestration Insights",
+          "AI Executive Summary",
+          "Recommendations",
+          "Team Activity",
+          "Deployment Status",
+          "Platform Health"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K AETHER AI Mission Control Dashboard Executive command center for AI orchestration, workflow performance, cost posture, and platform readiness. PLATFORM STATUS 0/0 systems operational ACTIVE AGENTS 0/0 0% average success RUNNING WORKFLOWS 0 Across orchestration queues EXECUTION METRICS 0% P95 0.0s COST ANALYTICS $0 Estimated spend today LIVE INTELLIGENCE AI Orchestration I"
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\nav-workflows-studio.png"
+    },
+    {
+      "href": "/runtime",
+      "linkCount": 1,
+      "finalUrl": "http://localhost:3001/dashboard",
+      "reachedExpectedPath": false,
+      "clickError": "",
+      "inspect": {
+        "url": "http://localhost:3001/dashboard",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Mission Control Dashboard"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "AI Orchestration Insights",
+          "AI Executive Summary",
+          "Recommendations",
+          "Team Activity",
+          "Deployment Status",
+          "Platform Health"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K AETHER AI Mission Control Dashboard Executive command center for AI orchestration, workflow performance, cost posture, and platform readiness. PLATFORM STATUS 0/0 systems operational ACTIVE AGENTS 0/0 0% average success RUNNING WORKFLOWS 0 Across orchestration queues EXECUTION METRICS 0% P95 0.0s COST ANALYTICS $0 Estimated spend today LIVE INTELLIGENCE AI Orchestration I"
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\nav-runtime.png"
+    },
+    {
+      "href": "/observability",
+      "linkCount": 1,
+      "finalUrl": "http://localhost:3001/dashboard",
+      "reachedExpectedPath": false,
+      "clickError": "",
+      "inspect": {
+        "url": "http://localhost:3001/dashboard",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Mission Control Dashboard"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "AI Orchestration Insights",
+          "AI Executive Summary",
+          "Recommendations",
+          "Team Activity",
+          "Deployment Status",
+          "Platform Health"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K AETHER AI Mission Control Dashboard Executive command center for AI orchestration, workflow performance, cost posture, and platform readiness. PLATFORM STATUS 9/10 systems operational ACTIVE AGENTS 2/3 96.9% average success RUNNING WORKFLOWS 42 Across orchestration queues EXECUTION METRICS 98.2% P95 8.4s COST ANALYTICS $1,842 Estimated spend today LIVE INTELLIGENCE AI Orc"
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\nav-observability.png"
+    },
+    {
+      "href": "/copilot",
+      "linkCount": 1,
+      "finalUrl": "http://localhost:3001/dashboard",
+      "reachedExpectedPath": false,
+      "clickError": "",
+      "inspect": {
+        "url": "http://localhost:3001/dashboard",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Mission Control Dashboard"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "AI Orchestration Insights",
+          "AI Executive Summary",
+          "Recommendations",
+          "Team Activity",
+          "Deployment Status",
+          "Platform Health"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K AETHER AI Mission Control Dashboard Executive command center for AI orchestration, workflow performance, cost posture, and platform readiness. PLATFORM STATUS 9/10 systems operational ACTIVE AGENTS 2/3 96.9% average success RUNNING WORKFLOWS 42 Across orchestration queues EXECUTION METRICS 98.2% P95 8.4s COST ANALYTICS $1,842 Estimated spend today LIVE INTELLIGENCE AI Orc"
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\nav-copilot.png"
+    },
+    {
+      "href": "/marketplace",
+      "linkCount": 1,
+      "finalUrl": "http://localhost:3001/dashboard",
+      "reachedExpectedPath": false,
+      "clickError": "",
+      "inspect": {
+        "url": "http://localhost:3001/dashboard",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Mission Control Dashboard"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "AI Orchestration Insights",
+          "AI Executive Summary",
+          "Recommendations",
+          "Team Activity",
+          "Deployment Status",
+          "Platform Health"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K AETHER AI Mission Control Dashboard Executive command center for AI orchestration, workflow performance, cost posture, and platform readiness. PLATFORM STATUS 9/10 systems operational ACTIVE AGENTS 2/3 96.9% average success RUNNING WORKFLOWS 42 Across orchestration queues EXECUTION METRICS 98.2% P95 8.4s COST ANALYTICS $1,842 Estimated spend today LIVE INTELLIGENCE AI Orc"
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\nav-marketplace.png"
+    },
+    {
+      "href": "/billing",
+      "linkCount": 1,
+      "finalUrl": "http://localhost:3001/dashboard",
+      "reachedExpectedPath": false,
+      "clickError": "",
+      "inspect": {
+        "url": "http://localhost:3001/dashboard",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Mission Control Dashboard"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "AI Orchestration Insights",
+          "AI Executive Summary",
+          "Recommendations",
+          "Team Activity",
+          "Deployment Status",
+          "Platform Health"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K AETHER AI Mission Control Dashboard Executive command center for AI orchestration, workflow performance, cost posture, and platform readiness. PLATFORM STATUS 0/0 systems operational ACTIVE AGENTS 0/0 0% average success RUNNING WORKFLOWS 0 Across orchestration queues EXECUTION METRICS 0% P95 0.0s COST ANALYTICS $0 Estimated spend today LIVE INTELLIGENCE AI Orchestration I"
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\nav-billing.png"
+    },
+    {
+      "href": "/settings",
+      "linkCount": 1,
+      "finalUrl": "http://localhost:3001/settings",
+      "reachedExpectedPath": true,
+      "clickError": "",
+      "inspect": {
+        "url": "http://localhost:3001/settings",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform"
+        ],
+        "h2": [
+          "Tenant Admin"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 4,
+        "buttonCount": 4,
+        "inputCount": 5,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K",
+          "Save settings"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": "checkbox",
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          },
+          {
+            "tag": "input",
+            "type": "checkbox",
+            "placeholder": null,
+            "ariaLabel": null,
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": false,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K SETTINGS Update tenant configuration and notifications. Tenant name Region Enable realtime notifications Keep dashboard synced automatically Save settings"
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\nav-settings.png"
+    }
+  ],
+  "accessibility": {
+    "activeElement": {
+      "tag": "A",
+      "text": "Observability",
+      "href": "/observability",
+      "ariaLabel": null
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 1,
+      "aside": 1
+    },
+    "skipLinks": 0,
+    "unlabeledControls": 0,
+    "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\accessibility-focus.png"
+  },
+  "responsive": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "inspect": {
+        "url": "http://localhost:3001/dashboard",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Mission Control Dashboard"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "AI Orchestration Insights",
+          "AI Executive Summary",
+          "Recommendations",
+          "Team Activity",
+          "Deployment Status",
+          "Platform Health"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K AETHER AI Mission Control Dashboard Executive command center for AI orchestration, workflow performance, cost posture, and platform readiness. PLATFORM STATUS 0/0 systems operational ACTIVE AGENTS 0/0 0% average success RUNNING WORKFLOWS 0 Across orchestration queues EXECUTION METRICS 0% P95 0.0s COST ANALYTICS $0 Estimated spend today LIVE INTELLIGENCE AI Orchestration I"
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\responsive-desktop.png"
+    },
+    {
+      "name": "tablet",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "inspect": {
+        "url": "http://localhost:3001/dashboard",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Mission Control Dashboard"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "AI Orchestration Insights",
+          "AI Executive Summary",
+          "Recommendations",
+          "Team Activity",
+          "Deployment Status",
+          "Platform Health"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. AI Workflow Operating Platform Tenant Admin Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K AETHER AI Mission Control Dashboard Executive command center for AI orchestration, workflow performance, cost posture, and platform readiness. PLATFORM STATUS 0/0 systems operational ACTIVE AGENTS 0/0 0% average success RUNNING WORKFLOWS 0 Across orchestration queues EXECUTION METRICS 0% P95 0.0s COST ANALYTICS $0 Estimated spend today LIVE INTELLIGENCE AI Orchestration I"
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\responsive-tablet.png"
+    },
+    {
+      "name": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "inspect": {
+        "url": "http://localhost:3001/dashboard",
+        "title": "Enterprise Console | Dashboard",
+        "h1": [
+          "Operating Platform",
+          "Mission Control Dashboard"
+        ],
+        "h2": [
+          "Tenant Admin",
+          "AI Orchestration Insights",
+          "AI Executive Summary",
+          "Recommendations",
+          "Team Activity",
+          "Deployment Status",
+          "Platform Health"
+        ],
+        "appShells": 1,
+        "mainExists": true,
+        "mainChildren": 1,
+        "activePageLinks": 1,
+        "sidebarLinks": 42,
+        "skipLinks": 0,
+        "unlabeledInputs": 0,
+        "buttonCount": 3,
+        "inputCount": 1,
+        "buttons": [
+          "Notifications",
+          "Command CenterCtrl K"
+        ],
+        "inputs": [
+          {
+            "tag": "select",
+            "type": null,
+            "placeholder": null,
+            "ariaLabel": "Switch workspace",
+            "name": null,
+            "id": null
+          }
+        ],
+        "hasApplicationError": false,
+        "hasLoadingText": false,
+        "hasEmptyText": false,
+        "hasErrorText": true,
+        "bodySample": "ENTERPRISE AI Operating Platform Home Runtime Observability Copilot Marketplace Workspace Billing Executive Demo Golden Path Demo Workspace Projects Workspace Teams Workspace Settings Workspace Audit Workflow Studio Agent Registry Event Bus Monitor Collaboration Memory Graph Kubernetes Status Deployments Workflow Builder Copilot Workflows Copilot Debug Copilot Memory Copilot Agents Copilot Recs Memory Search Workflow Market Agent Market Publish Asset My Assets Governance Approvals Analytics Runtime Analytics Executions Events Traces Integrations Agent Console Live Agents Settings Realtime status Platform APIs, planning queues, and websocket updates are visible from this console. Acme Enterprise Platform Engineering Preview Environments Notifications Command Center Ctrl K AETHER AI Mission Control Dashboard Executive command center for AI orchestration, workflow performance, cost posture, and platform readiness. PLATFORM STATUS 0/0 systems operational ACTIVE AGENTS 0/0 0% average success RUNNING WORKFLOWS 0 Across orchestration queues EXECUTION METRICS 0% P95 0.0s COST ANALYTICS $0 Estimated spend today LIVE INTELLIGENCE AI Orchestration Insights LEADERSHIP BRIEF AI Executive Summar"
+      },
+      "screenshot": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\audit-results\\enterprise-quality-gate\\screenshots\\responsive-mobile.png"
+    }
+  ],
+  "timings": [],
+  "console": {
+    "errors": [
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/observability"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/observability"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/observability"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/copilot"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/analytics"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/analytics"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/marketplace"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/billing"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/billing"
+      },
+      {
+        "level": "error",
+        "message": "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n      <RedirectBoundary>\n        <RedirectErrorBoundary router={{...}}>\n          <InnerLayoutRouter url=\"/settings\" tree={[...]} cacheNode={{lazyData:null, ...}} segmentPath={[...]}>\n            <SegmentViewNode type=\"page\" pagePath=\"(dashboard...\">\n              <SegmentTrieNode>\n              <ClientPageRoot Component={function SettingsPage} searchParams={{}} params={{}}>\n                <SettingsPage params={Promise} searchParams={Promise}>\n                  <div className=\"page-grid\">\n                    <Card>\n                      <div className={\"rounded-...\"}>\n                        <SectionHeader>\n                        <div className=\"mt-8 grid ...\">\n                          <div className=\"grid gap-4...\">\n                            <label className=\"grid gap-2...\">\n                              <Input value=\"\" onChange={function onChange}>\n                                <input\n                                  className=\"w-full rounded-2xl border border-slate-700 bg-slate-900/90 px-4 py-3 text...\"\n                                  value=\"\"\n                                  onChange={function onChange}\n-                                 style={{}}\n                                >\n                            <label className=\"grid gap-2...\">\n                              <Input value=\"\" onChange={function onChange}>\n                                <input\n                                  className=\"w-full rounded-2xl border border-slate-700 bg-slate-900/90 px-4 py-3 text...\"\n                                  value=\"\"\n                                  onChange={function onChange}\n-                                 style={{}}\n                                >\n                          <div className=\"grid gap-4...\">\n                            <label className=\"flex items...\">\n                              <input\n                                type=\"checkbox\"\n                                checked={false}\n                                onChange={function onChange}\n                                className=\"h-4 w-4 rounded border-slate-700 bg-slate-800 text-sky-500\"\n-                               style={{}}\n                              >\n                              ...\n                            <label className=\"flex items...\">\n                              <input\n                                type=\"checkbox\"\n                                checked={false}\n                                onChange={function onChange}\n                                className=\"h-4 w-4 rounded border-slate-700 bg-slate-800 text-sky-500\"\n-                               style={{}}\n                              >\n                              ...\n                          ...\n            ...\n          ...\n",
+        "url": "http://localhost:3001/settings"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/settings"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/settings"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/marketplace/agents"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/marketplace/workflows"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/executions"
+      },
+      {
+        "level": "error",
+        "message": "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>\n      <LoadingBoundary loading={null}>\n        <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n          <RedirectBoundary>\n            <RedirectErrorBoundary router={{...}}>\n              <InnerLayoutRouter url=\"/events\" tree={[...]} cacheNode={{lazyData:null, ...}} segmentPath={[...]}>\n                <SegmentViewNode type=\"page\" pagePath=\"(dashboard...\">\n                  <SegmentTrieNode>\n                  <ClientPageRoot Component={function EventsPage} searchParams={{}} params={{}}>\n                    <EventsPage params={Promise} searchParams={Promise}>\n                      <div className=\"page-grid\">\n                        <ObservabilityHeader title=\"Event stre...\" description=\"Search, in...\">\n                          <section className=\"rounded-lg...\">\n                            <div className=\"flex flex-...\">\n                              <div>\n                              <div className=\"grid gap-3...\">\n                                <label className=\"flex min-w...\">\n                                  <Search>\n                                  <input\n                                    value=\"\"\n                                    onChange={function onChange}\n                                    placeholder=\"Search executions, events, correlation IDs\"\n                                    className=\"min-w-0 flex-1 bg-transparent text-slate-100 outline-none placeholder:t...\"\n-                                   style={{caret-color:\"transparent\"}}\n                                  >\n                                ...\n                        <EventSearchPanel>\n                          <div className=\"rounded-lg...\">\n                            <h2>\n                            <div className=\"mt-4 grid ...\">\n                              <input\n                                value=\"\"\n                                onChange={function onChange}\n                                placeholder=\"Type, source, execution, correlation ID\"\n                                className=\"rounded-lg border border-white/10 bg-slate-900 px-3 py-2 text-sm text-slate...\"\n-                               style={{caret-color:\"transparent\"}}\n                              >\n                              ...\n                        <LoaderCircle>\n                        <div className=\"grid gap-4...\">\n                          <EventStreamPanel>\n                          <ReplayController eventCount={0}>\n                            <div className=\"rounded-lg...\">\n                              <h2>\n                              <div>\n                              <input\n                                type=\"range\"\n                                min={0}\n                                max={0}\n                                value={0}\n                                onChange={function onChange}\n                                className=\"mt-4 w-full\"\n-                               style={{}}\n                              >\n                ...\n              ...\n",
+        "url": "http://localhost:3001/events"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/events"
+      },
+      {
+        "level": "error",
+        "message": "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n      <RedirectBoundary>\n        <RedirectErrorBoundary router={{...}}>\n          <InnerLayoutRouter url=\"/traces\" tree={[...]} cacheNode={{lazyData:null, ...}} segmentPath={[...]}>\n            <SegmentViewNode type=\"page\" pagePath=\"(dashboard...\">\n              <SegmentTrieNode>\n              <ClientPageRoot Component={function TracesPage} searchParams={{}} params={{}}>\n                <TracesPage params={Promise} searchParams={Promise}>\n                  <div className=\"page-grid\">\n                    <ObservabilityHeader title=\"Distribute...\" description=\"Trace cros...\">\n                      <section className=\"rounded-lg...\">\n                        <div className=\"flex flex-...\">\n                          <div>\n                          <div className=\"grid gap-3...\">\n                            <label className=\"flex min-w...\">\n                              <Search>\n                              <input\n                                value=\"\"\n                                onChange={function onChange}\n                                placeholder=\"Search executions, events, correlation IDs\"\n                                className=\"min-w-0 flex-1 bg-transparent text-slate-100 outline-none placeholder:text-...\"\n-                               style={{caret-color:\"transparent\"}}\n                              >\n                            ...\n                    ...\n            ...\n          ...\n",
+        "url": "http://localhost:3001/traces"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/traces"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/memory"
+      },
+      {
+        "level": "pageerror",
+        "message": "Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\nhttps://react.dev/link/hydration-mismatch\n\n  ...\n    <InnerScrollAndFocusHandler segmentPath={[...]} focusAndScrollRef={{apply:false, ...}}>\n      <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>\n        <LoadingBoundary loading={null}>\n          <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n            <RedirectBoundary>\n              <RedirectErrorBoundary router={{...}}>\n                <InnerLayoutRouter url=\"/approvals\" tree={[...]} cacheNode={{lazyData:null, ...}} segmentPath={[...]}>\n                  <SegmentViewNode type=\"page\" pagePath=\"(dashboard...\">\n                    <SegmentTrieNode>\n                    <ApprovalsPage>\n                      <ApprovalCenter snapshot={{...}}>\n                        <ProductSurface>\n                          <section className=\"rounded-lg...\">\n                            <SurfaceHeader>\n                            <div className=\"divide-y d...\">\n                              <div className=\"grid gap-4...\">\n                                <div>\n                                <RiskBadge>\n                                <span className=\"text-sm text-slate-300\">\n+                                 28/05/2026, 21:30:00\n-                                 28/5/2026, 9:30:00 pm\n                                ...\n                              ...\n                  ...\n                ...\n      ...\n",
+        "url": "http://localhost:3001/approvals"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/approvals"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/approvals"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/login"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/settings"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      }
+    ],
+    "warnings": [
+      {
+        "level": "warning",
+        "message": "WebSocket connection to 'ws://localhost:3001/realtime/ws' failed: WebSocket is closed before the connection is established.",
+        "url": "http://localhost:3001/approvals"
+      },
+      {
+        "level": "warning",
+        "message": "Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior",
+        "url": "http://localhost:3001/settings"
+      }
+    ],
+    "all": [
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/workflows/studio"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/runtime"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/observability"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/observability"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/observability"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/observability"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/copilot"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/copilot"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/analytics"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/analytics"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/analytics"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/marketplace"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/marketplace"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/billing"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/billing"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/billing"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/settings"
+      },
+      {
+        "level": "error",
+        "message": "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n      <RedirectBoundary>\n        <RedirectErrorBoundary router={{...}}>\n          <InnerLayoutRouter url=\"/settings\" tree={[...]} cacheNode={{lazyData:null, ...}} segmentPath={[...]}>\n            <SegmentViewNode type=\"page\" pagePath=\"(dashboard...\">\n              <SegmentTrieNode>\n              <ClientPageRoot Component={function SettingsPage} searchParams={{}} params={{}}>\n                <SettingsPage params={Promise} searchParams={Promise}>\n                  <div className=\"page-grid\">\n                    <Card>\n                      <div className={\"rounded-...\"}>\n                        <SectionHeader>\n                        <div className=\"mt-8 grid ...\">\n                          <div className=\"grid gap-4...\">\n                            <label className=\"grid gap-2...\">\n                              <Input value=\"\" onChange={function onChange}>\n                                <input\n                                  className=\"w-full rounded-2xl border border-slate-700 bg-slate-900/90 px-4 py-3 text...\"\n                                  value=\"\"\n                                  onChange={function onChange}\n-                                 style={{}}\n                                >\n                            <label className=\"grid gap-2...\">\n                              <Input value=\"\" onChange={function onChange}>\n                                <input\n                                  className=\"w-full rounded-2xl border border-slate-700 bg-slate-900/90 px-4 py-3 text...\"\n                                  value=\"\"\n                                  onChange={function onChange}\n-                                 style={{}}\n                                >\n                          <div className=\"grid gap-4...\">\n                            <label className=\"flex items...\">\n                              <input\n                                type=\"checkbox\"\n                                checked={false}\n                                onChange={function onChange}\n                                className=\"h-4 w-4 rounded border-slate-700 bg-slate-800 text-sky-500\"\n-                               style={{}}\n                              >\n                              ...\n                            <label className=\"flex items...\">\n                              <input\n                                type=\"checkbox\"\n                                checked={false}\n                                onChange={function onChange}\n                                className=\"h-4 w-4 rounded border-slate-700 bg-slate-800 text-sky-500\"\n-                               style={{}}\n                              >\n                              ...\n                          ...\n            ...\n          ...\n",
+        "url": "http://localhost:3001/settings"
+      },
+      {
+        "level": "log",
+        "message": "[Fast Refresh] done in 1782839787299ms",
+        "url": "http://localhost:3001/settings"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/settings"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/settings"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/marketplace/agents"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/marketplace/agents"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/marketplace/workflows"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/marketplace/workflows"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/executions"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/executions"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/events"
+      },
+      {
+        "level": "error",
+        "message": "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>\n      <LoadingBoundary loading={null}>\n        <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n          <RedirectBoundary>\n            <RedirectErrorBoundary router={{...}}>\n              <InnerLayoutRouter url=\"/events\" tree={[...]} cacheNode={{lazyData:null, ...}} segmentPath={[...]}>\n                <SegmentViewNode type=\"page\" pagePath=\"(dashboard...\">\n                  <SegmentTrieNode>\n                  <ClientPageRoot Component={function EventsPage} searchParams={{}} params={{}}>\n                    <EventsPage params={Promise} searchParams={Promise}>\n                      <div className=\"page-grid\">\n                        <ObservabilityHeader title=\"Event stre...\" description=\"Search, in...\">\n                          <section className=\"rounded-lg...\">\n                            <div className=\"flex flex-...\">\n                              <div>\n                              <div className=\"grid gap-3...\">\n                                <label className=\"flex min-w...\">\n                                  <Search>\n                                  <input\n                                    value=\"\"\n                                    onChange={function onChange}\n                                    placeholder=\"Search executions, events, correlation IDs\"\n                                    className=\"min-w-0 flex-1 bg-transparent text-slate-100 outline-none placeholder:t...\"\n-                                   style={{caret-color:\"transparent\"}}\n                                  >\n                                ...\n                        <EventSearchPanel>\n                          <div className=\"rounded-lg...\">\n                            <h2>\n                            <div className=\"mt-4 grid ...\">\n                              <input\n                                value=\"\"\n                                onChange={function onChange}\n                                placeholder=\"Type, source, execution, correlation ID\"\n                                className=\"rounded-lg border border-white/10 bg-slate-900 px-3 py-2 text-sm text-slate...\"\n-                               style={{caret-color:\"transparent\"}}\n                              >\n                              ...\n                        <LoaderCircle>\n                        <div className=\"grid gap-4...\">\n                          <EventStreamPanel>\n                          <ReplayController eventCount={0}>\n                            <div className=\"rounded-lg...\">\n                              <h2>\n                              <div>\n                              <input\n                                type=\"range\"\n                                min={0}\n                                max={0}\n                                value={0}\n                                onChange={function onChange}\n                                className=\"mt-4 w-full\"\n-                               style={{}}\n                              >\n                ...\n              ...\n",
+        "url": "http://localhost:3001/events"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/events"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/traces"
+      },
+      {
+        "level": "error",
+        "message": "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n      <RedirectBoundary>\n        <RedirectErrorBoundary router={{...}}>\n          <InnerLayoutRouter url=\"/traces\" tree={[...]} cacheNode={{lazyData:null, ...}} segmentPath={[...]}>\n            <SegmentViewNode type=\"page\" pagePath=\"(dashboard...\">\n              <SegmentTrieNode>\n              <ClientPageRoot Component={function TracesPage} searchParams={{}} params={{}}>\n                <TracesPage params={Promise} searchParams={Promise}>\n                  <div className=\"page-grid\">\n                    <ObservabilityHeader title=\"Distribute...\" description=\"Trace cros...\">\n                      <section className=\"rounded-lg...\">\n                        <div className=\"flex flex-...\">\n                          <div>\n                          <div className=\"grid gap-3...\">\n                            <label className=\"flex min-w...\">\n                              <Search>\n                              <input\n                                value=\"\"\n                                onChange={function onChange}\n                                placeholder=\"Search executions, events, correlation IDs\"\n                                className=\"min-w-0 flex-1 bg-transparent text-slate-100 outline-none placeholder:text-...\"\n-                               style={{caret-color:\"transparent\"}}\n                              >\n                            ...\n                    ...\n            ...\n          ...\n",
+        "url": "http://localhost:3001/traces"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/traces"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/memory"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/memory"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/approvals"
+      },
+      {
+        "level": "pageerror",
+        "message": "Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\nhttps://react.dev/link/hydration-mismatch\n\n  ...\n    <InnerScrollAndFocusHandler segmentPath={[...]} focusAndScrollRef={{apply:false, ...}}>\n      <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>\n        <LoadingBoundary loading={null}>\n          <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>\n            <RedirectBoundary>\n              <RedirectErrorBoundary router={{...}}>\n                <InnerLayoutRouter url=\"/approvals\" tree={[...]} cacheNode={{lazyData:null, ...}} segmentPath={[...]}>\n                  <SegmentViewNode type=\"page\" pagePath=\"(dashboard...\">\n                    <SegmentTrieNode>\n                    <ApprovalsPage>\n                      <ApprovalCenter snapshot={{...}}>\n                        <ProductSurface>\n                          <section className=\"rounded-lg...\">\n                            <SurfaceHeader>\n                            <div className=\"divide-y d...\">\n                              <div className=\"grid gap-4...\">\n                                <div>\n                                <RiskBadge>\n                                <span className=\"text-sm text-slate-300\">\n+                                 28/05/2026, 21:30:00\n-                                 28/5/2026, 9:30:00 pm\n                                ...\n                              ...\n                  ...\n                ...\n      ...\n",
+        "url": "http://localhost:3001/approvals"
+      },
+      {
+        "level": "warning",
+        "message": "WebSocket connection to 'ws://localhost:3001/realtime/ws' failed: WebSocket is closed before the connection is established.",
+        "url": "http://localhost:3001/approvals"
+      },
+      {
+        "level": "log",
+        "message": "[Fast Refresh] done in 1782839842825ms",
+        "url": "http://localhost:3001/approvals"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/approvals"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/approvals"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/login"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/login"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "warning",
+        "message": "Detected `scroll-behavior: smooth` on the `<html>` element. In a future version, Next.js will no longer automatically disable smooth scrolling during route transitions. To prepare for this change, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior",
+        "url": "http://localhost:3001/settings"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/settings"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "error",
+        "message": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://localhost:3001/dashboard"
+      },
+      {
+        "level": "info",
+        "message": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+        "url": "http://localhost:3001/dashboard"
+      }
+    ]
+  },
+  "network": {
+    "total": 394,
+    "failedOrError": [
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/analytics",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/settings",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/_next/static/chunks/app/(dashboard)/workflows/studio/page.js",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/workflows/studio?_rsc=UTuV7cMLuQWjcH3_",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/_next/static/chunks/app/(dashboard)/runtime/page.js",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/runtime?_rsc=UTuV7cMLuQWjcH3_",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/observability?_rsc=UTuV7cMLuQWjcH3_",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/_next/static/chunks/app/(dashboard)/observability/page.js",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/copilot?_rsc=UTuV7cMLuQWjcH3_",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/_next/static/chunks/app/(dashboard)/copilot/page.js",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/marketplace?_rsc=UTuV7cMLuQWjcH3_",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/_next/static/chunks/app/(dashboard)/marketplace/page.js",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/_next/static/chunks/app/(dashboard)/billing/page.js",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/billing?_rsc=UTuV7cMLuQWjcH3_",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/settings",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "status": 404
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/snapshot",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/users/me",
+        "failed": "net::ERR_ABORTED"
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3001/api/v1/platform/runtime",
+        "failed": "net::ERR_ABORTED"
+      }
+    ],
+    "failedCount": 75
+  }
+}

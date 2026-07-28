@@ -1,0 +1,31 @@
+{
+  "id": "research-workflow",
+  "name": "Research Workflow",
+  "description": "Run structured research and synthesize findings into a decision-ready brief.",
+  "entryAgent": "orchestrator-agent",
+  "steps": [
+    {
+      "id": "route_research",
+      "agent": "orchestrator-agent",
+      "instruction": "Define research scope, constraints, and deliverable format."
+    },
+    {
+      "id": "collect_findings",
+      "agent": "research-agent",
+      "instruction": "Collect facts, source leads, confidence, risks, and gaps.",
+      "dependsOn": ["route_research"]
+    },
+    {
+      "id": "summarize_findings",
+      "agent": "summarizer-agent",
+      "instruction": "Synthesize findings into concise claims, evidence, and caveats.",
+      "dependsOn": ["collect_findings"]
+    },
+    {
+      "id": "plan_next_steps",
+      "agent": "planning-agent",
+      "instruction": "Create recommended next steps and follow-up tasks.",
+      "dependsOn": ["summarize_findings"]
+    }
+  ]
+}

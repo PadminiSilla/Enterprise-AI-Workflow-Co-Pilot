@@ -1,0 +1,24 @@
+# Query: @fastify/jwt
+# ContextLines: 1
+
+4 results - 4 files
+
+backend\api-gateway\package.json:
+  18      "@fastify/http-proxy": "^9.4.0",
+  19:     "@fastify/jwt": "^9.0.0",
+  20      "@fastify/rate-limit": "^9.1.0",
+
+backend\api-gateway\src\middleware\auth.ts:
+  1  import type { FastifyInstance, FastifyReply, FastifyRequest } from 'fastify';
+  2: import fastifyJwt from '@fastify/jwt';
+  3  import { config } from '../config';
+
+backend\auth-service\package.json:
+  24      "@fastify/helmet": "^11.1.1",
+  25:     "@fastify/jwt": "^9.0.0",
+  26      "@fastify/rate-limit": "^9.1.0",
+
+backend\auth-service\src\middleware\auth.ts:
+  1  import type { FastifyInstance, FastifyReply, FastifyRequest } from 'fastify';
+  2: import fastifyJwt from '@fastify/jwt';
+  3  import { config } from '../config';

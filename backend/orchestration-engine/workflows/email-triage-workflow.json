@@ -1,0 +1,12 @@
+{
+  "id": "email-triage-workflow",
+  "name": "Email Triage Workflow",
+  "description": "Analyze incoming email content, summarize intent, flag urgent items, and create follow-up tasks.",
+  "entryAgent": "orchestrator-agent",
+  "steps": [
+    { "id": "e1", "agent": "summarizer-agent", "instruction": "Summarize the email and extract intent.", "dependsOn": [] },
+    { "id": "e2", "agent": "research-agent", "instruction": "Find relevant context from knowledge base.", "dependsOn": ["e1"] },
+    { "id": "e3", "agent": "planning-agent", "instruction": "Propose follow-up tasks and owners.", "dependsOn": ["e1", "e2"] },
+    { "id": "e4", "agent": "execution-agent", "instruction": "Prepare draft reply or create ticket (requires approval).", "dependsOn": ["e3"] }
+  ]
+}

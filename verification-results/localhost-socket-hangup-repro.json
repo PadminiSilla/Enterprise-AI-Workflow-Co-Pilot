@@ -1,0 +1,29 @@
+{
+  "scenario": "single localhost socket reset while listener remains available",
+  "listenAddress": {
+    "address": "0.0.0.0",
+    "family": "IPv4",
+    "port": 3000
+  },
+  "checks": {
+    "localhost": {
+      "url": "http://localhost:3000",
+      "ok": false,
+      "error": "socket hang up",
+      "elapsedMs": 19
+    },
+    "ipv4": {
+      "url": "http://127.0.0.1:3000",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 12
+    },
+    "localhostRetry": {
+      "url": "http://localhost:3000",
+      "ok": true,
+      "status": 200,
+      "elapsedMs": 5
+    }
+  },
+  "reproduced": true
+}

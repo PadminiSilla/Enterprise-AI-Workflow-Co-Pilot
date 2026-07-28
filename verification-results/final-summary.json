@@ -1,0 +1,421 @@
+{
+    "finalStatus":  "FAIL",
+    "verificationCompletion":  "Incomplete",
+    "generatedAt":  "2026-06-03T07:42:01.8759847Z",
+    "sourceReportGeneratedAt":  "2026-06-03T05:20:19.002Z",
+    "zeroTrustVerificationCompleted":  true,
+    "finalReportGenerated":  true,
+    "lastSuccessfullyCompletedTest":  "Reboot simulation validation",
+    "exactFailurePoint":  "Uptime stability validation first sample: frontend-localhost http://localhost:3000 failed with socket hang up at 2026-06-03T05:22:16.603Z",
+    "verifierCurrentlyRunning":  false,
+    "platformServicesCurrentlyRunning":  false,
+    "restartResults":  [
+                           {
+                               "index":  1,
+                               "startedAt":  "2026-06-03T05:20:23.913Z",
+                               "finishedAt":  "2026-06-03T05:22:14.738Z",
+                               "passed":  true,
+                               "localhostChecks":  [
+                                                       {
+                                                           "name":  "frontend-localhost",
+                                                           "url":  "http://localhost:3000",
+                                                           "ok":  true,
+                                                           "status":  200,
+                                                           "elapsedMs":  196,
+                                                           "expected":  200,
+                                                           "passed":  true
+                                                       },
+                                                       {
+                                                           "name":  "api-localhost",
+                                                           "url":  "http://localhost:8080/health",
+                                                           "ok":  true,
+                                                           "status":  200,
+                                                           "elapsedMs":  7,
+                                                           "expected":  200,
+                                                           "passed":  true
+                                                       }
+                                                   ],
+                               "ipv4Checks":  [
+                                                  {
+                                                      "name":  "frontend-ipv4",
+                                                      "url":  "http://127.0.0.1:3000",
+                                                      "ok":  true,
+                                                      "status":  200,
+                                                      "elapsedMs":  140,
+                                                      "expected":  200,
+                                                      "passed":  true
+                                                  },
+                                                  {
+                                                      "name":  "api-ipv4",
+                                                      "url":  "http://127.0.0.1:8080/health",
+                                                      "ok":  true,
+                                                      "status":  200,
+                                                      "elapsedMs":  5,
+                                                      "expected":  200,
+                                                      "passed":  true
+                                                  }
+                                              ],
+                               "browser":  {
+                                               "passed":  true,
+                                               "status":  200,
+                                               "url":  "http://localhost:3000/",
+                                               "title":  "Enterprise AI Workflow Copilot",
+                                               "enterpriseTextVisible":  true
+                                           },
+                               "staleCache":  {
+                                                  "injected":  true,
+                                                  "cleared":  true
+                                              },
+                               "logs":  {
+                                            "stdout":  "test-results\\zero-trust-localhost\\restart-1.stdout.log",
+                                            "stderr":  "test-results\\zero-trust-localhost\\restart-1.stderr.log"
+                                        }
+                           },
+                           {
+                               "index":  2,
+                               "startedAt":  "2026-06-03T05:33:58.802Z",
+                               "finishedAt":  "2026-06-03T05:36:03.510Z",
+                               "passed":  true,
+                               "localhostChecks":  [
+                                                       {
+                                                           "name":  "frontend-localhost",
+                                                           "url":  "http://localhost:3000",
+                                                           "ok":  true,
+                                                           "status":  200,
+                                                           "elapsedMs":  171,
+                                                           "expected":  200,
+                                                           "passed":  true
+                                                       },
+                                                       {
+                                                           "name":  "api-localhost",
+                                                           "url":  "http://localhost:8080/health",
+                                                           "ok":  true,
+                                                           "status":  200,
+                                                           "elapsedMs":  7,
+                                                           "expected":  200,
+                                                           "passed":  true
+                                                       }
+                                                   ],
+                               "ipv4Checks":  [
+                                                  {
+                                                      "name":  "frontend-ipv4",
+                                                      "url":  "http://127.0.0.1:3000",
+                                                      "ok":  true,
+                                                      "status":  200,
+                                                      "elapsedMs":  130,
+                                                      "expected":  200,
+                                                      "passed":  true
+                                                  },
+                                                  {
+                                                      "name":  "api-ipv4",
+                                                      "url":  "http://127.0.0.1:8080/health",
+                                                      "ok":  true,
+                                                      "status":  200,
+                                                      "elapsedMs":  5,
+                                                      "expected":  200,
+                                                      "passed":  true
+                                                  }
+                                              ],
+                               "browser":  {
+                                               "passed":  true,
+                                               "status":  200,
+                                               "url":  "http://localhost:3000/",
+                                               "title":  "Enterprise AI Workflow Copilot",
+                                               "enterpriseTextVisible":  true
+                                           },
+                               "staleCache":  {
+                                                  "injected":  false,
+                                                  "cleared":  true
+                                              },
+                               "logs":  {
+                                            "stdout":  "test-results\\zero-trust-localhost\\restart-2.stdout.log",
+                                            "stderr":  "test-results\\zero-trust-localhost\\restart-2.stderr.log"
+                                        }
+                           },
+                           {
+                               "index":  3,
+                               "startedAt":  "2026-06-03T05:36:11.316Z",
+                               "finishedAt":  "2026-06-03T05:38:13.075Z",
+                               "passed":  true,
+                               "localhostChecks":  [
+                                                       {
+                                                           "name":  "frontend-localhost",
+                                                           "url":  "http://localhost:3000",
+                                                           "ok":  true,
+                                                           "status":  200,
+                                                           "elapsedMs":  121,
+                                                           "expected":  200,
+                                                           "passed":  true
+                                                       },
+                                                       {
+                                                           "name":  "api-localhost",
+                                                           "url":  "http://localhost:8080/health",
+                                                           "ok":  true,
+                                                           "status":  200,
+                                                           "elapsedMs":  6,
+                                                           "expected":  200,
+                                                           "passed":  true
+                                                       }
+                                                   ],
+                               "ipv4Checks":  [
+                                                  {
+                                                      "name":  "frontend-ipv4",
+                                                      "url":  "http://127.0.0.1:3000",
+                                                      "ok":  true,
+                                                      "status":  200,
+                                                      "elapsedMs":  116,
+                                                      "expected":  200,
+                                                      "passed":  true
+                                                  },
+                                                  {
+                                                      "name":  "api-ipv4",
+                                                      "url":  "http://127.0.0.1:8080/health",
+                                                      "ok":  true,
+                                                      "status":  200,
+                                                      "elapsedMs":  5,
+                                                      "expected":  200,
+                                                      "passed":  true
+                                                  }
+                                              ],
+                               "browser":  {
+                                               "passed":  true,
+                                               "status":  200,
+                                               "url":  "http://localhost:3000/",
+                                               "title":  "Enterprise AI Workflow Copilot",
+                                               "enterpriseTextVisible":  true
+                                           },
+                               "staleCache":  {
+                                                  "injected":  false,
+                                                  "cleared":  true
+                                              },
+                               "logs":  {
+                                            "stdout":  "test-results\\zero-trust-localhost\\restart-3.stdout.log",
+                                            "stderr":  "test-results\\zero-trust-localhost\\restart-3.stderr.log"
+                                        }
+                           }
+                       ],
+    "uptimeStability":  {
+                            "passed":  false,
+                            "durationMs":  696243,
+                            "sampleCount":  6,
+                            "failedSamples":  [
+                                                  {
+                                                      "checkedAt":  "2026-06-03T05:22:16.603Z",
+                                                      "elapsedMs":  1864,
+                                                      "checks":  [
+                                                                     {
+                                                                         "name":  "frontend-localhost",
+                                                                         "url":  "http://localhost:3000",
+                                                                         "ok":  false,
+                                                                         "error":  "socket hang up",
+                                                                         "elapsedMs":  2,
+                                                                         "expected":  200,
+                                                                         "passed":  false
+                                                                     },
+                                                                     {
+                                                                         "name":  "frontend-ipv4",
+                                                                         "url":  "http://127.0.0.1:3000",
+                                                                         "ok":  true,
+                                                                         "status":  200,
+                                                                         "elapsedMs":  117,
+                                                                         "expected":  200,
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "name":  "api-localhost",
+                                                                         "url":  "http://localhost:8080/health",
+                                                                         "ok":  true,
+                                                                         "status":  200,
+                                                                         "elapsedMs":  6,
+                                                                         "expected":  200,
+                                                                         "passed":  true
+                                                                     },
+                                                                     {
+                                                                         "name":  "api-ipv4",
+                                                                         "url":  "http://127.0.0.1:8080/health",
+                                                                         "ok":  true,
+                                                                         "status":  200,
+                                                                         "elapsedMs":  4,
+                                                                         "expected":  200,
+                                                                         "passed":  true
+                                                                     }
+                                                                 ],
+                                                      "listeners":  [
+                                                                        {
+                                                                            "LocalAddress":  "127.0.0.1",
+                                                                            "LocalPort":  8080,
+                                                                            "State":  5,
+                                                                            "OwningProcess":  18392,
+                                                                            "CreationTime":  "/Date(1780464134000)/"
+                                                                        },
+                                                                        {
+                                                                            "LocalAddress":  "127.0.0.1",
+                                                                            "LocalPort":  8080,
+                                                                            "State":  5,
+                                                                            "OwningProcess":  18392,
+                                                                            "CreationTime":  "/Date(1780464134000)/"
+                                                                        },
+                                                                        {
+                                                                            "LocalAddress":  "127.0.0.1",
+                                                                            "LocalPort":  8080,
+                                                                            "State":  11,
+                                                                            "OwningProcess":  0,
+                                                                            "CreationTime":  "/Date(-11644473600000)/"
+                                                                        },
+                                                                        {
+                                                                            "LocalAddress":  "0.0.0.0",
+                                                                            "LocalPort":  8080,
+                                                                            "State":  2,
+                                                                            "OwningProcess":  18392,
+                                                                            "CreationTime":  "/Date(1780464030000)/"
+                                                                        },
+                                                                        {
+                                                                            "LocalAddress":  "127.0.0.1",
+                                                                            "LocalPort":  3000,
+                                                                            "State":  5,
+                                                                            "OwningProcess":  12836,
+                                                                            "CreationTime":  "/Date(1780464134000)/"
+                                                                        },
+                                                                        {
+                                                                            "LocalAddress":  "127.0.0.1",
+                                                                            "LocalPort":  3000,
+                                                                            "State":  11,
+                                                                            "OwningProcess":  0,
+                                                                            "CreationTime":  "/Date(-11644473600000)/"
+                                                                        },
+                                                                        {
+                                                                            "LocalAddress":  "0.0.0.0",
+                                                                            "LocalPort":  3000,
+                                                                            "State":  2,
+                                                                            "OwningProcess":  12836,
+                                                                            "CreationTime":  "/Date(1780464036000)/"
+                                                                        }
+                                                                    ],
+                                                      "passed":  false
+                                                  }
+                                              ]
+                        },
+    "staleCacheRecovery":  {
+                               "passed":  true,
+                               "restart":  1,
+                               "evidence":  "docs/reports/zero-trust-localhost-verification.json and test-results/zero-trust-localhost/restart-1.stdout.log"
+                           },
+    "rebootSimulation":  {
+                             "passed":  true,
+                             "freeBefore":  true,
+                             "restart":  {
+                                             "index":  "reboot-simulation",
+                                             "startedAt":  "2026-06-03T05:38:27.160Z",
+                                             "finishedAt":  "2026-06-03T05:40:24.622Z",
+                                             "passed":  true,
+                                             "ready":  {
+                                                           "ready":  true,
+                                                           "stdout":  "\n\u003e enterprise-ai-workflow-copilot@0.1.0 platform:start:ui\n\u003e node scripts/platform-start.js --skip-infra --no-open\n\nValidating local platform environment...\nRunning bootstrap preflight...\nEnterprise platform bootstrap\nroot: C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\npackage manager: pnpm\nv24.16.0\r\n11.5.0\nhttps://registry.npmjs.org/\nundefined\nundefined\nbootstrap check complete\nStarting api-gateway...\n  logs: test-results\\runtime\\api-gateway.stdout.log, test-results\\runtime\\api-gateway.stderr.log\n[api-gateway] Local API gateway ready on http://0.0.0.0:8080 (browser URL: http://localhost:8080)\nRemoving stale frontend runtime cache: frontend\\apps\\enterprise-console\\.next\nStarting frontend...\n  logs: test-results\\runtime\\frontend.stdout.log, test-results\\runtime\\frontend.stderr.log\n[frontend] .                                        | [WARN] Unsupported engine: wanted: {\"node\":\"\u003e=20.12.0 \u003c23\"} (current: {\"node\":\"v24.16.0\",\"pnpm\":\"11.5.0\"})\n[frontend]    ▲ Next.js 15.5.18\n[frontend]    - Local:        http://localhost:3000\n   - Network:      http://0.0.0.0:3000\n[frontend] \n[frontend]  ✓ Starting...\n[frontend]  ✓ Ready in 7.2s\n[frontend]  ○ Compiling / ...\n[frontend]  ✓ Compiled / in 14.7s (832 modules)\nStartup validation report: docs\\reports\\startup-validation.json\nPASS frontend-localhost http://localhost:3000 200\nPASS frontend-ipv4 http://127.0.0.1:3000 200\nPASS api-localhost http://localhost:8080/health 200\nPASS api-ipv4 http://127.0.0.1:8080/health 200\n\nPlatform Ready\n\nFrontend:\n  http://localhost:3000\n  http://platform.local\n\nServices:\n  Grafana:    http://localhost:3001\n  Prometheus: http://localhost:9090\n  MinIO:      http://localhost:9001\n\nAPI Gateway:\n  http://localhost:8080\n\nLocal hostnames:\n  powershell -ExecutionPolicy Bypass -File infra/local/hosts.ps1\n  elevated: powershell -ExecutionPolicy Bypass -File infra/local/hosts.ps1 -Apply\n\nPress Ctrl+C to stop frontend and local API gateway.\nRuntime logs: test-results\\runtime\n[frontend]  GET / 200 in 824ms\n GET / 200 in 229ms\n GET / 200 in 233ms\n GET / 200 in 235ms\n GET / 200 in 245ms\n",
+                                                           "stderr":  "npm warn Unknown project config \"package-manager-strict\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"auto-install-peers\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"shared-workspace-lockfile\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"save-workspace-protocol\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"verify-store-integrity\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\nnpm warn Unknown project config \"confirm-modules-purge\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n(node:16732) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n[frontend] $ next dev --hostname 0.0.0.0\n",
+                                                           "elapsedMs":  106642
+                                                       },
+                                             "logs":  {
+                                                          "stdout":  "test-results\\zero-trust-localhost\\restart-reboot-simulation.stdout.log",
+                                                          "stderr":  "test-results\\zero-trust-localhost\\restart-reboot-simulation.stderr.log"
+                                                      },
+                                             "portStateBefore":  [
+
+                                                                 ],
+                                             "listenersAfterReady":  [
+                                                                         {
+                                                                             "LocalAddress":  "0.0.0.0",
+                                                                             "LocalPort":  8080,
+                                                                             "State":  2,
+                                                                             "OwningProcess":  10844,
+                                                                             "CreationTime":  "/Date(1780465115000)/"
+                                                                         },
+                                                                         {
+                                                                             "LocalAddress":  "0.0.0.0",
+                                                                             "LocalPort":  3000,
+                                                                             "State":  2,
+                                                                             "OwningProcess":  23400,
+                                                                             "CreationTime":  "/Date(1780465120000)/"
+                                                                         }
+                                                                     ],
+                                             "connectivity":  [
+                                                                  {
+                                                                      "name":  "frontend-localhost",
+                                                                      "url":  "http://localhost:3000",
+                                                                      "ok":  true,
+                                                                      "status":  200,
+                                                                      "elapsedMs":  173,
+                                                                      "expected":  200,
+                                                                      "passed":  true
+                                                                  },
+                                                                  {
+                                                                      "name":  "frontend-ipv4",
+                                                                      "url":  "http://127.0.0.1:3000",
+                                                                      "ok":  true,
+                                                                      "status":  200,
+                                                                      "elapsedMs":  154,
+                                                                      "expected":  200,
+                                                                      "passed":  true
+                                                                  },
+                                                                  {
+                                                                      "name":  "api-localhost",
+                                                                      "url":  "http://localhost:8080/health",
+                                                                      "ok":  true,
+                                                                      "status":  200,
+                                                                      "elapsedMs":  7,
+                                                                      "expected":  200,
+                                                                      "passed":  true
+                                                                  },
+                                                                  {
+                                                                      "name":  "api-ipv4",
+                                                                      "url":  "http://127.0.0.1:8080/health",
+                                                                      "ok":  true,
+                                                                      "status":  200,
+                                                                      "elapsedMs":  5,
+                                                                      "expected":  200,
+                                                                      "passed":  true
+                                                                  }
+                                                              ],
+                                             "browser":  {
+                                                             "passed":  true,
+                                                             "status":  200,
+                                                             "url":  "http://localhost:3000/",
+                                                             "title":  "Enterprise AI Workflow Copilot",
+                                                             "enterpriseTextVisible":  true
+                                                         },
+                                             "startupRace":  {
+                                                                 "passed":  true,
+                                                                 "details":  "Readiness was accepted only after HTTP checks and listeners were available."
+                                                             },
+                                             "staleCache":  {
+                                                                "injected":  true,
+                                                                "cleared":  true
+                                                            },
+                                             "childPid":  23532
+                                         }
+                         },
+    "remainingRisks":  [
+                           "Docker Desktop engine is installed but not reachable; Docker-backed infrastructure was not part of this native UI/API startup proof.",
+                           "Node v24.16.0 is outside the package engine range \u003e=20.12.0 \u003c23; startup currently works but dependency behavior may differ from the declared support window.",
+                           "The reboot check is a process-level simulation: all Node processes are killed, ports are verified free, stale cache is injected, and startup is rerun. It does not restart Windows itself."
+                       ],
+    "unresolvedIssues":  [
+                             "One or more required zero-trust checks failed."
+                         ],
+    "confidenceLevel":  60,
+    "evidenceFiles":  [
+                          "docs/reports/zero-trust-localhost-verification.json",
+                          "docs/ZERO_TRUST_LOCALHOST_VERIFICATION.md",
+                          "docs/reports/startup-validation.json",
+                          "test-results/zero-trust-localhost/restart-1.stdout.log",
+                          "test-results/zero-trust-localhost/restart-1.stderr.log",
+                          "test-results/zero-trust-localhost/restart-2.stdout.log",
+                          "test-results/zero-trust-localhost/restart-2.stderr.log",
+                          "test-results/zero-trust-localhost/restart-3.stdout.log",
+                          "test-results/zero-trust-localhost/restart-3.stderr.log",
+                          "test-results/zero-trust-localhost/restart-reboot-simulation.stdout.log",
+                          "test-results/zero-trust-localhost/restart-reboot-simulation.stderr.log",
+                          "test-results/.last-run.json",
+                          "test-results/platform-smoke-enterprise--3c26a-ders-the-operating-platform-chromium/error-context.md",
+                          "test-results/orchestration.api-api-gateway-health-endpoint-is-reachable-chromium/error-context.md"
+                      ]
+}

@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: Enterprise Platform
+    orgId: 1
+    folder: Enterprise AI Workflow Copilot
+    type: file
+    disableDeletion: false
+    updateIntervalSeconds: 30
+    options:
+      path: /etc/grafana/provisioning/dashboards

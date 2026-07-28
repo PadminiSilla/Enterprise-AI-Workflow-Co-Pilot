@@ -1,0 +1,35 @@
+{{- range $name, $svc := .Values.services }}
+{{- $ingress := default dict $svc.ingress }}
+{{- if and $svc.enabled $ingress.enabled }}
+{{- $componentName := printf "%s-%s" (include "enterprise-copilot.fullname" $) $name | trunc 63 | trimSuffix "-" }}
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: {{ printf "%s-ingress" $componentName | trunc 63 | trimSuffix "-" }}
+  labels:
+    {{- include "enterprise-copilot.labels" $ | nindent 4 }}
+  annotations:
+    {{- range $key, $value := $.Values.ingress.annotations }}
+      {{ $key }}: {{ $value | quote }}
+    {{- end }}
+spec:
+  tls:
+    {{- if $ingress.tlsSecret }}
+      - hosts:
+          - {{ $ingress.hostname }}
+        secretName: {{ $ingress.tlsSecret }}
+    {{- end }}
+  rules:
+    - host: {{ $ingress.hostname }}
+      http:
+        paths:
+          - path: {{ $ingress.path | default "/" }}
+            pathType: Prefix
+            backend:
+              service:
+                name: {{ $componentName }}
+                port:
+                  number: {{ $svc.port }}
+---
+{{- end }}
+{{- end }}

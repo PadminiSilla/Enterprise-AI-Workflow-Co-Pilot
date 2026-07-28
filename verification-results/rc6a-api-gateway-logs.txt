@@ -1,0 +1,8 @@
+﻿kubectl : Error from server (BadRequest): container "api-gateway" in pod 
+"enterprise-copilot-enterprise-copilot-api-gateway-5bb57c956wcfx" is waiting to start: CreateContainerConfigError
+At line:2 char:1
++ kubectl --insecure-skip-tls-verify=true logs -n enterprise-ai --all-c ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error from serv...inerConfigError:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

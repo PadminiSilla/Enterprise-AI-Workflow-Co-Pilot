@@ -1,0 +1,37 @@
+{
+  "name": "enterprise-console",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --ignore-pattern next-env.d.ts"
+  },
+  "dependencies": {
+    "@excalidraw/excalidraw": "catalog:",
+    "@tanstack/react-query": "catalog:",
+    "autoprefixer": "catalog:",
+    "clsx": "catalog:",
+    "d3": "catalog:",
+    "lucide-react": "catalog:",
+    "next": "catalog:",
+    "postcss": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "react-hot-toast": "catalog:",
+    "reactflow": "catalog:",
+    "recharts": "catalog:",
+    "tailwindcss": "catalog:",
+    "zustand": "catalog:"
+  },
+  "devDependencies": {
+    "@types/d3": "catalog:",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "eslint": "catalog:",
+    "eslint-config-next": "catalog:",
+    "typescript": "catalog:"
+  }
+}

@@ -1,0 +1,10 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+location = "eastus"
+resource_group_name = "enterprise-ai-rg"
+aks_cluster_name = "enterprise-ai-aks"
+acr_name = "enterpriseaicopilotacr"
+key_vault_name = "enterprise-ai-kv"
+node_count = 3
+node_min_count = 2
+node_max_count = 6
+node_vm_size = "Standard_D4s_v3"

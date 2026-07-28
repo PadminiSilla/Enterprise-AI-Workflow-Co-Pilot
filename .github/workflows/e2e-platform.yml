@@ -1,0 +1,58 @@
+name: E2E Platform Validation
+
+on:
+  pull_request:
+    branches: [main, master, staging]
+  push:
+    branches: [main, master, staging]
+  workflow_dispatch:
+
+jobs:
+  mock-platform-contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - name: Enable pnpm
+        run: corepack enable
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Prepare reports
+        run: mkdir -p tests/reports
+      - name: Run mock platform E2E contracts
+        run: pnpm run test:e2e:mock
+      - name: Run chaos recovery contracts
+        run: pnpm run test:chaos
+      - name: Run deployment smoke contracts
+        run: pnpm run test:deploy:smoke
+      - name: Upload E2E reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-platform-reports
+          path: tests/reports
+
+  compose-platform-contracts:
+    runs-on: ubuntu-latest
+    needs: mock-platform-contracts
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run Docker Compose E2E platform
+        run: docker compose -f infra/docker/docker-compose.e2e.yml up --abort-on-container-exit --exit-code-from e2e-runner
+      - name: Collect Compose logs
+        if: always()
+        run: |
+          mkdir -p tests/reports
+          docker compose -f infra/docker/docker-compose.e2e.yml logs --no-color > tests/reports/e2e-compose.log
+      - name: Tear down Compose
+        if: always()
+        run: docker compose -f infra/docker/docker-compose.e2e.yml down -v
+      - name: Upload Compose reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-compose-reports
+          path: tests/reports

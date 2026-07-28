@@ -1,0 +1,37 @@
+{
+  "id": "email-analysis-workflow",
+  "name": "Email Analysis Workflow",
+  "description": "Analyze an inbound email, summarize intent, research context, plan follow-up, and prepare safe actions.",
+  "entryAgent": "orchestrator-agent",
+  "steps": [
+    {
+      "id": "route_email",
+      "agent": "orchestrator-agent",
+      "instruction": "Classify email intent and select specialist agents."
+    },
+    {
+      "id": "summarize_email",
+      "agent": "summarizer-agent",
+      "instruction": "Summarize the email, sentiment, priority, decisions, and action items.",
+      "dependsOn": ["route_email"]
+    },
+    {
+      "id": "research_account_context",
+      "agent": "research-agent",
+      "instruction": "Retrieve related account, project, and prior communication context.",
+      "dependsOn": ["summarize_email"]
+    },
+    {
+      "id": "plan_response",
+      "agent": "planning-agent",
+      "instruction": "Create follow-up tasks, owners, deadlines, and approval gates.",
+      "dependsOn": ["research_account_context"]
+    },
+    {
+      "id": "prepare_execution",
+      "agent": "execution-agent",
+      "instruction": "Prepare draft response and safe workflow actions.",
+      "dependsOn": ["plan_response"]
+    }
+  ]
+}

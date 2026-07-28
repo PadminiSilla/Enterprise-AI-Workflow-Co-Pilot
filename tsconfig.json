@@ -1,0 +1,116 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./backend/agent-registry-service"
+    },
+    {
+      "path": "./backend/agents"
+    },
+    {
+      "path": "./backend/ai-memory-knowledge-graph-service"
+    },
+    {
+      "path": "./backend/analytics-service"
+    },
+    {
+      "path": "./backend/api-gateway"
+    },
+    {
+      "path": "./backend/auth-service"
+    },
+    {
+      "path": "./backend/authorization-service"
+    },
+    {
+      "path": "./backend/autonomous-planning-optimization-engine"
+    },
+    {
+      "path": "./backend/diagram-agent-service"
+    },
+    {
+      "path": "./backend/email-intelligence-service"
+    },
+    {
+      "path": "./backend/environment-service"
+    },
+    {
+      "path": "./backend/execution-agent"
+    },
+    {
+      "path": "./backend/integration-service"
+    },
+    {
+      "path": "./backend/meeting-intelligence-service"
+    },
+    {
+      "path": "./backend/orchestration-bff-service"
+    },
+    {
+      "path": "./backend/orchestration-engine"
+    },
+    {
+      "path": "./backend/orchestrator-agent"
+    },
+    {
+      "path": "./backend/planning-agent"
+    },
+    {
+      "path": "./backend/project-service"
+    },
+    {
+      "path": "./backend/rag-service"
+    },
+    {
+      "path": "./backend/realtime-collaboration-service"
+    },
+    {
+      "path": "./backend/research-agent"
+    },
+    {
+      "path": "./backend/shared"
+    },
+    {
+      "path": "./backend/summarizer-agent"
+    },
+    {
+      "path": "./backend/tenant-service"
+    },
+    {
+      "path": "./backend/universal-event-bus-service"
+    },
+    {
+      "path": "./backend/user-service"
+    },
+    {
+      "path": "./backend/workflow-compiler-service"
+    },
+    {
+      "path": "./backend/workflow-runtime-engine"
+    },
+    {
+      "path": "./backend/workflow-service"
+    },
+    {
+      "path": "./backend/workspace-service"
+    },
+    {
+      "path": "./frontend/apps/enterprise-console"
+    },
+    {
+      "path": "./frontend/libs/analytics-widgets"
+    },
+    {
+      "path": "./frontend/libs/auth"
+    },
+    {
+      "path": "./frontend/libs/services"
+    },
+    {
+      "path": "./frontend/libs/ui"
+    },
+    {
+      "path": "./frontend/libs/workflow-designer"
+    }
+  ]
+}

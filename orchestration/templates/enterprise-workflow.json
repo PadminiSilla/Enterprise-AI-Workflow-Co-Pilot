@@ -1,0 +1,59 @@
+{
+  "id": "enterprise-workflow-starter",
+  "version": "0.1.0",
+  "description": "Starter graph for tenant-aware enterprise workflow automation.",
+  "nodes": [
+    {
+      "id": "receive_goal",
+      "type": "input",
+      "description": "Capture the user's business goal from the enterprise console."
+    },
+    {
+      "id": "classify_intent",
+      "type": "agent",
+      "agent": "intent-router",
+      "description": "Classify the request and choose the workflow path."
+    },
+    {
+      "id": "retrieve_context",
+      "type": "tool",
+      "service": "rag-service",
+      "description": "Fetch tenant-scoped knowledge and project context."
+    },
+    {
+      "id": "plan_workflow",
+      "type": "agent",
+      "agent": "workflow-planner",
+      "description": "Create a step-by-step execution plan."
+    },
+    {
+      "id": "approval_gate",
+      "type": "decision",
+      "description": "Require human approval for sensitive actions."
+    },
+    {
+      "id": "execute_actions",
+      "type": "service",
+      "service": "workflow-service",
+      "description": "Run approved workflow actions."
+    },
+    {
+      "id": "record_outcome",
+      "type": "service",
+      "service": "analytics-service",
+      "description": "Persist run metrics and audit events."
+    }
+  ],
+  "edges": [
+    ["receive_goal", "classify_intent"],
+    ["classify_intent", "retrieve_context"],
+    ["retrieve_context", "plan_workflow"],
+    ["plan_workflow", "approval_gate"],
+    ["approval_gate", "execute_actions"],
+    ["execute_actions", "record_outcome"]
+  ],
+  "tenantControls": {
+    "requiredHeaders": ["authorization", "x-tenant-id"],
+    "auditEvents": ["agent_invoked", "approval_requested", "workflow_executed"]
+  }
+}

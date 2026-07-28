@@ -1,0 +1,37 @@
+npm verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+npm info using npm@11.13.0
+npm info using node@v24.16.0
+npm verbose title npm install
+npm verbose argv "install" "--legacy-peer-deps" "--loglevel" "verbose" "--dry-run"
+npm verbose logfile logs-max:10 dir:C:\Users\silla\AppData\Local\npm-cache\_logs\2026-05-25T18_17_30_895Z-
+npm verbose logfile C:\Users\silla\AppData\Local\npm-cache\_logs\2026-05-25T18_17_30_895Z-debug-0.log
+npm http fetch GET 200 https://registry.npmjs.org/fastify 310ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@fastify%2fjwt 785ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@fastify%2fhttp-proxy 708ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/zod 68ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/openai 315ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/express 136ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/ioredis 55ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/typescript 128ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/vitest 59ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@types%2fnode 140ms (cache revalidated)
+npm http fetch GET 200 https://registry.npmjs.org/@types%2fexpress 59ms (cache revalidated)
+npm verbose stack TypeError: Cannot read properties of null (reading 'name')
+npm verbose stack     at Node.matches (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\node.js:1177:14)
+npm verbose stack     at Link.matches (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\node.js:1183:41)
+npm verbose stack     at Link.canDedupe (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\node.js:1127:15)
+npm verbose stack     at PlaceDep.pruneDedupable (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\place-dep.js:426:14)
+npm verbose stack     at new PlaceDep (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\place-dep.js:278:14)
+npm verbose stack     at #buildDepStep (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:933:18)
+npm verbose stack     at async Arborist.buildIdealTree (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:170:7)
+npm verbose stack     at async Promise.all (index 1)
+npm verbose stack     at async Arborist.reify (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:111:5)
+npm verbose stack     at async Install.exec (C:\Program Files\nodejs\node_modules\npm\lib\commands\install.js:146:5)
+npm error Cannot read properties of null (reading 'name')
+npm verbose cwd c:\Users\silla\OneDrive\Documents\Enterprise AI Workflow Copilot
+npm verbose os Windows_NT 10.0.26200
+npm verbose node v24.16.0
+npm verbose npm  v11.13.0
+npm verbose exit 1
+npm verbose code 1
+npm error A complete log of this run can be found in: C:\Users\silla\AppData\Local\npm-cache\_logs\2026-05-25T18_17_30_895Z-debug-0.log

@@ -1,0 +1,11 @@
+export class PlanningError extends Error {
+  constructor(
+    message: string,
+    public readonly code: string,
+    public readonly statusCode = 400,
+    public readonly details?: unknown
+  ) {
+    super(message);
+    this.name = "PlanningError";
+  }
+}

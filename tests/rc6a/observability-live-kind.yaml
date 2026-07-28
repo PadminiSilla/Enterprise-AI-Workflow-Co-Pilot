@@ -1,0 +1,20 @@
+global:
+  environment: rc6a-kind
+  storageClass: standard
+prometheus:
+  storage: 1Gi
+  retention: 2h
+grafana:
+  ingress:
+    enabled: false
+otelCollector:
+  replicas: 1
+loki:
+  storage: 1Gi
+  retention: 2h
+tempo:
+  storage: 1Gi
+jaeger:
+  enabled: true
+alerts:
+  enabled: false

@@ -1,0 +1,720 @@
+{
+  "navigation": [
+    {
+      "status": "PASS",
+      "id": "N1",
+      "title": "Sidebar renders nav links",
+      "detail": "42 links",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "N2",
+      "title": "aria-current=page on active link",
+      "detail": "1 links",
+      "ev": ""
+    },
+    {
+      "status": "FAIL",
+      "id": "N3/runtime",
+      "title": "Click → \"Runtime\" FAILED",
+      "detail": "Landed: http://localhost:3000/dashboard",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\100-nav-runtime.png"
+    },
+    {
+      "status": "PASS",
+      "id": "N3/observability",
+      "title": "Click → \"Observability\" succeeds",
+      "detail": "URL: http://localhost:3000/observability",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\101-nav-observability.png"
+    },
+    {
+      "status": "FAIL",
+      "id": "N3/copilot",
+      "title": "Click → \"Copilot\" FAILED",
+      "detail": "Landed: http://localhost:3000/dashboard",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\102-nav-copilot.png"
+    },
+    {
+      "status": "PASS",
+      "id": "N3/marketplace",
+      "title": "Click → \"Marketplace\" succeeds",
+      "detail": "URL: http://localhost:3000/marketplace",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\103-nav-marketplace.png"
+    },
+    {
+      "status": "FAIL",
+      "id": "N3/billing",
+      "title": "Click → \"Billing\" FAILED",
+      "detail": "Landed: http://localhost:3000/dashboard",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\104-nav-billing.png"
+    },
+    {
+      "status": "PASS",
+      "id": "N3/workflows/studio",
+      "title": "Click → \"Workflow Studio\" succeeds",
+      "detail": "URL: http://localhost:3000/workflows/studio",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\105-nav-workflows-studio.png"
+    },
+    {
+      "status": "FAIL",
+      "id": "N3/settings",
+      "title": "Click → \"Settings\" FAILED",
+      "detail": "Landed: http://localhost:3000/dashboard",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\106-nav-settings.png"
+    },
+    {
+      "status": "PASS",
+      "id": "N3/workspace",
+      "title": "Click → \"Workspace\" succeeds",
+      "detail": "URL: http://localhost:3000/workspace",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\107-nav-workspace.png"
+    },
+    {
+      "status": "PASS",
+      "id": "N4",
+      "title": "Command Center opens (Ctrl+K)",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\108-nav-command-center.png"
+    },
+    {
+      "status": "PASS",
+      "id": "N5",
+      "title": "Browser Back works",
+      "detail": "http://localhost:3000/dashboard",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "N6",
+      "title": "Browser Forward works",
+      "detail": "http://localhost:3000/analytics",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "N7",
+      "title": "Topbar present",
+      "detail": "2 element(s)",
+      "ev": ""
+    }
+  ],
+  "uiux": [
+    {
+      "status": "PASS",
+      "id": "UX-ov/dashboard",
+      "title": "No overflow at /dashboard",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\109-uiux-dashboard.png"
+    },
+    {
+      "status": "FAIL",
+      "id": "UX-undef/dashboard",
+      "title": "Raw \"undefined\" text found",
+      "detail": "Enterprise AIOperating PlatformHomeRuntimeObservabilityCopilotMarketplaceWorkspaceBillingExecutive DemoGolden Path DemoWorkspace ProjectsWorkspace TeamsWorkspace SettingsWorkspace AuditWorkflow Studio",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-h/dashboard",
+      "title": "Main content height OK on /dashboard",
+      "detail": "1386px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-ov/runtime",
+      "title": "No overflow at /runtime",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\110-uiux-runtime.png"
+    },
+    {
+      "status": "FAIL",
+      "id": "UX-undef/runtime",
+      "title": "Raw \"undefined\" text found",
+      "detail": "Enterprise AIOperating PlatformHomeRuntimeObservabilityCopilotMarketplaceWorkspaceBillingExecutive DemoGolden Path DemoWorkspace ProjectsWorkspace TeamsWorkspace SettingsWorkspace AuditWorkflow Studio",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-h/runtime",
+      "title": "Main content height OK on /runtime",
+      "detail": "2442px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-ov/observability",
+      "title": "No overflow at /observability",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\111-uiux-observability.png"
+    },
+    {
+      "status": "FAIL",
+      "id": "UX-undef/observability",
+      "title": "Raw \"undefined\" text found",
+      "detail": "Enterprise AIOperating PlatformHomeRuntimeObservabilityCopilotMarketplaceWorkspaceBillingExecutive DemoGolden Path DemoWorkspace ProjectsWorkspace TeamsWorkspace SettingsWorkspace AuditWorkflow Studio",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-h/observability",
+      "title": "Main content height OK on /observability",
+      "detail": "765px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-ov/copilot",
+      "title": "No overflow at /copilot",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\112-uiux-copilot.png"
+    },
+    {
+      "status": "FAIL",
+      "id": "UX-undef/copilot",
+      "title": "Raw \"undefined\" text found",
+      "detail": "Enterprise AIOperating PlatformHomeRuntimeObservabilityCopilotMarketplaceWorkspaceBillingExecutive DemoGolden Path DemoWorkspace ProjectsWorkspace TeamsWorkspace SettingsWorkspace AuditWorkflow Studio",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-h/copilot",
+      "title": "Main content height OK on /copilot",
+      "detail": "2608px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-ov/marketplace",
+      "title": "No overflow at /marketplace",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\113-uiux-marketplace.png"
+    },
+    {
+      "status": "FAIL",
+      "id": "UX-undef/marketplace",
+      "title": "Raw \"undefined\" text found",
+      "detail": "Enterprise AIOperating PlatformHomeRuntimeObservabilityCopilotMarketplaceWorkspaceBillingExecutive DemoGolden Path DemoWorkspace ProjectsWorkspace TeamsWorkspace SettingsWorkspace AuditWorkflow Studio",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-h/marketplace",
+      "title": "Main content height OK on /marketplace",
+      "detail": "2082px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-ov/billing",
+      "title": "No overflow at /billing",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\114-uiux-billing.png"
+    },
+    {
+      "status": "FAIL",
+      "id": "UX-undef/billing",
+      "title": "Raw \"undefined\" text found",
+      "detail": "Enterprise AIOperating PlatformHomeRuntimeObservabilityCopilotMarketplaceWorkspaceBillingExecutive DemoGolden Path DemoWorkspace ProjectsWorkspace TeamsWorkspace SettingsWorkspace AuditWorkflow Studio",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-h/billing",
+      "title": "Main content height OK on /billing",
+      "detail": "1084px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-ov/workflows/studio",
+      "title": "No overflow at /workflows/studio",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\115-uiux-workflows-studio.png"
+    },
+    {
+      "status": "FAIL",
+      "id": "UX-undef/workflows/studio",
+      "title": "Raw \"undefined\" text found",
+      "detail": "Enterprise AIOperating PlatformHomeRuntimeObservabilityCopilotMarketplaceWorkspaceBillingExecutive DemoGolden Path DemoWorkspace ProjectsWorkspace TeamsWorkspace SettingsWorkspace AuditWorkflow Studio",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-h/workflows/studio",
+      "title": "Main content height OK on /workflows/studio",
+      "detail": "712px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-ov/settings",
+      "title": "No overflow at /settings",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\116-uiux-settings.png"
+    },
+    {
+      "status": "FAIL",
+      "id": "UX-undef/settings",
+      "title": "Raw \"undefined\" text found",
+      "detail": "Enterprise AIOperating PlatformHomeRuntimeObservabilityCopilotMarketplaceWorkspaceBillingExecutive DemoGolden Path DemoWorkspace ProjectsWorkspace TeamsWorkspace SettingsWorkspace AuditWorkflow Studio",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-h/settings",
+      "title": "Main content height OK on /settings",
+      "detail": "712px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-ov/analytics",
+      "title": "No overflow at /analytics",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\117-uiux-analytics.png"
+    },
+    {
+      "status": "FAIL",
+      "id": "UX-undef/analytics",
+      "title": "Raw \"undefined\" text found",
+      "detail": "Enterprise AIOperating PlatformHomeRuntimeObservabilityCopilotMarketplaceWorkspaceBillingExecutive DemoGolden Path DemoWorkspace ProjectsWorkspace TeamsWorkspace SettingsWorkspace AuditWorkflow Studio",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-h/analytics",
+      "title": "Main content height OK on /analytics",
+      "detail": "712px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-dark",
+      "title": "Dark mode background",
+      "detail": "rgb(10, 10, 10)",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-font",
+      "title": "Brand font applied",
+      "detail": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "UX-sw",
+      "title": "Sidebar width OK",
+      "detail": "280px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "P1",
+      "title": "Initial load: 2266ms",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "P2",
+      "title": "Avg transition: 1546ms",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "P2a",
+      "title": "Max transition: 2221ms",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "P3",
+      "title": "DOM interactive: 1117ms",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "P4",
+      "title": "JS heap: 190MB",
+      "detail": "",
+      "ev": ""
+    }
+  ],
+  "accessibility": [
+    {
+      "status": "PASS",
+      "id": "A1",
+      "title": "All images have alt",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "A2",
+      "title": "All buttons labelled",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "WARN",
+      "id": "A3",
+      "title": "H1 count: 2",
+      "detail": "Expected 1, got 2",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "A4",
+      "title": "Tab key moves focus",
+      "detail": "A: rgb(103, 232, 249) solid 2px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "A5",
+      "title": "Login inputs are labelled",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "A6",
+      "title": "aria-current=page on active nav",
+      "detail": "1",
+      "ev": ""
+    },
+    {
+      "status": "WARN",
+      "id": "A7",
+      "title": "No skip-to-main link",
+      "detail": "WCAG 2.4.1",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "A8",
+      "title": "Text ≠ background color",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "A9",
+      "title": "nav/[role=navigation] present",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "A10",
+      "title": "main/[role=main] present",
+      "detail": "",
+      "ev": ""
+    }
+  ],
+  "performance": {
+    "initialLoadMs": 2266,
+    "avgTransitionMs": 1546,
+    "maxTransitionMs": 2221,
+    "vitals": {
+      "domInteractive": 1117,
+      "domComplete": 1939,
+      "jsKB": 2340,
+      "cssKB": 0,
+      "resourceCount": 10
+    },
+    "memory": {
+      "usedMB": 190,
+      "totalMB": 257
+    }
+  },
+  "security": [
+    {
+      "status": "WARN",
+      "id": "SEC1",
+      "title": "/api/v1/users/me returns 200 without auth header",
+      "detail": "VERIFIED RISK: Mock gateway auto-authenticates all requests. Production must require Authorization header.",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "SEC2",
+      "title": "No raw tokens in localStorage",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "WARN",
+      "id": "SEC3",
+      "title": "XSS test skipped – no prompt input found",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "SEC4",
+      "title": "Billing visible for Platform Administrator role",
+      "detail": "1 link(s)",
+      "ev": ""
+    },
+    {
+      "status": "WARN",
+      "id": "SEC5",
+      "title": "No Content-Security-Policy header",
+      "detail": "Add for production hardening",
+      "ev": ""
+    },
+    {
+      "status": "WARN",
+      "id": "SEC5a",
+      "title": "No X-Content-Type-Options",
+      "detail": "Add nosniff",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "SEC6",
+      "title": "No open redirect",
+      "detail": "URL: http://localhost:3000/dashboard",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "SEC7",
+      "title": ".env not accessible (HTTP 404)",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "WARN",
+      "id": "SEC8",
+      "title": "/billing accessible without token",
+      "detail": "Mock gateway re-authenticates any request. Implement real session guard for production. URL: http://localhost:3000/billing",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "SEC9",
+      "title": "No SQL error on injection string",
+      "detail": "",
+      "ev": ""
+    }
+  ],
+  "responsive": [
+    {
+      "status": "WARN",
+      "id": "VP320",
+      "title": "Overflow at 320px",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\119-resp-mobile-320.png"
+    },
+    {
+      "status": "PASS",
+      "id": "VP320-main",
+      "title": "Main visible at 320px",
+      "detail": "572px",
+      "ev": ""
+    },
+    {
+      "status": "WARN",
+      "id": "VP320-sb",
+      "title": "Sidebar still showing at 320px",
+      "detail": "572px – may overlap content",
+      "ev": ""
+    },
+    {
+      "status": "WARN",
+      "id": "VP375",
+      "title": "Overflow at 375px",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\120-resp-mobile-375.png"
+    },
+    {
+      "status": "PASS",
+      "id": "VP375-main",
+      "title": "Main visible at 375px",
+      "detail": "572px",
+      "ev": ""
+    },
+    {
+      "status": "WARN",
+      "id": "VP375-sb",
+      "title": "Sidebar still showing at 375px",
+      "detail": "572px – may overlap content",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "VP768",
+      "title": "No overflow at 768px",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\121-resp-tablet-768.png"
+    },
+    {
+      "status": "PASS",
+      "id": "VP768-main",
+      "title": "Main visible at 768px",
+      "detail": "768px",
+      "ev": ""
+    },
+    {
+      "status": "WARN",
+      "id": "VP768-sb",
+      "title": "Sidebar still showing at 768px",
+      "detail": "768px – may overlap content",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "VP1024",
+      "title": "No overflow at 1024px",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\122-resp-laptop-1024.png"
+    },
+    {
+      "status": "PASS",
+      "id": "VP1024-main",
+      "title": "Main visible at 1024px",
+      "detail": "1024px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "VP1440",
+      "title": "No overflow at 1440px",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\123-resp-desktop-1440.png"
+    },
+    {
+      "status": "PASS",
+      "id": "VP1440-main",
+      "title": "Main visible at 1440px",
+      "detail": "1160px",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "VP1920",
+      "title": "No overflow at 1920px",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\124-resp-ultrawide-1920.png"
+    },
+    {
+      "status": "PASS",
+      "id": "VP1920-main",
+      "title": "Main visible at 1920px",
+      "detail": "1640px",
+      "ev": ""
+    }
+  ],
+  "regression": [
+    {
+      "status": "PASS",
+      "id": "REG1",
+      "title": "No duplicate app-shell",
+      "detail": "1",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "REG2",
+      "title": "Single sidebar",
+      "detail": "1",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "REG3",
+      "title": "Dashboard renders correct component",
+      "detail": "",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "REG4",
+      "title": "Workflow Studio not blank",
+      "detail": "17295 chars",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "REG5",
+      "title": "Settings nav click works",
+      "detail": "http://localhost:3000/settings",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "REG6",
+      "title": "All critical routes in sidebar",
+      "detail": "/dashboard, /runtime, /observability, /copilot, /marketplace, /workspace, /billing, /demo/executive, /demo/golden-path, /workspace/projects, /workspace/teams, /workspace/settings, /workspace/audit, /workflows/studio, /agents, /event-bus, /collaboration, /memory-graph, /kubernetes, /deployments, /workflows/builder, /copilot/workflows, /copilot/debug, /copilot/memory, /copilot/agents, /copilot/recommendations, /memory, /marketplace/workflows, /marketplace/agents, /marketplace/publish, /marketplace/my-assets, /governance, /approvals, /analytics, /analytics/runtime, /executions, /events, /traces, /integrations, /agents/live, /settings",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "REG7",
+      "title": "All role-gated route transitions work",
+      "detail": "Tested: /runtime, /observability, /copilot, /billing, /marketplace",
+      "ev": ""
+    }
+  ],
+  "e2e": [
+    {
+      "status": "PASS",
+      "id": "J1",
+      "title": "Journey 1 complete: Login→Dashboard→Studio→Runtime→Analytics",
+      "detail": "login=true, dash=true, studio=true, runtime=true, analytics=true",
+      "ev": ""
+    },
+    {
+      "status": "PASS",
+      "id": "J2",
+      "title": "Journey 2: Command Center search works",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\130-e2e-j2-cmdcenter.png"
+    },
+    {
+      "status": "PASS",
+      "id": "J3",
+      "title": "Journey 3: Marketplace shows items",
+      "detail": "89",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\131-e2e-j3-marketplace.png"
+    },
+    {
+      "status": "PASS",
+      "id": "J4",
+      "title": "Journey 4: Workspace navigation complete",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\132-e2e-j4-workspace-audit.png"
+    },
+    {
+      "status": "PASS",
+      "id": "J5",
+      "title": "Journey 5: Billing page loads",
+      "detail": "",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\133-e2e-j5-billing.png"
+    }
+  ],
+  "browserCompat": [
+    {
+      "status": "PASS",
+      "id": "BC-chromium",
+      "title": "chromium: Dashboard renders",
+      "detail": "16298 chars",
+      "ev": "C:\\Users\\silla\\OneDrive\\Documents\\Enterprise AI Workflow Copilot\\qa-results\\screenshots\\134-compat-chromium.png"
+    },
+    {
+      "status": "WARN",
+      "id": "BC-firefox",
+      "title": "firefox: test failed",
+      "detail": "browserType.launch: Executable doesn't exist at C:\\Users\\silla\\AppData\\Local\\ms-playwright\\firefox-1522\\firefox\\firefox.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
+      "ev": ""
+    }
+  ]
+}

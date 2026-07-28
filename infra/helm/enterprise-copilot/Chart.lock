@@ -1,0 +1,6 @@
+dependencies:
+- name: observability
+  repository: file://../observability
+  version: 0.1.0
+digest: sha256:e0e4fa6e3c72d878441b728cae577a48b36fcd238228ba05bdf2b103052238d6
+generated: "2026-05-31T17:48:04.1915159+05:30"

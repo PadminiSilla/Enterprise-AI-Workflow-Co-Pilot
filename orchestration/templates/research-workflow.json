@@ -1,0 +1,9 @@
+{
+  "id": "research-basic",
+  "name": "Autonomous research workflow",
+  "steps": [
+    { "id": "plan", "agent": "planning-agent", "action": "create_research_plan" },
+    { "id": "research", "agent": "research-agent", "action": "perform_research" },
+    { "id": "summarize", "agent": "summarizer-agent", "action": "summarize_findings" }
+  ]
+}

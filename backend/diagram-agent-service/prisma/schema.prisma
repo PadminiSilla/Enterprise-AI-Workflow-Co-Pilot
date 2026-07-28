@@ -1,0 +1,49 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Diagram {
+  id              String                  @id @default(uuid())
+  title           String
+  prompt          String
+  diagramType     String
+  projectId       String?                
+  tenantId        String?                
+  metadata        Json?
+  scene           Json
+  createdAt       DateTime               @default(now())
+  updatedAt       DateTime               @updatedAt
+  versions        DiagramVersion[]
+  promptHistories DiagramPromptHistory[]
+
+  @@index([projectId])
+  @@index([diagramType])
+  @@index([tenantId])
+}
+
+model DiagramVersion {
+  id            String   @id @default(uuid())
+  diagram       Diagram  @relation(fields: [diagramId], references: [id])
+  diagramId     String
+  versionNumber Int
+  scene         Json
+  note          String?
+  createdAt     DateTime @default(now())
+
+  @@index([diagramId])
+}
+
+model DiagramPromptHistory {
+  id        String   @id @default(uuid())
+  diagram   Diagram  @relation(fields: [diagramId], references: [id])
+  diagramId String
+  prompt    String
+  createdAt DateTime @default(now())
+
+  @@index([diagramId])
+}

@@ -1,0 +1,40 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("USER_DATABASE_URL")
+}
+
+model UserProfile {
+  id          String   @id
+  tenantId    String
+  email       String
+  displayName String?
+  title       String?
+  department  String?
+  avatarUrl   String?
+  locale      String   @default("en-US")
+  timezone    String   @default("UTC")
+  metadata    Json?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@unique([tenantId, email])
+  @@index([tenantId])
+}
+
+model UserAuditEvent {
+  id        String   @id @default(cuid())
+  tenantId  String
+  actorId   String?
+  targetId  String?
+  action    String
+  metadata  Json?
+  createdAt DateTime @default(now())
+
+  @@index([tenantId])
+  @@index([actorId])
+  @@index([targetId])
+}

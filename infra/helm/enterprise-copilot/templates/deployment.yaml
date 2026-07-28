@@ -1,0 +1,162 @@
+{{- range $name, $svc := .Values.services }}
+{{- if $svc.enabled }}
+{{- $secrets := default dict $svc.secrets }}
+{{- $componentName := printf "%s-%s" (include "enterprise-copilot.fullname" $) $name | trunc 63 | trimSuffix "-" }}
+{{- $runAsNonRoot := true }}
+{{- $runAsUser := 1000 }}
+{{- $runAsGroup := 1000 }}
+{{- if and $.Values.global.security (hasKey $.Values.global.security "runAsNonRoot") }}
+{{- $runAsNonRoot = $.Values.global.security.runAsNonRoot }}
+{{- end }}
+{{- if and $.Values.global.security (hasKey $.Values.global.security "runAsUser") }}
+{{- $runAsUser = $.Values.global.security.runAsUser }}
+{{- end }}
+{{- if and $.Values.global.security (hasKey $.Values.global.security "runAsGroup") }}
+{{- $runAsGroup = $.Values.global.security.runAsGroup }}
+{{- end }}
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ $componentName }}
+  labels:
+    {{- include "enterprise-copilot.labels" $ | nindent 4 }}
+    app.kubernetes.io/component: {{ $name }}
+spec:
+  replicas: {{ $svc.replicas | default 1 }}
+  selector:
+    matchLabels:
+      app: {{ $componentName }}
+  template:
+    metadata:
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/path: "/metrics"
+        prometheus.io/port: "{{ $svc.containerPort }}"
+      labels:
+        app: {{ $componentName }}
+        app.kubernetes.io/component: {{ $name }}
+        {{- include "enterprise-copilot.labels" $ | nindent 8 }}
+    spec:
+      terminationGracePeriodSeconds: {{ $.Values.global.resilience.terminationGracePeriodSeconds | default 45 }}
+      securityContext:
+        runAsUser: {{ $runAsUser }}
+        runAsGroup: {{ $runAsGroup }}
+        runAsNonRoot: {{ $runAsNonRoot }}
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: {{ $name }}
+          image: "{{ $.Values.global.image.repository }}/{{ $name }}:{{ $.Values.global.image.tag }}"
+          imagePullPolicy: {{ $.Values.global.image.pullPolicy }}
+          ports:
+            - name: http
+              containerPort: {{ $svc.containerPort }}
+          env:
+            - name: ENVIRONMENT
+              value: "{{ $.Values.global.environment }}"
+            - name: APP_NAME
+              value: "{{ $name }}"
+            - name: OTEL_EXPORTER_OTLP_ENDPOINT
+              value: "{{ $.Values.global.otel.collectorEndpoint }}"
+            - name: OTEL_SERVICE_NAME
+              value: "{{ $name }}"
+            - name: OTEL_RESOURCE_ATTRIBUTES
+              value: "deployment.environment={{ $.Values.global.environment }},service.namespace=enterprise-ai"
+            - name: OTEL_TRACES_SAMPLER
+              value: "traceidratio"
+            - name: OTEL_TRACES_SAMPLER_ARG
+              value: "{{ $.Values.global.tracing.samplerRatio | default "0.15" }}"
+            {{- range $key, $value := $svc.env }}
+            {{- if ne $key "APP_NAME" }}
+            - name: {{ $key }}
+              value: "{{ $value }}"
+            {{- end }}
+            {{- end }}
+            {{- if $.Values.global.keyVault.enabled }}
+            - name: KEY_VAULT_ENABLED
+              value: "true"
+            {{- end }}
+          {{- if $secrets.existingSecretName }}
+          envFrom:
+            - secretRef:
+                name: {{ $secrets.existingSecretName }}
+          {{- else if $.Values.global.keyVault.existingSecretName }}
+          envFrom:
+            - secretRef:
+                name: {{ $.Values.global.keyVault.existingSecretName }}
+          {{- end }}
+          resources:
+            requests:
+              cpu: {{ default "200m" $svc.resources.requests.cpu }}
+              memory: {{ default "256Mi" $svc.resources.requests.memory }}
+            limits:
+              cpu: {{ default "500m" $svc.resources.limits.cpu }}
+              memory: {{ default "512Mi" $svc.resources.limits.memory }}
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: http
+            initialDelaySeconds: 15
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 30
+            periodSeconds: 15
+          startupProbe:
+            httpGet:
+              path: /health
+              port: http
+            failureThreshold: 30
+            periodSeconds: 5
+          securityContext:
+            runAsUser: {{ $runAsUser }}
+            runAsGroup: {{ $runAsGroup }}
+            runAsNonRoot: {{ $runAsNonRoot }}
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+                - ALL
+            readOnlyRootFilesystem: true
+      {{- if $.Values.global.resilience.topologySpread }}
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels:
+              app: {{ $componentName }}
+      {{- end }}
+---
+{{- if and $svc.autoscaling $svc.autoscaling.enabled }}
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: {{ $componentName }}
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: {{ $componentName }}
+  minReplicas: {{ $svc.autoscaling.minReplicas }}
+  maxReplicas: {{ $svc.autoscaling.maxReplicas }}
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: {{ $svc.autoscaling.targetCPUUtilizationPercentage }}
+    {{- if $svc.autoscaling.targetMemoryUtilizationPercentage }}
+    - type: Resource
+      resource:
+        name: memory
+        target:
+          type: Utilization
+          averageUtilization: {{ $svc.autoscaling.targetMemoryUtilizationPercentage }}
+    {{- end }}
+---
+{{- end }}
+{{- end }}
+{{- end }}

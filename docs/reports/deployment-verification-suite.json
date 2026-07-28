@@ -1,0 +1,153 @@
+{
+  "generatedAt": "2026-06-03T17:42:38.088Z",
+  "mode": {
+    "startStack": false,
+    "preview": false
+  },
+  "status": "failed",
+  "checks": [
+    {
+      "id": "docker-version",
+      "name": "Docker available",
+      "command": "docker.exe --version",
+      "required": true,
+      "ok": true,
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 872,
+      "outputTail": "Docker version 29.4.3, build 055a478"
+    },
+    {
+      "id": "docker-compose-version",
+      "name": "Docker compose available",
+      "command": "docker.exe compose version",
+      "required": true,
+      "ok": true,
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 1499,
+      "outputTail": "Docker Compose version v5.1.3"
+    },
+    {
+      "id": "helm-version",
+      "name": "Helm available",
+      "command": "helm.exe version --short",
+      "required": true,
+      "ok": true,
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 760,
+      "outputTail": "v4.2.0+g0646808"
+    },
+    {
+      "id": "kubectl-context",
+      "name": "Kubernetes context available",
+      "command": "kubectl.exe config current-context",
+      "required": true,
+      "ok": false,
+      "status": "failed",
+      "exitCode": 1,
+      "durationMs": 685,
+      "outputTail": "error: current-context is not set"
+    },
+    {
+      "id": "compose-config:infra/docker/docker-compose.yml",
+      "name": "Compose config: infra/docker/docker-compose.yml",
+      "command": "docker.exe compose -f infra/docker/docker-compose.yml config --quiet",
+      "required": true,
+      "ok": true,
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 884,
+      "outputTail": ""
+    },
+    {
+      "id": "compose-config:infra/docker/docker-compose.frontend.yml",
+      "name": "Compose config: infra/docker/docker-compose.frontend.yml",
+      "command": "docker.exe compose -f infra/docker/docker-compose.frontend.yml config --quiet",
+      "required": true,
+      "ok": true,
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 957,
+      "outputTail": "time=\"2026-06-03T23:12:31+05:30\" level=warning msg=\"C:\\\\Users\\\\silla\\\\OneDrive\\\\Documents\\\\Enterprise AI Workflow Copilot\\\\infra\\\\docker\\\\docker-compose.frontend.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion\""
+    },
+    {
+      "id": "compose-config:infra/docker/docker-compose.e2e.yml",
+      "name": "Compose config: infra/docker/docker-compose.e2e.yml",
+      "command": "docker.exe compose -f infra/docker/docker-compose.e2e.yml config --quiet",
+      "required": true,
+      "ok": true,
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 999,
+      "outputTail": "time=\"2026-06-03T23:12:32+05:30\" level=warning msg=\"C:\\\\Users\\\\silla\\\\OneDrive\\\\Documents\\\\Enterprise AI Workflow Copilot\\\\infra\\\\docker\\\\docker-compose.e2e.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion\""
+    },
+    {
+      "id": "helm-dependency-build:infra/helm/enterprise-copilot",
+      "name": "Helm dependency build: infra/helm/enterprise-copilot",
+      "command": "helm.exe dependency build infra/helm/enterprise-copilot",
+      "required": true,
+      "ok": true,
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 508,
+      "outputTail": "Saving 1 charts\nDeleting outdated charts"
+    },
+    {
+      "id": "helm-lint:infra/helm/enterprise-copilot",
+      "name": "Helm lint: infra/helm/enterprise-copilot",
+      "command": "helm.exe lint infra/helm/enterprise-copilot",
+      "required": true,
+      "ok": true,
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 2032,
+      "outputTail": "==> Linting infra/helm/enterprise-copilot\n[INFO] Chart.yaml: icon is recommended\n[WARNING] templates/service.yaml: object name does not conform to Kubernetes naming requirements: \"test-release-enterprise-copilot-ai-memory-knowledge-graph-service\": metadata.name: Invalid value: \"test-release-enterprise-copilot-ai-memory-knowledge-graph-service\": must be no more than 63 characters\n[WARNING] templates/service.yaml: object name does not conform to Kubernetes naming requirements: \"test-release-enterprise-copilot-autonomous-planning-optimization-engine\": metadata.name: Invalid value: \"test-release-enterprise-copilot-autonomous-planning-optimization-engine\": must be no more than 63 characters\n\n1 chart(s) linted, 0 chart(s) failed"
+    },
+    {
+      "id": "helm-template:infra/helm/enterprise-copilot",
+      "name": "Helm template: infra/helm/enterprise-copilot",
+      "command": "helm.exe template rc1-validation infra/helm/enterprise-copilot",
+      "required": true,
+      "ok": true,
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 1036,
+      "outputTail": "itor\nmetadata:\n  name: rc1-validation-enterprise-copilot-project-service\n  labels:\n    release: prometheus\nspec:\n  selector:\n    matchLabels:\n      app.kubernetes.io/component: project-service\n  endpoints:\n    - port: http\n      path: /metrics\n      interval: 30s\n---\n# Source: enterprise-copilot/templates/platform-controls.yaml\napiVersion: monitoring.coreos.com/v1\nkind: ServiceMonitor\nmetadata:\n  name: rc1-validation-enterprise-copilot-rag-service\n  labels:\n    release: prometheus\nspec:\n  selector:\n    matchLabels:\n      app.kubernetes.io/component: rag-service\n  endpoints:\n    - port: http\n      path: /metrics\n      interval: 30s\n---\n# Source: enterprise-copilot/templates/platform-controls.yaml\napiVersion: monitoring.coreos.com/v1\nkind: ServiceMonitor\nmetadata:\n  name: rc1-validation-enterprise-copilot-realtime-collaboration-service\n  labels:\n    release: prometheus\nspec:\n  selector:\n    matchLabels:\n      app.kubernetes.io/component: realtime-collaboration-service\n  endpoints:\n    - port: http\n      path: /metrics\n      interval: 30s\n---\n# Source: enterprise-copilot/templates/platform-controls.yaml\napiVersion: monitoring.coreos.com/v1\nkind: ServiceMonitor\nmetadata:\n  name: rc1-validation-enterprise-copilot-tenant-service\n  labels:\n    release: prometheus\nspec:\n  selector:\n    matchLabels:\n      app.kubernetes.io/component: tenant-service\n  endpoints:\n    - port: http\n      path: /metrics\n      interval: 30s\n---\n# Source: enterprise-copilot/templates/platform-controls.yaml\napiVersion: monitoring.coreos.com/v1\nkind: ServiceMonitor\nmetadata:\n  name: rc1-validation-enterprise-copilot-universal-event-bus-service\n  labels:\n    release: prometheus\nspec:\n  selector:\n    matchLabels:\n      app.kubernetes.io/component: universal-event-bus-service\n  endpoints:\n    - port: http\n      path: /metrics\n      interval: 30s\n---\n# Source: enterprise-copilot/templates/platform-controls.yaml\napiVersion: monitoring.coreos.com/v1\nkind: ServiceMonitor\nmetadata:\n  name: rc1-validation-enterprise-copilot-user-service\n  labels:\n    release: prometheus\nspec:\n  selector:\n    matchLabels:\n      app.kubernetes.io/component: user-service\n  endpoints:\n    - port: http\n      path: /metrics\n      interval: 30s\n---\n# Source: enterprise-copilot/templates/platform-controls.yaml\napiVersion: monitoring.coreos.com/v1\nkind: ServiceMonitor\nmetadata:\n  name: rc1-validation-enterprise-copilot-workflow-runtime-engine\n  labels:\n    release: prometheus\nspec:\n  selector:\n    matchLabels:\n      app.kubernetes.io/component: workflow-runtime-engine\n  endpoints:\n    - port: http\n      path: /metrics\n      interval: 30s\n---\n# Source: enterprise-copilot/templates/platform-controls.yaml\napiVersion: monitoring.coreos.com/v1\nkind: ServiceMonitor\nmetadata:\n  name: rc1-validation-enterprise-copilot-workflow-service\n  labels:\n    release: prometheus\nspec:\n  selector:\n    matchLabels:\n      app.kubernetes.io/component: workflow-service\n  endpoints:\n    - port: http\n      path: /metrics\n      interval: 30s"
+    },
+    {
+      "id": "helm-dependency-build:infra/helm/observability",
+      "name": "Helm dependency build: infra/helm/observability",
+      "command": "helm.exe dependency build infra/helm/observability",
+      "required": true,
+      "ok": true,
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 510,
+      "outputTail": ""
+    },
+    {
+      "id": "helm-lint:infra/helm/observability",
+      "name": "Helm lint: infra/helm/observability",
+      "command": "helm.exe lint infra/helm/observability",
+      "required": true,
+      "ok": true,
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 760,
+      "outputTail": "==> Linting infra/helm/observability\n[INFO] Chart.yaml: icon is recommended\n\n1 chart(s) linted, 0 chart(s) failed"
+    },
+    {
+      "id": "helm-template:infra/helm/observability",
+      "name": "Helm template: infra/helm/observability",
+      "command": "helm.exe template rc1-validation infra/helm/observability",
+      "required": true,
+      "ok": true,
+      "status": "passed",
+      "exitCode": 0,
+      "durationMs": 595,
+      "outputTail": "apps/v1\nkind: StatefulSet\nmetadata:\n  name: tempo\nspec:\n  serviceName: tempo\n  replicas: 1\n  selector:\n    matchLabels:\n      app: tempo\n  template:\n    metadata:\n      labels:\n        app: tempo\n    spec:\n      containers:\n        - name: tempo\n          image: grafana/tempo:2.4.1\n          args: [\"-config.file=/etc/tempo.yaml\"]\n          ports:\n            - containerPort: 3200\n              name: http\n            - containerPort: 4317\n              name: otlp-grpc\n          volumeMounts:\n            - name: config\n              mountPath: /etc/tempo.yaml\n              subPath: tempo.yaml\n            - name: data\n              mountPath: /var/tempo\n      volumes:\n        - name: config\n          configMap:\n            name: tempo-config\n  volumeClaimTemplates:\n    - metadata:\n        name: data\n      spec:\n        accessModes: [\"ReadWriteOnce\"]\n        storageClassName: managed-csi\n        resources:\n          requests:\n            storage: 50Gi\n---\n# Source: observability/templates/prometheus.yaml\napiVersion: apps/v1\nkind: StatefulSet\nmetadata:\n  name: prometheus\nspec:\n  serviceName: prometheus\n  replicas: 1\n  selector:\n    matchLabels:\n      app: prometheus\n  template:\n    metadata:\n      labels:\n        app: prometheus\n    spec:\n      containers:\n        - name: prometheus\n          image: prom/prometheus:v2.52.0\n          args:\n            - --config.file=/etc/prometheus/prometheus.yml\n            - --storage.tsdb.retention.time=30d\n            - --web.enable-remote-write-receiver\n          ports:\n            - containerPort: 9090\n              name: http\n          volumeMounts:\n            - name: config\n              mountPath: /etc/prometheus\n            - name: rules\n              mountPath: /etc/prometheus/rules\n            - name: data\n              mountPath: /prometheus\n      volumes:\n        - name: config\n          configMap:\n            name: prometheus-config\n            items:\n              - key: prometheus.yml\n                path: prometheus.yml\n        - name: rules\n          configMap:\n            name: prometheus-config\n            items:\n              - key: platform-rules.yml\n                path: platform-rules.yml\n  volumeClaimTemplates:\n    - metadata:\n        name: data\n      spec:\n        accessModes: [\"ReadWriteOnce\"]\n        storageClassName: managed-csi\n        resources:\n          requests:\n            storage: 50Gi\n---\n# Source: observability/templates/grafana.yaml\napiVersion: networking.k8s.io/v1\nkind: Ingress\nmetadata:\n  name: grafana-ingress\n  annotations:\n    kubernetes.io/ingress.class: nginx\n    cert-manager.io/cluster-issuer: letsencrypt-prod\nspec:\n  tls:\n    - hosts:\n        - grafana.enterprise-copilot.example.com\n      secretName: grafana-tls\n  rules:\n    - host: grafana.enterprise-copilot.example.com\n      http:\n        paths:\n          - path: /\n            pathType: Prefix\n            backend:\n              service:\n                name: grafana\n                port:\n                  number: 3000"
+    }
+  ]
+}

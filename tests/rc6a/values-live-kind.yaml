@@ -1,0 +1,61 @@
+global:
+  environment: rc6a-kind
+  image:
+    repository: enterprise-copilot
+    pullPolicy: IfNotPresent
+    tag: rc6a-local
+  keyVault:
+    enabled: false
+    existingSecretName: ""
+  resilience:
+    topologySpread: false
+  tracing:
+    samplerRatio: "1.0"
+platform:
+  namespace:
+    create: true
+    name: enterprise-ai
+  networkPolicy:
+    enabled: false
+  serviceMonitor:
+    enabled: false
+  backups:
+    enabled: false
+  resourceQuota:
+    enabled: false
+  limitRange:
+    enabled: false
+observability:
+  enabled: false
+services:
+  frontend: &smallService
+    replicas: 1
+    resources:
+      requests: { cpu: "25m", memory: "64Mi" }
+      limits: { cpu: "250m", memory: "256Mi" }
+    autoscaling:
+      enabled: true
+      minReplicas: 1
+      maxReplicas: 2
+      targetCPUUtilizationPercentage: 60
+  api-gateway: *smallService
+  auth-service: *smallService
+  user-service: *smallService
+  tenant-service: *smallService
+  workflow-service: *smallService
+  orchestration-engine: *smallService
+  rag-service: *smallService
+  project-service: *smallService
+  email-intelligence-service: *smallService
+  meeting-intelligence-service: *smallService
+  analytics-service: *smallService
+  integration-service: *smallService
+  diagram-service: *smallService
+  orchestration-bff-service: *smallService
+  workflow-runtime-engine: *smallService
+  universal-event-bus-service: *smallService
+  agent-registry-service: *smallService
+  authorization-service: *smallService
+  ai-memory-knowledge-graph-service: *smallService
+  autonomous-planning-optimization-engine: *smallService
+  realtime-collaboration-service: *smallService

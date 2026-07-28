@@ -1,0 +1,26 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: chaos-recovery-validation
+  namespace: enterprise-ai
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      serviceAccountName: e2e-platform-runner
+      containers:
+        - name: chaos-tests
+          image: ghcr.io/enterprise-ai/workflow-copilot-e2e-runner:latest
+          workingDir: /app
+          envFrom:
+            - configMapRef:
+                name: e2e-platform-runner-config
+          env:
+            - name: CI
+              value: "true"
+          command:
+            - /bin/sh
+            - -lc
+            - |
+              npm run test:chaos

@@ -1,0 +1,7 @@
+﻿kubectl : error: Metrics API not available
+At line:2 char:1
++ kubectl --insecure-skip-tls-verify=true top pods -n enterprise-ai 2>& ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (error: Metrics API not available:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

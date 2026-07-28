@@ -1,0 +1,101 @@
+trigger:
+  branches:
+    include:
+      - main
+      - staging
+
+pool:
+  vmImage: ubuntu-latest
+
+stages:
+  - stage: Validate
+    displayName: Validate scaffold
+    jobs:
+      - job: Smoke
+        steps:
+          - task: NodeTool@0
+            inputs:
+              versionSpec: "20.x"
+            displayName: Use Node.js
+          - script: |
+              npm install
+              npm run lint
+              npm test
+            displayName: Install and validate
+
+  - stage: Terraform
+    displayName: Terraform infrastructure
+    dependsOn: Validate
+    jobs:
+      - job: Plan
+        steps:
+          - task: TerraformInstaller@1
+            inputs:
+              terraformVersion: '1.4.0'
+          - script: |
+              cd infra/azure/terraform
+              terraform init
+              terraform fmt -check
+              terraform validate
+              terraform plan -var-file=staging.tfvars
+            displayName: Terraform plan for staging
+
+  - stage: BuildImages
+    displayName: Build and publish container images
+    dependsOn: Terraform
+    jobs:
+      - job: DockerBuild
+        steps:
+          - task: Docker@2
+            displayName: Login to ACR
+            inputs:
+              command: login
+              containerRegistry: '$(ACR_SERVICE_CONNECTION)'
+          - script: |
+              docker build -t $(ACR_LOGIN_SERVER)/enterprise-copilot/api-gateway:$(Build.BuildId) backend/api-gateway
+              docker build -f backend/auth-service/Dockerfile -t $(ACR_LOGIN_SERVER)/enterprise-copilot/auth-service:$(Build.BuildId) backend/auth-service
+              docker build -f backend/user-service/Dockerfile -t $(ACR_LOGIN_SERVER)/enterprise-copilot/user-service:$(Build.BuildId) backend/user-service
+              docker build -f backend/tenant-service/Dockerfile -t $(ACR_LOGIN_SERVER)/enterprise-copilot/tenant-service:$(Build.BuildId) backend/tenant-service
+              docker build -f backend/workflow-service/Dockerfile -t $(ACR_LOGIN_SERVER)/enterprise-copilot/workflow-service:$(Build.BuildId) backend/workflow-service
+              docker build -f backend/orchestration-engine/Dockerfile -t $(ACR_LOGIN_SERVER)/enterprise-copilot/orchestration-engine:$(Build.BuildId) backend/orchestration-engine
+              docker build -f backend/rag-service/Dockerfile -t $(ACR_LOGIN_SERVER)/enterprise-copilot/rag-service:$(Build.BuildId) backend/rag-service
+              docker build -f backend/project-service/Dockerfile -t $(ACR_LOGIN_SERVER)/enterprise-copilot/project-service:$(Build.BuildId) backend/project-service
+              docker build -f backend/email-intelligence-service/Dockerfile -t $(ACR_LOGIN_SERVER)/enterprise-copilot/email-intelligence-service:$(Build.BuildId) backend/email-intelligence-service
+              docker build -f backend/meeting-intelligence-service/Dockerfile -t $(ACR_LOGIN_SERVER)/enterprise-copilot/meeting-intelligence-service:$(Build.BuildId) backend/meeting-intelligence-service
+              docker build -f backend/analytics-service/Dockerfile -t $(ACR_LOGIN_SERVER)/enterprise-copilot/analytics-service:$(Build.BuildId) backend/analytics-service
+              docker build -f backend/integration-service/Dockerfile -t $(ACR_LOGIN_SERVER)/enterprise-copilot/integration-service:$(Build.BuildId) backend/integration-service
+              docker push $(ACR_LOGIN_SERVER)/enterprise-copilot/api-gateway:$(Build.BuildId)
+              docker push $(ACR_LOGIN_SERVER)/enterprise-copilot/auth-service:$(Build.BuildId)
+              docker push $(ACR_LOGIN_SERVER)/enterprise-copilot/user-service:$(Build.BuildId)
+              docker push $(ACR_LOGIN_SERVER)/enterprise-copilot/tenant-service:$(Build.BuildId)
+              docker push $(ACR_LOGIN_SERVER)/enterprise-copilot/workflow-service:$(Build.BuildId)
+              docker push $(ACR_LOGIN_SERVER)/enterprise-copilot/orchestration-engine:$(Build.BuildId)
+              docker push $(ACR_LOGIN_SERVER)/enterprise-copilot/rag-service:$(Build.BuildId)
+              docker push $(ACR_LOGIN_SERVER)/enterprise-copilot/project-service:$(Build.BuildId)
+              docker push $(ACR_LOGIN_SERVER)/enterprise-copilot/email-intelligence-service:$(Build.BuildId)
+              docker push $(ACR_LOGIN_SERVER)/enterprise-copilot/meeting-intelligence-service:$(Build.BuildId)
+              docker push $(ACR_LOGIN_SERVER)/enterprise-copilot/analytics-service:$(Build.BuildId)
+              docker push $(ACR_LOGIN_SERVER)/enterprise-copilot/integration-service:$(Build.BuildId)
+            displayName: Build and push Docker images
+
+  - stage: Deploy
+    displayName: Deploy to AKS
+    dependsOn: BuildImages
+    jobs:
+      - deployment: AKSDeploy
+        environment: 'aks-staging'
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - task: AzureCLI@2
+                  inputs:
+                    azureSubscription: $(AZURE_SERVICE_CONNECTION)
+                    scriptType: bash
+                    scriptLocation: inlineScript
+                    inlineScript: |
+                      az aks get-credentials --resource-group $(AKS_RESOURCE_GROUP) --name $(AKS_CLUSTER_NAME) --admin
+                      helm upgrade --install enterprise-copilot infra/helm/enterprise-copilot --namespace enterprise-ai --create-namespace \
+                        --set image.repository=$(ACR_LOGIN_SERVER)/enterprise-copilot \
+                        --set image.tag=$(Build.BuildId)
+                  displayName: Deploy Helm chart to AKS

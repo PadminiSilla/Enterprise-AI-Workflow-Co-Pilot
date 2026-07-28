@@ -1,0 +1,407 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ============================================================================
+// Multi-Tenant Models
+// ============================================================================
+
+model Tenant {
+  id        String   @id @default(cuid())
+  name      String
+  slug      String   @unique
+  status    String   @default("active") // active, suspended, deleted
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  users              TenantMembership[]
+  roles              Role[]
+  permissions        Permission[]
+  sessions           Session[]
+  auditLogs          AuditLog[]
+  passwordResets     PasswordReset[]
+  emailVerifications EmailVerification[]
+  identityPolicy     TenantIdentityPolicy?
+  oauthProviders     OAuthProvider[]
+  ssoConnections     SsoConnection[]
+  scimTokens         ScimToken[]
+  mfaFactors         MfaFactor[]
+  devices            Device[]
+
+  @@index([slug])
+  @@map("tenants")
+}
+
+// ============================================================================
+// User & Authentication Models
+// ============================================================================
+
+model User {
+  id               String   @id @default(cuid())
+  email            String   @unique
+  emailVerified    Boolean  @default(false)
+  emailVerifiedAt  DateTime?
+  passwordHash     String?
+  firstName        String?
+  lastName         String?
+  avatar           String?
+  scimExternalId   String?
+  status           String   @default("active") // active, suspended, deleted, pending_verification
+  loginCount       Int      @default(0)
+  failedLoginAttempts Int   @default(0)
+  lastLoginAt      DateTime?
+  lastLoginIp      String?
+  accountLockedUntil DateTime?
+  accountLockReason String?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+  deletedAt        DateTime?
+
+  // Relations
+  tenantMemberships TenantMembership[]
+  sessions          Session[]
+  passwordResets    PasswordReset[]
+  emailVerifications EmailVerification[]
+  auditLogs         AuditLog[]
+  oauthIdentities   OAuthIdentity[]
+  mfaFactors        MfaFactor[]
+  devices           Device[]
+
+  @@index([email])
+  @@index([scimExternalId])
+  @@index([status])
+  @@map("users")
+}
+
+model TenantIdentityPolicy {
+  id                     String   @id @default(cuid())
+  tenantId               String   @unique
+  mfaRequired            Boolean  @default(false)
+  ssoRequired            Boolean  @default(false)
+  passwordLoginEnabled   Boolean  @default(true)
+  allowedEmailDomains    String[] @default([])
+  sessionTtlSeconds      Int      @default(2592000)
+  refreshRotationEnabled Boolean  @default(true)
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+
+  tenant Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+
+  @@map("tenant_identity_policies")
+}
+
+model TenantMembership {
+  id        String   @id @default(cuid())
+  tenantId  String
+  userId    String
+  roleId    String
+  status    String   @default("active") // active, invited, revoked
+  invitedAt DateTime?
+  acceptedAt DateTime?
+  revokedAt DateTime?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  tenant Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  role   Role   @relation(fields: [roleId], references: [id], onDelete: Restrict)
+
+  @@unique([tenantId, userId])
+  @@index([tenantId])
+  @@index([userId])
+  @@index([roleId])
+  @@map("tenant_memberships")
+}
+
+model Session {
+  id            String   @id @default(cuid())
+  tenantId      String
+  userId        String
+  refreshToken  String   @unique
+  refreshTokenFamily String
+  userAgent     String?
+  ipAddress     String?
+  expiresAt     DateTime
+  revokedAt     DateTime?
+  revokedReason String?
+  rotatedFromSessionId String?
+  deviceId      String?
+  mfaVerifiedAt DateTime?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  // Relations
+  tenant Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  device Device? @relation(fields: [deviceId], references: [id], onDelete: SetNull)
+
+  @@index([tenantId])
+  @@index([userId])
+  @@index([expiresAt])
+  @@index([deviceId])
+  @@index([refreshTokenFamily])
+  @@map("sessions")
+}
+
+model Device {
+  id            String   @id @default(cuid())
+  tenantId      String
+  userId        String
+  fingerprint   String
+  displayName   String?
+  userAgent     String?
+  ipAddress     String?
+  firstSeenAt   DateTime @default(now())
+  lastSeenAt    DateTime @default(now())
+  trustedAt     DateTime?
+  revokedAt     DateTime?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  tenant   Tenant    @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  user     User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  sessions Session[]
+
+  @@unique([tenantId, userId, fingerprint])
+  @@index([tenantId])
+  @@index([userId])
+  @@map("devices")
+}
+
+model MfaFactor {
+  id            String   @id @default(cuid())
+  tenantId      String
+  userId        String
+  type          String   @default("totp")
+  label         String?
+  secret        String
+  backupCodes   String[] @default([])
+  status        String   @default("pending") // pending, active, revoked
+  verifiedAt    DateTime?
+  lastUsedAt    DateTime?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  tenant Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([tenantId])
+  @@index([userId])
+  @@map("mfa_factors")
+}
+
+model OAuthProvider {
+  id              String   @id @default(cuid())
+  tenantId        String
+  name            String
+  providerType    String
+  clientId        String
+  clientSecret    String?
+  authorizationUrl String
+  tokenUrl        String
+  userInfoUrl     String?
+  issuer          String?
+  scopes          String[] @default(["openid", "email", "profile"])
+  enabled         Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  tenant     Tenant          @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  identities OAuthIdentity[]
+
+  @@unique([tenantId, name])
+  @@index([tenantId])
+  @@map("oauth_providers")
+}
+
+model OAuthIdentity {
+  id          String   @id @default(cuid())
+  providerId  String
+  userId      String
+  subject     String
+  email       String?
+  profileJson String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  provider OAuthProvider @relation(fields: [providerId], references: [id], onDelete: Cascade)
+  user     User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([providerId, subject])
+  @@index([userId])
+  @@map("oauth_identities")
+}
+
+model SsoConnection {
+  id             String   @id @default(cuid())
+  tenantId       String
+  name           String
+  protocol       String   // oidc, saml
+  issuer         String
+  entryPoint     String
+  certificate    String?
+  clientId       String?
+  clientSecret   String?
+  defaultRoleId  String?
+  enabled        Boolean  @default(true)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  tenant Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+
+  @@unique([tenantId, name])
+  @@index([tenantId])
+  @@map("sso_connections")
+}
+
+model ScimToken {
+  id          String   @id @default(cuid())
+  tenantId    String
+  tokenHash   String   @unique
+  label       String
+  scopes      String[] @default(["scim:read", "scim:write"])
+  expiresAt   DateTime?
+  lastUsedAt  DateTime?
+  revokedAt   DateTime?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  tenant Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+
+  @@index([tenantId])
+  @@map("scim_tokens")
+}
+
+model PasswordReset {
+  id        String   @id @default(cuid())
+  tenantId  String
+  userId    String
+  token     String   @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime @default(now())
+
+  // Relations
+  tenant Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([tenantId])
+  @@index([userId])
+  @@index([expiresAt])
+  @@map("password_resets")
+}
+
+model EmailVerification {
+  id        String   @id @default(cuid())
+  tenantId  String
+  userId    String
+  token     String   @unique
+  expiresAt DateTime
+  verifiedAt DateTime?
+  createdAt DateTime @default(now())
+
+  // Relations
+  tenant Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([tenantId])
+  @@index([userId])
+  @@index([expiresAt])
+  @@map("email_verifications")
+}
+
+// ============================================================================
+// RBAC Models
+// ============================================================================
+
+model Role {
+  id          String   @id @default(cuid())
+  tenantId    String
+  name        String
+  description String?
+  isSystem    Boolean  @default(false) // Built-in role
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // Relations
+  tenant              Tenant             @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  permissions         RolePermission[]
+  tenantMemberships   TenantMembership[]
+
+  @@unique([tenantId, name])
+  @@index([tenantId])
+  @@map("roles")
+}
+
+model Permission {
+  id          String   @id @default(cuid())
+  tenantId    String
+  resource    String   // e.g., "workflow", "agent", "project"
+  action      String   // e.g., "read", "write", "delete"
+  description String?
+  isSystem    Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // Relations
+  tenant Tenant          @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  roles  RolePermission[]
+
+  @@unique([tenantId, resource, action])
+  @@index([tenantId])
+  @@map("permissions")
+}
+
+model RolePermission {
+  id           String   @id @default(cuid())
+  roleId       String
+  permissionId String
+  createdAt    DateTime @default(now())
+
+  // Relations
+  role       Role       @relation(fields: [roleId], references: [id], onDelete: Cascade)
+  permission Permission @relation(fields: [permissionId], references: [id], onDelete: Cascade)
+
+  @@unique([roleId, permissionId])
+  @@index([roleId])
+  @@index([permissionId])
+  @@map("role_permissions")
+}
+
+// ============================================================================
+// Audit & Compliance Models
+// ============================================================================
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  tenantId  String
+  userId    String?
+  action    String   // e.g., "user.login", "user.password_reset", "role.assigned"
+  resource  String?  // e.g., "user", "role", "permission"
+  resourceId String?
+  ipAddress String?
+  userAgent String?
+  status    String   @default("success") // success, failure
+  details   String? // JSON
+  createdAt DateTime @default(now())
+
+  // Relations
+  tenant Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  user   User?  @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([tenantId])
+  @@index([userId])
+  @@index([action])
+  @@index([createdAt])
+  @@map("audit_logs")
+}

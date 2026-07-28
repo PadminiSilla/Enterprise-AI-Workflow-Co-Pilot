@@ -1,0 +1,29 @@
+{
+  "title": "Enterprise Platform Overview",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "10s",
+  "panels": [
+    {
+      "id": 1,
+      "type": "stat",
+      "title": "API Gateway Up",
+      "gridPos": { "x": 0, "y": 0, "w": 8, "h": 5 },
+      "targets": [{ "expr": "up{job=\"local-api-gateway\"}", "refId": "A" }]
+    },
+    {
+      "id": 2,
+      "type": "stat",
+      "title": "Console Up",
+      "gridPos": { "x": 8, "y": 0, "w": 8, "h": 5 },
+      "targets": [{ "expr": "up{job=\"enterprise-console\"}", "refId": "A" }]
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Scrape Health",
+      "gridPos": { "x": 0, "y": 5, "w": 16, "h": 8 },
+      "targets": [{ "expr": "up", "refId": "A" }]
+    }
+  ]
+}

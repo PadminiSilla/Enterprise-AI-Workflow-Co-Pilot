@@ -1,0 +1,97 @@
+{
+  "name": "enterprise-ai-workflow-copilot",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "bootstrap": "node scripts/bootstrap.js",
+    "bootstrap:check": "node scripts/bootstrap.js --check",
+    "bootstrap:workspaces": "node scripts/run-workspaces.js build --continue",
+    "repo:validate": "node scripts/validate-repository.js",
+    "build:workspaces": "node scripts/run-workspaces.js build",
+    "typecheck:workspaces": "node scripts/run-workspaces.js type-check,typecheck --continue",
+    "test:workspaces": "node scripts/run-workspaces.js test --continue",
+    "verify:integration": "node scripts/verify-integration.js",
+    "validate:deploy": "node scripts/deploy-validation.js",
+    "platform:start": "node scripts/platform-start.js",
+    "platform:start:ui": "node scripts/platform-start.js --skip-infra",
+    "platform:start:proxy": "node scripts/platform-start.js --proxy",
+    "platform:validate-startup": "node scripts/startup-validation.js",
+    "demo:golden-path:verify": "node scripts/verify-golden-path.js",
+    "workspace:verify": "node scripts/verify-workspace-platform.js",
+    "prisma:generate": "corepack pnpm --filter auth-service exec prisma generate --schema=../shared/prisma/schema.prisma",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc -b",
+    "test:smoke": "node tests/smoke/smoke-test.js",
+    "ci:validate": "corepack pnpm run lint && corepack pnpm run format:check && corepack pnpm run typecheck && corepack pnpm run prisma:generate",
+    "lint": "corepack pnpm -r --if-present run lint",
+    "test": "node tests/smoke/smoke-test.js && corepack pnpm -r --if-present run test",
+    "test:unit": "vitest",
+    "test:integration": "vitest run tests/integration --reporter=verbose --outputFile tests/reports/integration-results.json",
+    "test:e2e": "playwright test --config tests/e2e-platform/playwright.config.ts",
+    "test:e2e:platform": "vitest run tests/e2e-platform/suites --config tests/e2e-platform/vitest.e2e.config.ts --reporter=verbose --outputFile tests/reports/e2e-platform-results.json",
+    "test:e2e:mock": "vitest run tests/e2e-platform/suites --config tests/e2e-platform/vitest.e2e.config.ts",
+    "test:chaos": "vitest run tests/e2e-platform/chaos --config tests/e2e-platform/vitest.e2e.config.ts",
+    "test:deploy:smoke": "vitest run tests/e2e-platform/deployment --config tests/e2e-platform/vitest.e2e.config.ts",
+    "build": "tsc -b",
+    "seed:local": "node scripts/seed.js",
+    "dev:api": "pnpm --filter @eaiwc/api-gateway run dev",
+    "dev:auth": "pnpm --filter auth-service run dev",
+    "dev:authorization": "pnpm --filter authorization-service run dev",
+    "dev:collaboration": "pnpm --filter realtime-collaboration-service run dev",
+    "dev:bff": "pnpm --filter orchestration-bff-service run dev",
+    "dev:memory": "pnpm --filter ai-memory-knowledge-graph-service run dev",
+    "dev:users": "pnpm --filter user-service run dev",
+    "dev:planning-optimization": "pnpm --filter autonomous-planning-optimization-engine run dev",
+    "dev:console": "pnpm --filter enterprise-console run dev",
+    "lockfile:refresh": "pnpm install --lockfile-only",
+    "repo:verify": "node scripts/verify-monorepo.js",
+    "rc1:env": "node scripts/rc1-environment-validator.js",
+    "rc1:inventory": "node scripts/rc1-workstation-inventory.js",
+    "rc1:env:strict": "node scripts/rc1-environment-validator.js --strict",
+    "rc1:validate": "node scripts/rc1-validation-runner.js",
+    "rc1:validate:local": "node scripts/rc1-validation-runner.js --skip-install --skip-typecheck --skip-build --skip-tests --skip-platform --skip-e2e --skip-preview",
+    "rc1:deploy": "node scripts/deployment-verification-suite.js",
+    "rc1:deploy:preview": "node scripts/deployment-verification-suite.js --preview",
+    "rc1:runtime": "node scripts/runtime-validation.js",
+    "rc1:report": "node scripts/rc1-report-generator.js",
+    "rc1:certify": "node scripts/rc1-certification-generator.js",
+    "verify:build": "corepack pnpm run build",
+    "verify:typecheck": "corepack pnpm run typecheck",
+    "verify:workspaces": "corepack pnpm run repo:verify",
+    "verify:pipeline": "corepack pnpm run repo:verify && corepack pnpm run typecheck && corepack pnpm run test:workspaces && corepack pnpm run validate:deploy"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "pnpm exec lint-staged"
+    }
+  },
+  "lint-staged": {
+    "**/*.{ts,js}": [
+      "eslint --fix",
+      "prettier --write"
+    ]
+  },
+  "devDependencies": {
+    "@playwright/test": "catalog:",
+    "@types/express": "catalog:",
+    "@types/node": "catalog:",
+    "lint-staged": "catalog:",
+    "testcontainers": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  },
+  "dependencies": {
+    "@fastify/http-proxy": "catalog:",
+    "@fastify/jwt": "catalog:",
+    "bullmq": "catalog:",
+    "express": "catalog:",
+    "fastify": "catalog:",
+    "ioredis": "catalog:",
+    "openai": "catalog:",
+    "zod": "catalog:"
+  },
+  "packageManager": "pnpm@11.5.0",
+  "engines": {
+    "node": ">=20.12.0 <23"
+  }
+}

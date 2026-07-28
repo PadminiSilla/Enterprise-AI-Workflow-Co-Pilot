@@ -1,0 +1,100 @@
+[
+  {
+    "id": "rag-architecture",
+    "title": "RAG Architecture",
+    "prompt": "Editable RAG system with ingestion, embedding, vector store, retriever, and LLM answering",
+    "diagramType": "architecture",
+    "projectId": null,
+    "createdAt": "2026-05-20T00:00:00.000Z",
+    "scene": {
+      "type": "excalidraw",
+      "version": "2.18.0",
+      "source": "enterprise-ai-workflow-copilot",
+      "elements": [
+        { "id": "n1", "type": "rectangle", "x": 40, "y": 40, "width": 220, "height": 60, "text": "Uploader / Ingest" , "strokeColor":"#2563eb","backgroundColor":"#0f172a"},
+        { "id": "n2", "type": "rectangle", "x": 300, "y": 40, "width": 220, "height": 60, "text": "Chunker / Preprocessor","strokeColor":"#2563eb","backgroundColor":"#0f172a"},
+        { "id": "n3", "type": "rectangle", "x": 560, "y": 40, "width": 220, "height": 60, "text": "Embeddings / Vector Store","strokeColor":"#2563eb","backgroundColor":"#0f172a"},
+        { "id": "n4", "type": "rectangle", "x": 300, "y": 160, "width": 220, "height": 60, "text": "Retriever / Reranker","strokeColor":"#2563eb","backgroundColor":"#0f172a"},
+        { "id": "n5", "type": "rectangle", "x": 560, "y": 160, "width": 220, "height": 60, "text": "LLM / Answer Generator","strokeColor":"#f97316","backgroundColor":"#071431"},
+        { "id": "a1", "type": "arrow", "x": 200, "y": 70, "width": 80, "height": 0, "points": [[0,0],[100,0]] },
+        { "id": "a2", "type": "arrow", "x": 460, "y": 70, "width": 80, "height": 0, "points": [[0,0],[100,0]] },
+        { "id": "a3", "type": "arrow", "x": 460, "y": 190, "width": 80, "height": 0, "points": [[0,0],[100,0]] }
+      ],
+      "appState": { "viewBackgroundColor": "#020617" },
+      "scrollToContent": true,
+      "selectedElementIds": {},
+      "library": []
+    }
+  },
+  {
+    "id": "microservices-architecture",
+    "title": "Microservices Architecture",
+    "prompt": "Editable microservices diagram with API gateway, services, DB, message bus, and monitoring",
+    "diagramType": "architecture",
+    "projectId": null,
+    "createdAt": "2026-05-20T00:00:00.000Z",
+    "scene": {
+      "type": "excalidraw",
+      "version": "2.18.0",
+      "source": "enterprise-ai-workflow-copilot",
+      "elements": [
+        { "id": "ms1", "type": "rectangle", "x": 60, "y": 40, "width": 200, "height": 60, "text": "API Gateway","strokeColor":"#2563eb","backgroundColor":"#0f172a"},
+        { "id": "ms2", "type": "rectangle", "x": 300, "y": 40, "width": 160, "height": 60, "text": "Auth Service","strokeColor":"#2563eb","backgroundColor":"#0f172a"},
+        { "id": "ms3", "type": "rectangle", "x": 300, "y": 120, "width": 160, "height": 60, "text": "Project Service","strokeColor":"#2563eb","backgroundColor":"#0f172a"},
+        { "id": "ms4", "type": "rectangle", "x": 300, "y": 200, "width": 160, "height": 60, "text": "Orchestration","strokeColor":"#8b5cf6","backgroundColor":"#071431"},
+        { "id": "db1", "type": "rectangle", "x": 560, "y": 120, "width": 160, "height": 100, "text": "Postgres","strokeColor":"#64748b","backgroundColor":"#071431"}
+      ],
+      "appState": { "viewBackgroundColor": "#020617" },
+      "scrollToContent": true,
+      "selectedElementIds": {},
+      "library": []
+    }
+  },
+  {
+    "id": "multi-agent-orchestration",
+    "title": "Multi-Agent Orchestration",
+    "prompt": "Orchestrator, planner, researcher, summarizer, executor agents with queues and Redis",
+    "diagramType": "agent-graph",
+    "projectId": null,
+    "createdAt": "2026-05-20T00:00:00.000Z",
+    "scene": {
+      "type": "excalidraw",
+      "version": "2.18.0",
+      "source": "enterprise-ai-workflow-copilot",
+      "elements": [
+        { "id": "ag1", "type": "rectangle", "x": 80, "y": 40, "width": 220, "height": 60, "text": "Orchestrator","strokeColor":"#10b981","backgroundColor":"#071431"},
+        { "id": "ag2", "type": "rectangle", "x": 320, "y": 40, "width": 180, "height": 60, "text": "Research Agent","strokeColor":"#2563eb","backgroundColor":"#0f172a"},
+        { "id": "ag3", "type": "rectangle", "x": 320, "y": 120, "width": 180, "height": 60, "text": "Summarizer","strokeColor":"#f59e0b","backgroundColor":"#071431"},
+        { "id": "ag4", "type": "rectangle", "x": 320, "y": 200, "width": 180, "height": 60, "text": "Planner","strokeColor":"#8b5cf6","backgroundColor":"#071431"},
+        { "id": "arrow1", "type": "arrow", "x": 300, "y": 70, "width": 20, "height": 0, "points": [[0,0],[20,0]] }
+      ],
+      "appState": { "viewBackgroundColor": "#020617" },
+      "scrollToContent": true,
+      "selectedElementIds": {},
+      "library": []
+    }
+  },
+  {
+    "id": "deployment-topology",
+    "title": "Deployment Topology",
+    "prompt": "Cluster, services, ingress, load balancer, storage, and monitoring topology",
+    "diagramType": "deployment",
+    "projectId": null,
+    "createdAt": "2026-05-20T00:00:00.000Z",
+    "scene": {
+      "type": "excalidraw",
+      "version": "2.18.0",
+      "source": "enterprise-ai-workflow-copilot",
+      "elements": [
+        { "id": "d1", "type": "rectangle", "x": 80, "y": 40, "width": 220, "height": 60, "text": "Ingress / LB","strokeColor":"#06b6d4","backgroundColor":"#071431"},
+        { "id": "d2", "type": "rectangle", "x": 340, "y": 40, "width": 220, "height": 60, "text": "Kubernetes Cluster","strokeColor":"#06b6d4","backgroundColor":"#071431"},
+        { "id": "d3", "type": "rectangle", "x": 600, "y": 40, "width": 220, "height": 60, "text": "Object Storage","strokeColor":"#64748b","backgroundColor":"#071431"}
+      ],
+      "appState": { "viewBackgroundColor": "#020617" },
+      "scrollToContent": true,
+      "selectedElementIds": {},
+      "library": []
+    }
+  }
+]
+

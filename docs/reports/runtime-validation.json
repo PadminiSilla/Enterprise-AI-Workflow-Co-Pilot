@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-06-03T17:41:10.301Z",
+  "status": "passed",
+  "checks": [
+    {
+      "name": "API health check",
+      "ok": true,
+      "status": "passed",
+      "durationMs": 1260,
+      "evidence": "http://localhost:8080/health returned success"
+    },
+    {
+      "name": "Golden Path execution",
+      "ok": true,
+      "status": "passed",
+      "durationMs": 298,
+      "evidence": "13 Golden Path steps completed"
+    },
+    {
+      "name": "Copilot validation",
+      "ok": true,
+      "status": "passed",
+      "durationMs": 14,
+      "evidence": "Copilot summary available"
+    },
+    {
+      "name": "Marketplace validation",
+      "ok": true,
+      "status": "passed",
+      "durationMs": 17,
+      "evidence": "Marketplace listing tpl-governed-incident-response available"
+    },
+    {
+      "name": "Workspace validation",
+      "ok": true,
+      "status": "passed",
+      "durationMs": 40,
+      "evidence": "3 workspace projects available"
+    },
+    {
+      "name": "Memory validation",
+      "ok": true,
+      "status": "passed",
+      "durationMs": 28,
+      "evidence": "3 memory records available"
+    }
+  ]
+}

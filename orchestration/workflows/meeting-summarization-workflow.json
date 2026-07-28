@@ -1,0 +1,31 @@
+{
+  "id": "meeting-summarization-workflow",
+  "name": "Meeting Summarization Workflow",
+  "description": "Convert meeting transcripts into summaries, speaker notes, decisions, and follow-up tasks.",
+  "entryAgent": "orchestrator-agent",
+  "steps": [
+    {
+      "id": "route_transcript",
+      "agent": "orchestrator-agent",
+      "instruction": "Identify the transcript type and required summary depth."
+    },
+    {
+      "id": "summarize_transcript",
+      "agent": "summarizer-agent",
+      "instruction": "Summarize the meeting, speakers, decisions, risks, and action items.",
+      "dependsOn": ["route_transcript"]
+    },
+    {
+      "id": "plan_follow_up",
+      "agent": "planning-agent",
+      "instruction": "Turn action items into project tasks with owners and due dates.",
+      "dependsOn": ["summarize_transcript"]
+    },
+    {
+      "id": "execute_follow_up",
+      "agent": "execution-agent",
+      "instruction": "Prepare task creation and notification actions.",
+      "dependsOn": ["plan_follow_up"]
+    }
+  ]
+}

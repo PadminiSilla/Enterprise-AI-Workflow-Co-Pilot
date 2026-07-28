@@ -1,0 +1,19 @@
+I0609 15:54:59.013942    4764 log.go:245] (0xc0000da580) (0xc000788d20) Create stream
+I0609 15:54:59.016415    4764 log.go:245] (0xc0000da580) (0xc000788d20) Stream added, broadcasting: 1
+I0609 15:54:59.036372    4764 log.go:245] (0xc0000da580) Reply frame received for 1
+I0609 15:54:59.037410    4764 log.go:245] (0xc000788d20) (1) Writing data frame
+I0609 15:54:59.040313    4764 log.go:245] (0xc0000da580) (0xc000788dc0) Create stream
+I0609 15:54:59.041286    4764 log.go:245] (0xc0000da580) (0xc000788dc0) Stream added, broadcasting: 3
+I0609 15:54:59.044829    4764 log.go:245] (0xc0000da580) Reply frame received for 3
+I0609 15:54:59.086278    4764 log.go:245] (0xc000788dc0) (3) Writing data frame
+I0609 15:54:59.097118    4764 log.go:245] (0xc0000da580) Data frame received for 3
+I0609 15:54:59.097627    4764 log.go:245] (0xc000788dc0) (3) Data frame handling
+I0609 15:54:59.097627    4764 log.go:245] (0xc000788dc0) (3) Data frame sent
+I0609 15:54:59.157866    4764 log.go:245] (0xc000788dc0) (3) Writing data frame
+I0609 15:54:59.193978    4764 log.go:245] (0xc0000da580) Data frame received for 3
+I0609 15:54:59.193978    4764 log.go:245] (0xc000788dc0) (3) Data frame handling
+I0609 15:54:59.193978    4764 log.go:245] (0xc000788dc0) (3) Data frame sent
+I0609 15:54:59.230600    4764 log.go:245] (0xc000788dc0) (3) Writing data frame
+I0609 15:54:59.234543    4764 log.go:245] (0xc0000da580) Data frame received for 3
+I0609 15:54:59.234543    4764 log.go:245] (0xc000788dc0) (3) Data frame handling
+I0609 15:54:59.234543    4764 log.go:245] (0xc000788dc0) (3) Data frame sent

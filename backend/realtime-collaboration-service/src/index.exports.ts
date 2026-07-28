@@ -1,0 +1,11 @@
+export { CollaborationEngine } from "./collaboration/CollaborationEngine";
+export { ApprovalCoordinator } from "./collaboration/ApprovalCoordinator";
+export { PresenceManager } from "./presence/PresenceManager";
+export { CursorTracker } from "./presence/CursorTracker";
+export { RoomRepository as RoomManager } from "./rooms/RoomRepository";
+export { YjsDocumentManager } from "./sync/YjsDocumentManager";
+export { CollaborationHistoryService } from "./history/CollaborationHistoryService";
+export { ReplaySessionManager } from "./history/ReplaySessionManager";
+export { PermissionAwareSync } from "./permissions/PermissionAwareSync";
+export { WebSocketGateway } from "./websocket/WebSocketGateway";
+export type { CollaborationRoom, CollaborationUser, PresenceState, WebSocketEnvelope } from "./types";

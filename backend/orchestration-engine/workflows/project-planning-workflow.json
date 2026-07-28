@@ -1,0 +1,11 @@
+{
+  "id": "project-planning-workflow",
+  "name": "Project Planning Workflow",
+  "description": "From goals to milestones and tasks with dependencies and acceptance criteria.",
+  "entryAgent": "orchestrator-agent",
+  "steps": [
+    { "id": "p1", "agent": "planning-agent", "instruction": "Break goal into milestones and deliverables.", "dependsOn": [] },
+    { "id": "p2", "agent": "research-agent", "instruction": "Gather constraints and requirements.", "dependsOn": ["p1"] },
+    { "id": "p3", "agent": "execution-agent", "instruction": "Outline execution steps and automation tasks.", "dependsOn": ["p1", "p2"] }
+  ]
+}

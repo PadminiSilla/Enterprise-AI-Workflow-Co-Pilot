@@ -1,0 +1,22 @@
+{{- range $name, $svc := .Values.services }}
+{{- if $svc.enabled }}
+{{- $componentName := printf "%s-%s" (include "enterprise-copilot.fullname" $) $name | trunc 63 | trimSuffix "-" }}
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ $componentName }}
+  labels:
+    {{- include "enterprise-copilot.labels" $ | nindent 4 }}
+    app.kubernetes.io/component: {{ $name }}
+spec:
+  type: ClusterIP
+  selector:
+    app: {{ $componentName }}
+  ports:
+    - port: {{ $svc.port }}
+      targetPort: {{ $svc.containerPort }}
+      protocol: TCP
+      name: http
+---
+{{- end }}
+{{- end }}
